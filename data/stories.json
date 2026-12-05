@@ -1,5 +1,869 @@
 [
  {
+  "id": "ec4d11a708e4c13e",
+  "headline": "Fund manager highlights four AI-related chokepoint stocks",
+  "summary": "A money manager recommends four stocks tied to the physical AI build-out, including TSMC and two Japanese robotics firms, as alternatives to volatile AI equities.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-72859017",
+  "publishedAt": "2026-12-05T13:31:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "df6d9a6c9822c926",
+  "headline": "Study links moderate drinking to lower mortality but cites wealth factor",
+  "summary": "Research finds that moderate drinkers have a reduced risk of death compared with non-drinkers, though the benefit may be driven more by higher income than alcohol consumption itself.",
+  "category": "health",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-61764355",
+  "publishedAt": "2026-12-05T13:30:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "56fb2dc5175465e1",
+  "headline": "Social Security full retirement age rises to 67 for all workers",
+  "summary": "The United States has set the full retirement age at 67 for everyone, and the Social Security trust funds are projected to be depleted within six years.",
+  "category": "economy",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-49757924",
+  "publishedAt": "2026-12-05T13:16:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "f2adaf74f02f9ff6",
+  "headline": "Parents face extra costs when young adults buy homes",
+  "summary": "Unexpected expenses tied to first-time home purchases are increasingly being shouldered by the parents of Gen Z buyers, prompting calls for policy attention.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-24809461",
+  "publishedAt": "2026-12-05T13:16:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "ccbc05021d9ac4b0",
+  "headline": "Three Buffett-style principles for retirement investing",
+  "summary": "A guide outlines three investment approaches inspired by Warren Buffett that focus on long-term fundamentals rather than stock picking or market timing.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-80904107",
+  "publishedAt": "2026-12-05T13:14:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "650cfc4241f80a11",
+  "headline": "Market’s famed predictor misses the mark again",
+  "summary": "The well-known market predictor has failed to anticipate recent moves, suggesting valuations may not be as overvalued as previously thought, though broader concerns remain.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-56272566",
+  "publishedAt": "2026-12-05T13:14:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "3cf7eb4bb0edf7ea",
+  "headline": "Study-abroad programmes for adults gain popularity",
+  "summary": "Universities in Italy, Japan and other countries now offer short-term study-abroad options for adults seeking to revisit student life decades after graduation.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-06958134",
+  "publishedAt": "2026-12-05T13:13:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "9df9aa71b887ff0c",
+  "headline": "Medicare income-related surcharge can rise sharply over small earnings",
+  "summary": "Earning just $1 above the Medicare income threshold can trigger an IRMAA surcharge of up to $1,000, catching many retirees off guard during tax season.",
+  "category": "health",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-84785596",
+  "publishedAt": "2026-12-05T13:08:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "e80bcdfc9082014d",
+  "headline": "AI reshapes hiring and work patterns without massive job losses",
+  "summary": "Data shows artificial intelligence is altering recruitment, job-search behaviour and employee time use in the United States, though it has not caused large-scale unemployment.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
+   }
+  ],
+  "publishedAt": "2026-12-05T13:00:01.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "edbb77ff54417c87",
+  "headline": "Two Australians taken hostage in Pakistan",
+  "summary": "Australian authorities confirm two citizens are being held captive in Pakistan; details on the hostage-takers and the linked company are still emerging.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/two-australians-have-been-taken-hostage-in-pakistan-here-s-what-we-know-20261205-p61k3e.html"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/australians-hostage-mining-site-pakistan/ito8connq"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.0153%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/fc70b59ede6324f02490eca0da6646ef4c638612",
+  "publishedAt": "2026-12-05T12:33:17.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "c6a511ea40821b8e",
+  "headline": "Community kitchen opens to fight food poverty and isolation",
+  "summary": "A new community café aims to support people struggling with living costs and loneliness by providing affordable meals and a social hub.",
+  "category": "other",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9f6/live/1b29af00-ed71-11f1-ae3c-8f16736f1535.jpg",
+  "publishedAt": "2026-12-05T12:20:06.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "4eba1f54fe23fdff",
+  "headline": "Qatar energy minister says Hormuz disruption costs billions",
+  "summary": "QatarEnergy’s chief warns that blockages in the Strait of Hormuz are delaying key expansion projects and costing the country billions of dollars.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   }
+  ],
+  "publishedAt": "2026-12-05T12:15:49.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "47e38600a0d69110",
+  "headline": "Trump appoints Michael Waltz as White House press secretary",
+  "summary": "President Donald Trump names U.S. Ambassador to the United Nations Michael Waltz as the new White House press secretary.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/trump-former-security-adviser-mike-waltz-press-secretary/dr6r5foj6"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/michael-waltz-new-white-house-press-secretary/107465908"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+  "publishedAt": "2026-12-05T12:01:15.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "4302f7d7f8f8f0be",
+  "headline": "Omaha mourns loss of iconic figure Warren Buffett",
+  "summary": "The Midwestern city closely linked with Warren Buffett reflects on his legacy as the community grieves the passing of the legendary investor who shaped its identity.",
+  "category": "business",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffcc55042-8cc8-4f72-822a-4dd0daa12bec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-05T12:00:09.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "aee5d3a7cc3d9fcd",
+  "headline": "Nvidia CEO Jensen Huang faces backlash over open-source AI stance",
+  "summary": "Jensen Huang’s recent comments defending open-source AI have sparked criticism within the developer community, raising concerns about the future direction of artificial-intelligence technology.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5e7c3cd9-1178-4f96-8843-d0a292670c7e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-05T12:00:01.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "cf422d3d66bdd2f0",
+  "headline": "Anthropic investor warns AI could cause human extinction",
+  "summary": "Investor Jaan Tallinn told the BBC that without government regulation artificial intelligence poses a risk of human extinction within years, urging immediate action to keep AI under human control.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+  "publishedAt": "2026-12-05T10:59:40.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "e98432c6c9a0128b",
+  "headline": "Sydney Sixers clinch WBBL title with last-over win",
+  "summary": "The Sixers secured their third Women’s Big Bash League championship, edging the Perth Scorchers by one wicket after a dramatic final over, with Ash Gardner leading in both runs and wickets.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/sydney-sixers-perth-scorchers-wbbl-final/107466180"
+   }
+  ],
+  "publishedAt": "2026-12-05T10:04:23.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "cc0dc9d5b4e5cdfd",
+  "headline": "Nawaqanitawase scores debut try for Japanese club",
+  "summary": "Former Wallabies winger Mark Nawaqanitawase marked his return to rugby with a try on debut for a Japanese side, reigniting interest from both Australia and Fiji for his services.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/rugby-union/new-country-same-result-nawaqanitawase-scores-try-on-japanese-debut-20261205-p61k2m.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.8899159663865545%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_164/t_crop_custom/q_86%2Cf_auto/8d85a6039c824759943e18798daca4d5e22f0cc37f798360e9e4d42e7511451c",
+  "publishedAt": "2026-12-05T09:52:20.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "ecec6516549f0e54",
+  "headline": "UK spy chief warns Russia of AI-driven cognitive warfare",
+  "summary": "Britain’s MI6 head cautioned that Moscow is intensifying the use of artificial intelligence for disinformation and division, urging allies to prepare for a new wave of cognitive attacks.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F42ace7aa-cacb-43e0-a44f-fb5baa043d24.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-05T09:50:43.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "9f643d99152d0867",
+  "headline": "Verrills aims for back-to-back NRL premierships with Roosters",
+  "summary": "Sam Verrills expressed confidence after joining the Sydney Roosters, saying he feels at home and is targeting consecutive premiership victories with his new club.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/nrl/verrills-eyes-back-to-back-premierships-with-new-team-20261205-p61k3a.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/cd3c57a01f6b12a6b5ff886fe9a8fcdc066ef598",
+  "publishedAt": "2026-12-05T09:39:48.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "60a5962efd8e8106",
+  "headline": "Scott Selwood appointed Melbourne Storm leadership coach",
+  "summary": "Former AFL player Scott Selwood took on the role of leadership coach at the Melbourne Storm, speaking to media about his new responsibilities within the NRL powerhouse.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/nrl/scott-selwood-joins-nrl-powerhouse-20261205-p61k39.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/1f321cc9459592d3de2d568021f34e01dc997e77",
+  "publishedAt": "2026-12-05T09:34:21.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "16d6019c1b0df2cf",
+  "headline": "Great Koala National Park opened across 475,000 hectares",
+  "summary": "Newly established Great Koala National Park in New South Wales spans 475,000 hectares, protecting an estimated 12,000 koalas and thousands of other species while boosting tourism.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/nsw-great-koala-national-park-major-conservation-milestone/s1twqvwjs"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/koala-park-officially-opens/107456868"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/21a42e4/2147483647/strip/false/crop/6388x2935+0+964/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1a%2Fe4%2F8d21a09e4ca291977592240e9fbf%2F20250909143578966946-original.jpg",
+  "publishedAt": "2026-12-05T09:21:04.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "38c0975502ef06e2",
+  "headline": "US prepares first military firing-squad execution since 1945",
+  "summary": "The scheduled execution of a Fort Hood attacker by firing squad will be the first use of a military firing squad in the United States since the end of World War II, marking a rare return to the historic method.",
+  "category": "world",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
+  "publishedAt": "2026-12-05T08:54:40.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "d6236dfeee106a2b",
+  "headline": "Sydney private school apologises after anti-abortion speaker’s remarks",
+  "summary": "A Sydney private school issued an apology after a guest speaker urged female students to prioritise marriage and motherhood over careers, prompting a parent to describe her reaction as “blood boiling”.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/sydney-private-school-apologises-after-anti-abortion-speaker-tells-girls-to-prioritise-marriage-20261205-p61jy4.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2118%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/1196f6f94da467f1e3dea96d8085b46385be0fce",
+  "publishedAt": "2026-12-05T08:30:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "ff49082bf835e387",
+  "headline": "Matt Canavan wins Capricornia preselection amid One Nation challenge",
+  "summary": "One Nation’s Matt Canavan secured the Liberal-National Party preselection for the Capricornia seat, signalling his willingness to risk his Senate position to move to the lower house as internal party battles intensify.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland/matt-canavan-wins-capricornia-preselection-as-one-nation-battle-looms-20261205-p61k34.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_79/t_crop_custom/q_86%2Cf_auto/0e37024c1efcf86e0900225fa568897b3d3a9199",
+  "publishedAt": "2026-12-05T08:25:59.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "adc8a3898827d818",
+  "headline": "Queensland endures first weekend heatwave",
+  "summary": "Queenslanders faced scorching temperatures as the state’s first summer weekend turned into a heatwave, prompting residents to seek shade, stay hydrated and look for ways to keep cool amid soaring heat.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/environment/weather/queensland-swelters-as-heatwave-engulfs-state-20261205-p61k35.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/88c208134d1480b5205c4173eadbafc3a59b84cb",
+  "publishedAt": "2026-12-05T08:20:50.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "9081955524816d40",
+  "headline": "Cybersecurity concerns push Bitcoin below $50,000",
+  "summary": "Bitcoin slipped under US$50,000 for the first time in three years as fears that computing and artificial-intelligence tools could be exploited by hackers weighed on the market, dragging other cryptocurrencies lower.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566"
+   }
+  ],
+  "publishedAt": "2026-12-05T08:11:22.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "4be182776b171e2e",
+  "headline": "China’s deadliest road-tunnel fire kills 26",
+  "summary": "A massive fire in a Chinese expressway tunnel claimed 26 lives, prompting national authorities to order safety inspections of similar tunnels across the country.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/china-road-tunnel-fire-26-dead/cezlb6p6l"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/a57cbb6/2147483647/strip/false/crop/3456x1588+0+173/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F5b%2F41%2Fe804dfaf470cb1270cee9fc57f21%2F20261205161742399461-original.jpg",
+  "publishedAt": "2026-12-05T07:55:39.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "049033fe005a376b",
+  "headline": "Government pledges lower spending to curb inflation",
+  "summary": "The Australian government announced a commitment to reduce public spending in an effort to ease inflationary pressure, though critics warn the measures may be insufficient and risk coming too late to impact price growth.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/government-commits-to-spending-less-to-ease-inflation-20261205-p61k31.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/6145c4d76826d4cd78db5bd3ec430f11dddd7677",
+  "publishedAt": "2026-12-05T07:38:59.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "b999e7c1fd074590",
+  "headline": "Calls to use technology to curb police pursuits",
+  "summary": "Advocates argue that emerging technologies could replace high-speed police chases, suggesting automated systems might improve road safety and reduce fatalities during pursuits.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/speed-kills-so-let-s-put-a-brake-on-police-pursuits-20261205-p61hyj.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2474%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/cdeb441c6230861d1646a31157e339c90d470993",
+  "publishedAt": "2026-12-05T07:30:00.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "37777763fcf3169f",
+  "headline": "Giant cuttlefish hatching season successful after low-point bloom",
+  "summary": "Giant Australian cuttlefish recorded a strong hatching season in Spencer Gulf following a record-low population during a previous algal bloom, though scientists say it is too early to confirm full recovery.",
+  "category": "science",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/too-soon-to-tell-if-giant-australian-cuttlefish-recovered/107461760"
+   }
+  ],
+  "publishedAt": "2026-12-05T07:28:52.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "0c1aaa30c93c031a",
+  "headline": "James McDonald narrows gap to Lloyd in Sydney premiership race",
+  "summary": "Trainer James McDonald secured a win at Rosehill, moving his horse just two victories behind Zac Lloyd in the Sydney premiership standings.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/racing/mcdonald-puts-in-five-star-effort-to-close-on-lloyd-in-premiership-race-20261205-p61k25.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/dc5d1cd1991a524ec5084f0977902762891126be",
+  "publishedAt": "2026-12-05T07:19:14.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "e406ad26be1b8fe3",
+  "headline": "Charity sale offers thousands of toys from £1 for Christmas help",
+  "summary": "Jacob’s Well Appeal is running a charity sale with toys priced from £1, aiming to support families facing financial hardship during the festive season.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4b8/live/0d08b410-ee4e-11f1-b874-cd6f22e3a956.jpg",
+  "publishedAt": "2026-12-05T07:16:33.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "f8715a617de5f4d3",
+  "headline": "AI chatbot modelled on woman goes viral with 70 million views",
+  "summary": "A new AI chatbot that mimics a real woman has gone viral, with some video clips attracting over 70 million views. The rapid spread highlights growing public fascination and concern over realistic AI-generated personalities.",
+  "category": "tech",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png",
+  "publishedAt": "2026-12-05T06:56:25.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "674ce16cbec2a15a",
+  "headline": "Elvis Smylie matches course record, eyes Australian Open lead",
+  "summary": "Australian golfer Elvis Smylie equalled the course record at Kingston Heath, positioning himself as a contender for the Australian Open title. He trails leader Joaquin Niemann but remains within striking distance heading into the final round.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/australian-open-golf-third-round-elvis-smylie-rory-mcilroy/107465602"
+   }
+  ],
+  "publishedAt": "2026-12-05T06:56:01.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "25de0a46088bb498",
+  "headline": "Teen missing on Rottnest Island jet ski found safe",
+  "summary": "Rescue crews located a teenager who went missing while jet-skiing off Rottnest Island after an extensive search. The young person was found safe and taken to medical assessment.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/rottnest-search-launched-for-teen-missing-on-jet-ski/107465722"
+   }
+  ],
+  "publishedAt": "2026-12-05T06:26:17.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "d6faefad623c36dc",
+  "headline": "Family seeks answers two years after methanol-tainted limoncello deaths",
+  "summary": "Two years after a methanol-contaminated limoncello claimed the lives of Greta Otteson and her fiancé, the family continues to demand answers. A BBC investigation has raised new questions about the circumstances surrounding the poisoning.",
+  "category": "health",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg",
+  "publishedAt": "2026-12-05T06:02:51.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "547856b5bbd34bb3",
+  "headline": "‘Granny core’ emerges as hobby-economy trend amid fun-inflation",
+  "summary": "Consumers are turning to “granny core” hobbies, such as knitting and gardening, as a cheaper alternative to pricier leisure activities. The shift reflects “funflation”, where rising costs push people toward low-cost, home-based pastimes.",
+  "category": "economy",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
+   }
+  ],
+  "publishedAt": "2026-12-05T06:00:01.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "76fe2257b75fad82",
+  "headline": "China leads world in carbon output while exporting green tech",
+  "summary": "China remains the planet’s top carbon emitter while simultaneously becoming the largest exporter of green-technology products. Analysts note the paradox of a country driving both high emissions and the global clean-energy supply chain.",
+  "category": "economy",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+   }
+  ],
+  "publishedAt": "2026-12-05T06:00:01.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "4697c5fde932a99f",
+  "headline": "Whyalla steelworks ownership deal expected before Christmas",
+  "summary": "South Australia’s premier said discussions with the prime minister are progressing on securing a new owner for the Whyalla steelworks, with hopes of announcing a deal before Christmas. The move aims to preserve jobs and sustain regional manufacturing.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/whyalla-steelworks-push-for-pre-christmas-sale/107465542"
+   }
+  ],
+  "publishedAt": "2026-12-05T05:01:07.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "b784e1c087a325b7",
+  "headline": "Govt reforms target predatory lead-generation phone scams",
+  "summary": "The Australian government introduced reforms aimed at disrupting predatory and inappropriate lead-generation phone calls. The measures seek to protect consumers from scams that use aggressive tactics to extract personal information or money.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/ai-phone-call-super/1q9oyrc3d"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/32cf4f2/2147483647/strip/false/crop/6000x2757+0+622/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F36%2F7b%2F189f864f46e0976f913b903fa8d1%2Fgettyimages-1960509329.jpg",
+  "publishedAt": "2026-12-05T04:48:35.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "4da8c34744949170",
+  "headline": "Man arrested after woman found dead in Darwin north",
+  "summary": "Police have taken a 44-year-old man into custody following the discovery of a 46-year-old woman’s death inside a home in Darwin’s northern suburbs.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/man-arrested-after-womans-suspicious-death-in-malak/107465820"
+   }
+  ],
+  "publishedAt": "2026-12-05T04:34:19.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "56febb219e6899b4",
+  "headline": "Crows captain Ebony Marinoff seeks trade to Sydney Swans",
+  "summary": "After ten seasons and three premierships, Adelaide Crows captain Ebony Marinoff has requested a trade to the Sydney Swans, dealing a major blow to the Crows’ midfield.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/ebony-marinoff-requests-aflw-trade-from-adelaide-crows/107465840"
+   }
+  ],
+  "publishedAt": "2026-12-05T04:21:47.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "ad843622b8624d1e",
+  "headline": "Three teenage boys charged over South Brisbane station assault",
+  "summary": "Three boys aged 13 to 14 have been charged with assault after allegedly attacking two men at South Brisbane train station on Friday night.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/qld-teenage-boys-charged-brisbane-train-station-assault/107465754"
+   }
+  ],
+  "publishedAt": "2026-12-05T04:13:51.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "09b0582ed9dedcd0",
+  "headline": "Canberra’s Molonglo River Bridge opens to pedestrians",
+  "summary": "The long-delayed Molonglo River Bridge in Canberra has begun allowing pedestrians to cross ahead of its scheduled traffic opening in mid-January.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/delayed-molonglo-river-bridge-opens-to-foot-traffic/107465522"
+   }
+  ],
+  "publishedAt": "2026-12-05T03:42:11.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "b4c973811033ecc3",
+  "headline": "Experts warn heat stress at work can be left to individuals",
+  "summary": "Australian specialists say workplace heat stress is often managed by individual workers, raising concerns about safety as temperatures rise.",
+  "category": "health",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/how-hot-is-too-hot-to-work/a9d9xfygc"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/0043609/2147483647/strip/false/crop/507x233+0+53/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd6%2Ff0%2F9beda2664e95b3ca0cd727bd94f5%2Fgettyimages-171581826-170667a.jpg",
+  "publishedAt": "2026-12-05T03:15:53.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "bd878447bd383c9e",
+  "headline": "Fiji-to-Nauru travellers now need HIV test on arrival",
+  "summary": "People travelling via Fiji to Nauru will be required to provide an HIV test in addition to a passport before being allowed entry.",
+  "category": "health",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/naoero-imposes-compulsory-hiv-testing-for-fiji-travellers/107462340"
+   }
+  ],
+  "publishedAt": "2026-12-05T03:15:02.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "f2e8a8f905e515c6",
+  "headline": "Teenagers arrested after brutal murder of Indonesian student",
+  "summary": "Authorities have detained teenagers suspected of killing a student in Malang, East Java, sparking grief and unrest in the city.",
+  "category": "world",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/indonesia-teenagers-alleged-murder-sparks-unrest/107456626"
+   }
+  ],
+  "publishedAt": "2026-12-05T03:11:32.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "a2089e02f23734fb",
+  "headline": "Full list of 2027 Critics Choice Awards nominations released",
+  "summary": "The nominees for the 2027 Critics Choice Awards have been announced, covering film, television and streaming categories.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-05/critics-choice-awards-2027-nominees-announced/107462158"
+   }
+  ],
+  "publishedAt": "2026-12-05T02:54:04.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
   "id": "07bdcd3d73980040",
   "headline": "Cam Smith struggles at Australian Open",
   "summary": "Australian golfer Cam Smith failed to find his putter during the Australian Open, missing a crucial opportunity to stay in contention and leaving his tournament hopes in doubt.",
@@ -236,6 +1100,18 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/us-officials-investigating-how-fighter-jet-crashed-in-strait-of-hormuz-20261205-p61k30.html"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/us-pilot-rescued-after-warplane-lost-near-iran-donald-trump-confirms/l8gzl0qni"
    }
   ],
   "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F97d3cf0a-f13f-4e6e-9b29-542690f3bf72.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
@@ -275,6 +1151,23 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.22229219143576825%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/4d85516d88bd7f72a921df7561148f1c41ac4016",
   "publishedAt": "2026-12-05T01:51:02.000Z",
   "createdAt": "2026-12-05T04:29:44.896Z"
+ },
+ {
+  "id": "aee7770ab675712a",
+  "headline": "South Africans unhappy as ANC returns to power despite DA lead in Gauteng",
+  "summary": "Although the Democratic Alliance won the most votes in Gauteng, the African National Congress secured enough seats to form government, leaving some voters dissatisfied.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a16e/live/14a79910-ee6d-11f1-b90e-97940d1d4fba.jpg",
+  "publishedAt": "2026-12-05T01:42:21.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
  },
  {
   "id": "e9294c65a77a7c2e",
@@ -496,6 +1389,23 @@
   "createdAt": "2026-12-05T04:29:44.896Z"
  },
  {
+  "id": "53f6f860abc498d8",
+  "headline": "Delhi’s air quality forces families to limit children’s outdoor time",
+  "summary": "Residents of Delhi say the city’s toxic air has become so severe that families are restricting three-year-old children’s time outside. Even those who can afford protective measures find daily life reshaped by the pollution, highlighting the growing health crisis in India’s capital.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+  "publishedAt": "2026-12-05T00:11:33.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
   "id": "003e76f36646537a",
   "headline": "Community fears crime rise after Kimberley youth service shut",
   "summary": "Residents of Wyndham in the Kimberley region warn of a possible crime spike after the closure of a local youth service, with state and federal governments yet to resolve the issue.",
@@ -593,6 +1503,23 @@
   "imageUrl": "https://images.mktw.net/im-90865809",
   "publishedAt": "2026-12-04T23:07:00.000Z",
   "createdAt": "2026-12-04T23:14:49.024Z"
+ },
+ {
+  "id": "382ddfd82db96356",
+  "headline": "Cuban beachgoers scavenge washed-up goods after storm debris",
+  "summary": "On Cuba’s north-western coast, locals are collecting items that have washed ashore following a recent storm. The BBC explains what has been found and how communities are responding to the unexpected influx of debris, turning it into a source of supplies.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b773/live/34928b50-f038-11f1-a094-5fdc692f3e33.jpg",
+  "publishedAt": "2026-12-04T23:00:13.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
  },
  {
   "id": "a41cd0dfdfc31f28",
@@ -1953,6 +2880,40 @@
   ],
   "publishedAt": "2026-12-04T17:20:07.000Z",
   "createdAt": "2026-12-04T23:14:49.024Z"
+ },
+ {
+  "id": "4803529d5bef0622",
+  "headline": "Actor Chris Hemsworth charged after incident at Avengers event",
+  "summary": "Australian police have charged a 27-year-old man with public nuisance after he allegedly charged at actor Chris Hemsworth during a recent Avengers promotional event. The incident occurred in front of fans and is being investigated by local authorities.",
+  "category": "entertainment",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
+  "publishedAt": "2026-12-04T17:17:58.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
+ },
+ {
+  "id": "f9e42547f64273a6",
+  "headline": "Moscow summons UK and French envoys over fake Macron-Burnham call",
+  "summary": "Russia’s foreign ministry has called in British and French ambassadors after a fabricated text message suggesting leaders discussed seizing Russian territory circulated online. Moscow warned of possible retaliatory measures, accusing the West of spreading disinformation.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1a1e6f06-77a7-4c9c-935d-d106eacfe85a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-04T17:04:25.000Z",
+  "createdAt": "2026-12-05T13:41:33.911Z"
  },
  {
   "id": "0bdc4947d8f8d8ba",
@@ -19376,501 +20337,5 @@
   ],
   "publishedAt": "2026-11-28T13:46:46.000Z",
   "createdAt": "2026-11-28T20:50:08.339Z"
- },
- {
-  "id": "8f9c8d549f75e6c6",
-  "headline": "Doctors see smartwatches becoming third voice in medical appointments",
-  "summary": "American physicians report that data from patients' smartwatches and fitness trackers are increasingly influencing routine check-ups. The devices provide additional health metrics that doctors are learning to interpret alongside traditional examinations.",
-  "category": "health",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html"
-   }
-  ],
-  "publishedAt": "2026-11-28T13:00:02.000Z",
-  "createdAt": "2026-11-28T20:50:08.339Z"
- },
- {
-  "id": "ab408cf6e6f08255",
-  "headline": "Argentina rejects bid to block Falklands oil exploration",
-  "summary": "Argentina’s attempt to stop a UK-Israeli joint venture from exploring oil and gas around the Falklands was rejected, allowing the project to proceed despite Argentine sovereignty claims.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-  "publishedAt": "2026-11-28T12:36:59.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "b0848214ceca8172",
-  "headline": "Hardware stocks highlighted as defensive AI play",
-  "summary": "An Evercore analyst’s stress test identified Amphenol, CDW, Sensata Technologies and TE Connectivity as hardware-related stocks that offer defensive exposure while retaining AI growth potential.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-13138384",
-  "publishedAt": "2026-11-28T12:30:00.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "340bd3f076da7aed",
-  "headline": "Afghanistan school explosion kills dozens of students",
-  "summary": "An explosion at a school in Afghanistan killed ten students and injured more than 100 people, according to officials. Authorities said the blast was caused by carelessness at a nearby explosives depot.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/explosion-at-afghanistan-school/107438626"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-  "publishedAt": "2026-11-28T11:43:42.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "dcfaa778aa70a7a5",
-  "headline": "OpenAI sues Apple over alleged trade-secret theft",
-  "summary": "OpenAI has filed a lawsuit against Apple, accusing the tech giant of misappropriating trade secrets through a former employee. The case adds to ongoing legal battles in the AI sector as companies vie for proprietary technology.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg",
-  "publishedAt": "2026-11-28T11:35:34.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "86479a560ba66c7e",
-  "headline": "Bondi hero Ahmed Al-Ahmed receives Cross of Valour",
-  "summary": "Ahmed Al-Ahmed was awarded Australia’s highest bravery honour, the Cross of Valour, for tackling a gunman in a widely publicised incident. He becomes the first recipient since 2003, joining three posthumous honourees.",
-  "category": "other",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/federal/bondi-hero-awarded-nation-s-highest-bravery-honour-as-three-others-recognised-posthumously-20261128-p61hwe.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/light-loss-long-road-to-healing-bondi-one-year-anniversary/4yopm2wg8"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1793091771080257%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_24/t_crop_custom/q_86%2Cf_auto/553671222250027bb3a3aa6c99866d6cd7f353df",
-  "publishedAt": "2026-11-28T11:00:00.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "3037eed74a8d5442",
-  "headline": "Collingwood conducts Indigenous-focused test in Tennant Creek",
-  "summary": "AFL club Collingwood spent its pre-season test match in Tennant Creek, central Australia, engaging with the local Indigenous community and finalising a key player signing during the trip.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/afl/collingwood-test-progress-in-indigenous-heartland-20261128-p61i3y.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3294%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_174%2C$y_156/t_crop_custom/q_86%2Cf_auto/171cfedfecc3d326ed20669d61c87fbca514173a",
-  "publishedAt": "2026-11-28T10:56:12.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "7f01d88affd82b61",
-  "headline": "Two staff killed in Israeli strike on Gaza medical clinic",
-  "summary": "An Israeli military strike on a Gaza medical clinic killed two staff members, according to Médecins Sans Frontières. Israel said it targeted Hamas terrorists, while the World Health Organization condemned the attack.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg",
-  "publishedAt": "2026-11-28T10:14:12.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "0d0f0fccd4e1d2e7",
-  "headline": "Police investigate alleged inappropriate touching at NSW school camp",
-  "summary": "Police are investigating reports that an adult staff member at a north-west NSW school camp inappropriately touched students. Officers will interview children at the school on Monday as part of the inquiry.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/police-investigate-allegations-a-school-camp-staffer-inappropriately-touched-students-20261128-p61i2x.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/aussie-bush-camp-police/107438418"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/0999d2734aa2a9b38a13799bfed54d2d686a7e9b",
-  "publishedAt": "2026-11-28T09:52:31.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "eca5e0ac7d47c41a",
-  "headline": "Police rescue hikers trapped by floodwaters at Lerderderg Gorge",
-  "summary": "A Victoria Police helicopter crew rescued hikers stranded in rising floodwaters at Lerderderg Gorge on election day after heavy rain caused the gorge to swell.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/hikers-rescued-lerderderg-gorge-bacchus-marsh/107438542"
-   }
-  ],
-  "publishedAt": "2026-11-28T09:35:13.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "a32027df98477dfd",
-  "headline": "Man rescued as Gold Coast experiences severe flooding",
-  "summary": "Heavy downpours from a central Queensland weather band caused severe flooding on the Gold Coast, prompting rescues including a man saved in the Scenic Rim region.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/queensland/gold-coast-flooding-man-rescued-in-scenic-rim-as-hundreds-call-for-help-amid-downpours-20261128-p61i4o.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.1618%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_64%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/72000fdab378c9a99621946c4674ad7824966943cef1b09affe68ebd0ea3ff9e",
-  "publishedAt": "2026-11-28T09:28:54.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "2adac4ee82900341",
-  "headline": "Ben Carroll faces defeat in Niddrie as Labor loses ground",
-  "summary": "After 123 days in office, Victorian Labor leader Ben Carroll lost his seat of Niddrie as voters opted for a fresh direction in the state election.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/ben-carroll-loses-vic-election-niddrie-seat-result/107416690"
-   }
-  ],
-  "publishedAt": "2026-11-28T09:28:39.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "d6db73307cf4c76a",
-  "headline": "Matildas beat Colombia 3-1 in Canberra friendly",
-  "summary": "The Matildas secured a 3-1 victory over Colombia in an international friendly at Canberra, with Alanna Kennedy scoring the opening goal and the team delivering a strong second-half performance.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/soccer/kennedy-scores-for-the-matildas-with-classy-finish-20261128-p61i4p.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/matildas-live-updates-australia-vs-colombia-in-canberra/107435020"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/11a8e91efbf9fed5943be6baa3c51067995dffb8",
-  "publishedAt": "2026-11-28T07:25:57.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "dcc472b7edca527d",
-  "headline": "Bennett Butchers cites rising costs for closure after 127 years",
-  "summary": "Spalding's Bennett Butchers announced closure, blaming higher National Insurance and energy expenses for making the business financially unviable.",
-  "category": "business",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf7/live/56e49450-ea75-11f1-a828-d384c0290f6b.jpg",
-  "publishedAt": "2026-11-28T07:18:47.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "768123636c1ee07c",
-  "headline": "Bendigo Writers Festival apologises to author Abdel-Fattah",
-  "summary": "The Greater Bendigo City Council issued an apology after the festival infringed on the intellectual and artistic freedom of Palestinian-Australian writer Dr Randa Abdel-Fattah.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/bendigo-writers-festival-apology-randa-abdel-fattah/107438282"
-   }
-  ],
-  "publishedAt": "2026-11-28T06:43:59.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "817e5dac30c6c391",
-  "headline": "Snail surge threatens South Australian harvest",
-  "summary": "A rise in snail populations is creating problems for South Australian farmers amid expectations of a record-breaking grain harvest.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/snails-south-australia-harvest-eyre-yorke-peninsula/107420962"
-   }
-  ],
-  "publishedAt": "2026-11-28T06:08:05.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "1c437814930e05a6",
-  "headline": "Saudi Arabia adjusts Vision 2030 spending approach",
-  "summary": "Saudi Economic Minister Faisal Alibrahim said the kingdom is shifting from unrestricted spending to a more cost-effective delivery model for Vision 2030 projects.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
-   }
-  ],
-  "publishedAt": "2026-11-28T06:00:01.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "4890a67f2072fc94",
-  "headline": "Dangote Refinery plans $47 billion IPO, Africa's biggest listing",
-  "summary": "Nigeria's Dangote Refinery aims to go public in a blockbuster IPO that could value the company at about $47 billion, marking the continent's largest stock market listing.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html"
-   }
-  ],
-  "publishedAt": "2026-11-28T06:00:01.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "3fd609ace3c1ae39",
-  "headline": "Iran repeats attacks on ships to deter Hormuz traffic",
-  "summary": "At least six vessels have been hit twice in the past two months as Iran uses ‘double tapping’ tactics to discourage commercial navigation through the Strait of Hormuz.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa881301a-884a-4c3e-a768-041d674213eb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:41.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "526adb19b9b1d04d",
-  "headline": "US forces repel drone attack at RAF Lakenheath",
-  "summary": "New details reveal that US military personnel successfully defended RAF Lakenheath in Suffolk from an attempted drone intrusion earlier this month.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0b087609-aff1-4aa4-b054-92f58c806dd8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:41.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "aca3416ca144b669",
-  "headline": "Post-Brexit fishing quotas dominated by Dutch tycoon",
-  "summary": "A Dutch investor now controls less than one percent of UK fishing quotas, after smaller operators’ share fell from a quarter to under one percent by 2025.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7f26b6a7-7d9f-4e4e-9161-e250dceaf49c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:41.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "0540e1954b61780c",
-  "headline": "Mathematicians confront AI-driven research revolution",
-  "summary": "Advances in AI-assisted discovery are prompting mathematicians to reassess the role of human expertise as digital tools generate novel proofs and conjectures.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e8d60a0-cf20-49cc-9801-0007edb2352e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:32.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "8354cedda040e18d",
-  "headline": "Spain’s Pedro Sánchez battles migration and housing issues",
-  "summary": "Prime Minister Pedro Sánchez, a seasoned political survivor, faces mounting criticism over migration policy and housing shortages that could threaten his tenure.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff769d349-bb95-4e8f-8de8-41ed93ae16b6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:32.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "a65bc0ea53670f3b",
-  "headline": "‘Only in America’ and the myths that bind societies",
-  "summary": "An essay argues that diverse societies rely on shared myths, such as the ‘Only in America’ narrative, to maintain cohesion and collective identity.",
-  "category": "other",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc3fd9992-e679-4216-94ce-5b71b6976e2e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:32.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "f927c32661959f75",
-  "headline": "ICC faces biggest case as trial of former Philippines president Duterte proceeds",
-  "summary": "The International Criminal Court is under pressure as it conducts the largest trial in its history, hearing the case against former Philippines president Rodrigo Duterte. Critics aim to dismantle the court amid the high-profile proceedings.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc17407af-8b01-4fcd-9577-996118f1bb9c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:25.000Z",
-  "createdAt": "2026-11-28T20:50:08.339Z"
- },
- {
-  "id": "947cc083e146cc99",
-  "headline": "Five US multinationals pay more tax in Ireland than elsewhere",
-  "summary": "Analysis shows that five major American companies contribute the highest corporate tax revenues in Ireland, highlighting Dublin’s role as a tax hub for US firms.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/ec489542-0968-45d7-9dd7-985ad679f9b2"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F88d79929-71c4-4fc4-b6cb-b4fef7ae2379.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:15.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "1803ddbad71f354b",
-  "headline": "AI agents poised to challenge large corporations",
-  "summary": "Emerging AI agents could intensify competition for big businesses, though concerns remain about data privacy and the extent of user control.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8563cc59-4fce-48d3-b5e5-fbc5f86eb194.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-11-28T05:00:14.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
- },
- {
-  "id": "7bf24b8d57cf115b",
-  "headline": "MotoGP circuit plan saves 94 olive trees in Victoria",
-  "summary": "The Victorian government proposes transplanting 94 olive trees slated for removal to accommodate the MotoGP circuit, presenting a compromise between sport development and environmental preservation.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-11-28/trees-saved-for-adelaide-motogp-circuit/107437992"
-   }
-  ],
-  "publishedAt": "2026-11-28T04:44:15.000Z",
-  "createdAt": "2026-11-28T12:56:37.464Z"
  }
 ]
