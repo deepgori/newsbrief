@@ -1,5 +1,410 @@
 [
  {
+  "id": "ecbc2617c8e40e8d",
+  "headline": "CNBC survey shows policy split among US Democrats",
+  "summary": "A CNBC poll found Democrats differ on the urgency of issues such as Medicare for All, with members of the Democratic Socialists of America favouring faster action than other Democratic voters.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+   }
+  ],
+  "publishedAt": "2026-12-19T13:00:01.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "287750dd4bf37d11",
+  "headline": "US mail carrier pursues TikTok fame alongside postal job",
+  "summary": "Katrina Richardson, a USPS mail carrier earning $44,000 a year, is building a side career as a TikTok creator, saying she wants to give her life a fulfilling direction beyond her regular job.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
+   }
+  ],
+  "publishedAt": "2026-12-19T13:00:01.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "35c9edd30b7cc47c",
+  "headline": "Prince William to announce Earthshot Prize in Sydney next year",
+  "summary": "Prince William confirmed his first visit to Australia in 13 years to unveil the 2027 Earthshot Prize gala in Sydney, highlighting environmental action. The announcement was welcomed by Australian supporters including actress Cate Blanchett, singer Kylie Minogue and wildlife presenter Robert Irwin.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/europe/delighted-prince-william-announces-2027-australia-visit-his-first-in-13-years-20261220-p61no6.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2809%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/q_86%2Cf_auto/572d3cc52f58b56c19a315071eab7d69cdc53220",
+  "publishedAt": "2026-12-19T13:00:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "23043828832cae75",
+  "headline": "Five questions to consider before retiring",
+  "summary": "A MarketWatch guide outlines key questions retirees should answer to ensure a happy post-work life, stressing the need for purpose beyond a paycheck.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-29492890",
+  "publishedAt": "2026-12-19T13:00:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "59b12108bb09fa89",
+  "headline": "Analysts flag three stocks that could benefit from Democratic control of Congress",
+  "summary": "MarketWatch suggests that a shift to Democratic majorities may boost certain overlooked companies, highlighting potential winners as policy directions change.",
+  "category": "markets",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-40077870",
+  "publishedAt": "2026-12-19T12:30:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "d2645fde42bae146",
+  "headline": "Sixers upset in Big Bash after power surge backfires",
+  "summary": "In a Big Bash match, the Sixers called a power surge in the 15th over, but the move backfired as Kiwi quick Lockie Ferguson ripped through the middle order, handing the opposition a win.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/cricket/ruthless-thunder-over-sinks-sixers-in-big-bash-upset-20261219-p61nqk.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3300682715013672%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/07b4adfbee00ae6bc2514ef649da4fb6b8b2be2e",
+  "publishedAt": "2026-12-19T12:29:10.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "4aed00529c756e4a",
+  "headline": "Mathew Leckie makes first start for Melbourne City in scoreless derby",
+  "summary": "Former Socceroos forward Mathew Leckie returned to the starting XI for Melbourne City, playing his first match since a World Cup injury as the club held Melbourne Victory to a 0-0 draw in the Christmas Derby.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/soccer/christmas-derby-live-melbourne-victory-and-melbourne-city-face-off-at-aami-park-after-rough-start-to-a-league-season-20261219-p61nq7.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.45764909248055313%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_59/t_crop_custom/q_86%2Cf_auto/cdd2696570d1e5214583fb0c5d8860e2a1458b97",
+  "publishedAt": "2026-12-19T12:08:01.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "933722f7ef47c0b7",
+  "headline": "Disney CEO ties ‘Avengers: Doomsday’ to ‘One Disney’ growth strategy",
+  "summary": "Wall Street analysts note that CEO Josh D'Amaro’s ‘One Disney’ plan leverages franchise flywheels like the Avengers to boost revenue, while acknowledging that fresh content remains essential for long-term growth.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
+   }
+  ],
+  "publishedAt": "2026-12-19T12:00:01.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "a15c8c3e980cc11c",
+  "headline": "Cambridge University chancellor denies misconduct allegations over student kiss",
+  "summary": "Chris Smith, chancellor of Cambridge University, has stepped back from some duties after allegations of serious misconduct involving a kiss with a student, which he denies.",
+  "category": "other",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492"
+   }
+  ],
+  "publishedAt": "2026-12-19T11:55:17.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "28c34551460bfae8",
+  "headline": "China cancels Dune screenings after costume designer cites Dalai Lama inspiration",
+  "summary": "Chinese cinemas pulled advance screenings of ‘Dune: Part Three’ after the film’s costume designer said a monk-like robe was inspired by the Dalai Lama, prompting apologies from the studio and the cancellation of the premiere in several cities.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+  "publishedAt": "2026-12-19T11:37:12.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "aa285698ad9f386f",
+  "headline": "US defence bill deadlocked over Iran stand-off",
+  "summary": "Lawmakers remain split as Democrats push to curb former President Donald Trump’s military actions against Iran. The stalemate threatens to derail the US defence spending bill for the first time in 65 years, raising concerns over funding continuity for defence programmes.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35c95c90-0e05-4d00-8815-ae3e5eaf6583.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-19T11:00:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "5fc2a23dd9f0c861",
+  "headline": "AI helps run bootleg GTA VI on PCs",
+  "summary": "Fans have used artificial intelligence to get a console-only bootleg version of GTA VI working on personal computers. While the technical feat showcases AI’s creative potential, analysts say it is unlikely to have any material impact on official sales once the game launches.",
+  "category": "tech",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+   }
+  ],
+  "publishedAt": "2026-12-19T09:46:52.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "c2fac29645d52887",
+  "headline": "Australia’s migration intake hits multi-year low",
+  "summary": "New figures show net overseas migration has fallen sharply, driven by a steep decline in student visa arrivals. The drop pushes Australia’s overall migration intake to its lowest level in several years, prompting concerns about labour market and population growth impacts.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/net-overseas-migration-falls/vvq51ekql"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/acd7c0e/2147483647/strip/false/crop/5616x2580+0+582/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1e%2F86%2F1c750fba48179a93aae37db08ea1%2Fgettyimages-497127998.jpg",
+  "publishedAt": "2026-12-19T08:54:38.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "0731505951bfeeca",
+  "headline": "Inglis falls just short of century as Head scores Adelaide ton",
+  "summary": "Josh Inglis was dismissed for 99 on day three of the Adelaide Test while Travis Head went on to make a century. Both performances highlighted Australia’s reliance on individual resilience, but analysts noted the lack of big partnerships continues to undermine the team’s overall batting strength.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/heartbreak-as-inglis-falls-one-run-short-of-century-20261219-p61nqn.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/253f25fbe73a6dac945fbd541771b79034ed1b45",
+  "publishedAt": "2026-12-19T08:17:09.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "2c3b7e1b5053e819",
+  "headline": "Labor leader Gabrielle Williams warns of toxic party culture",
+  "summary": "In an interview, new Labor leader Gabrielle Williams criticised the legacy of former premier Daniel Andrews, describing an internal culture that discourages good people from joining the party. She pledged reforms to address the toxic environment and rebuild public trust.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/politics/victoria/tearing-apart-our-own-new-labor-leader-gabrielle-williams-takes-on-toxic-party-culture-20261219-p61nly.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3543%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_365%2C$y_215/t_crop_custom/q_86%2Cf_auto/dfe1b097da82672fe22b40b19a75451ae711b25b",
+  "publishedAt": "2026-12-19T08:00:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "fbbe5d23e8bb40e3",
+  "headline": "Marc Fennell’s book charts Britain’s colonial plunder",
+  "summary": "In his new book, Marc Fennell examines Britain’s history of cultural theft, from the Elgin Marbles to the Gweagal Shield. He blends humour with investigative journalism to highlight the ongoing debate over the return of stolen artefacts.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/books/first-a-podcast-then-a-tv-series-now-stuff-the-british-stole-is-an-enthralling-and-enlightening-book-20261219-p5zq6u.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5861%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_738/t_crop_custom/q_86%2Cf_auto/fed7f8e1f64397de8aa15e661dcbe1e7894269c6",
+  "publishedAt": "2026-12-19T08:00:00.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "0c90f191bbfec465",
+  "headline": "Google cleared to complete subsea cable linking South America and Australia",
+  "summary": "Regulators have approved Google’s plan to finish a subsea fibre-optic cable that will run between South America and Australia. The project is expected to boost internet capacity and security for Australian users while enhancing global connectivity.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/internet-boost-from-new-cable-20261219-p61nqg.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/f55167026135e25adf7e420fdd3ac8df81be3852",
+  "publishedAt": "2026-12-19T07:39:46.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "149acae2cf7eaf54",
+  "headline": "Aldi and Kmart suffer security incidents amid Australian cyber-attack wave",
+  "summary": "Aldi confirmed a “security incident” affecting some supplier systems, hours after Kmart apologised for a third-party data breach linked to a loyalty platform. The incidents add to a growing list of Australian retailers hit by cyber-security problems this year.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/companies/retail/aldi-reveals-supplier-system-incident-amid-kmart-hack-20261219-p61nqf"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/kmart-latest-brand-hit-by-a-hack-20261219-p61nqe.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.16834900506096157%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_122%2C$y_106/t_crop_custom/q_86%2Cf_jpg/df50bd0a9fc178181f3b5eca50ec9619ed3b9522",
+  "publishedAt": "2026-12-19T07:31:24.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "722a7dbff66ad85c",
+  "headline": "US considers deporting thousands of Somali refugees over security concerns",
+  "summary": "The US State Department has stated that Somali refugees pose a “persistent terrorist threat”, prompting plans to deport thousands. The move has sparked criticism from human-rights groups and raises questions about the United States’ refugee policy.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+  "publishedAt": "2026-12-19T07:27:23.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "19753a87e0f80443",
+  "headline": "Australian-ESA astronaut launch plan stalls over cost dispute",
+  "summary": "The Australian government and the European Space Agency could not agree on funding for a proposed astronaut mission, with the project estimated to cost around $100 million. The disagreement has delayed the launch, disappointing the national space sector.",
+  "category": "science",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688"
+   }
+  ],
+  "publishedAt": "2026-12-19T07:25:07.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "58f0d9bc2a785d86",
+  "headline": "Students discuss affordability of studying in Bristol",
+  "summary": "Students share how they manage living costs in Bristol, one of the UK’s least affordable rental markets. They describe coping strategies for high rent while pursuing their studies, shedding light on the financial pressures faced by university attendees in expensive cities.",
+  "category": "other",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5389/live/4a1d17b0-f970-11f1-bfa6-13e94cc62d08.jpg",
+  "publishedAt": "2026-12-19T07:20:07.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "d1b94f3e9860a7d4",
+  "headline": "Flat owners allege unfair service charge bills",
+  "summary": "Flat owners claim they have received back-dated service charge invoices that they consider excessive, with one resident reporting a bill exceeding four thousand pounds. The complaints highlight concerns over transparency and fairness in residential service charge practices.",
+  "category": "property",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54bc/live/7de02660-f875-11f1-8602-43a0ec90194e.jpg",
+  "publishedAt": "2026-12-19T07:12:39.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
+  "id": "7c61d545e2aab46a",
+  "headline": "Zac Lloyd extends lead in Sydney jockeys’ premiership",
+  "summary": "Zac Lloyd boosted his standing in the Sydney jockeys’ premiership by securing five victories at Randwick on Saturday. The string of wins further widened his lead in the season-long competition among the city’s top riders.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/racing/lloyd-riding-on-after-turning-up-heat-on-j-mac-with-five-time-at-randwick-20261219-p61np2.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2177220394736842%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/f94fa9c42a488e27d56247c76a1b7492912e6664",
+  "publishedAt": "2026-12-19T07:12:01.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
+ },
+ {
   "id": "cdd67e16182deadf",
   "headline": "Israeli PM says troops will stay in Gaza for a very long time",
   "summary": "Prime Minister Gadi Eisenkot said Israeli forces will remain in Gaza for an extended period as military operations continue, following fresh arms deliveries from the United States.",
@@ -15,6 +420,23 @@
   "imageUrl": "https://assets.sbs.com.au/dims4/default/1e86cb7/2147483647/strip/false/crop/5184x2382+0+537/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fa4%2Fe77c0d7d42baabb40bbb000d1a0f%2F20261218160236672700-original.jpg",
   "publishedAt": "2026-12-19T07:02:17.000Z",
   "createdAt": "2026-12-19T07:02:53.113Z"
+ },
+ {
+  "id": "018397824472ab4f",
+  "headline": "Survey asks how much Australians spend on Christmas gifts",
+  "summary": "A new poll invites people to reveal their total Christmas present expenditure. The questionnaire aims to gauge typical holiday spending habits as shoppers rush to buy gifts during the festive season.",
+  "category": "economy",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84c/live/1564c240-fa18-11f1-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-19T06:39:30.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
  },
  {
   "id": "60446c06f43fcd09",
@@ -1279,6 +1701,23 @@
   ],
   "publishedAt": "2026-12-18T21:06:31.000Z",
   "createdAt": "2026-12-18T22:43:31.418Z"
+ },
+ {
+  "id": "e49e5ec35e12199f",
+  "headline": "Woolworths hit by cyber attack causing produce waste",
+  "summary": "Hackers disrupted Woolworths' IT systems, leading the retailer to dump fresh produce and leaving shoppers with empty shelves. The incident has been described as stealing Australia’s Christmas, highlighting the impact of cyber-crime on food supply chains and consumer access.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdaac1403-ab3c-4184-a2e2-83b68a522769.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-18T21:00:09.000Z",
+  "createdAt": "2026-12-19T13:10:54.702Z"
  },
  {
   "id": "b8ab37984cdc1200",
@@ -22728,458 +23167,5 @@
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
   "publishedAt": "2026-12-12T13:56:31.000Z",
   "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "e13dd6eebf2167ea",
-  "headline": "Fauna Robotics aims to put humanoid robots in homes",
-  "summary": "Fauna Robotics CEO Rob Cochran says the company’s “north star” is to create a robot for every household, though its humanoid prototypes still have a way to go before mass adoption.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T13:00:01.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "dfac0f6d0029ab74",
-  "headline": "16-year-old earns $23,000 in a day from AI side hustle",
-  "summary": "Evan Coxon, a 16-year-old from Boise, Idaho, built an AI-driven side business that generated $23,000 in a single day, illustrating how artificial intelligence can enable rapid entrepreneurial earnings for young creators.",
-  "category": "business",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T13:00:01.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "ece0fc56aa4c6343",
-  "headline": "Infant delivered by C-section after parents killed in Gaza strike",
-  "summary": "A baby boy was born via emergency C-section at a Gaza hospital after his parents were killed in an Israeli air strike, according to medical staff.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
-  "publishedAt": "2026-12-12T12:44:39.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "4c3b4095ffd1444d",
-  "headline": "Manheim expands ahead of US used-car market growth",
-  "summary": "Manheim, the United States' largest used-car auction, is investing in new technology and facilities to handle an expected flow of nearly 12 million used vehicles by 2026. The move aims to protect its market share from rivals such as Carvana, which has been gaining attention.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T12:00:01.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "bfe5a21f05c1a04a",
-  "headline": "Cyber-attack surge drives hiring rush in security firms",
-  "summary": "A wave of cyber-attacks has left security companies scrambling to recruit talent, with many firms reporting staff shortages and round-the-clock hiring drives. The pressure is intensifying as businesses across Washington seek to bolster defences against increasingly sophisticated threats.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T12:00:01.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "900c300c5e83cd70",
-  "headline": "Resale sites list $300 tickets for upcoming Avengers and Dune films",
-  "summary": "Ticket resale platforms are seeing a surge in listings priced up to $300 as fans scramble for seats ahead of the releases of \"Avengers: Doomsday\" and \"Dune: Part Three\".",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T12:00:01.000Z",
-  "createdAt": "2026-12-13T14:23:50.692Z"
- },
- {
-  "id": "d2bdfd00a040901e",
-  "headline": "US shoppers stockpile goods after tech outages",
-  "summary": "Following weeks of widespread computer outages, US consumers have begun hoarding essential items and cancelling flights, according to retailers. The panic-buying trend reflects growing anxiety over supply-chain disruptions linked to recent technology failures.",
-  "category": "economy",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdab2957b-3967-470e-8672-e1569e3ab969.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-12T11:00:08.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "27b5b0adbe141cf8",
-  "headline": "Australia-New Zealand Test in Perth heads for dramatic finish",
-  "summary": "Day four of the first Test between Australia and New Zealand in Perth saw a steady contest, with both sides poised for a decisive showdown on the final day. Australia aims to avoid a rare first-innings defeat, while New Zealand looks to press for a win.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC Sport",
-    "url": "https://www.abc.net.au/news/2026-12-12/australia-new-zealand-first-test-day-four-quick-hits/107489902"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/seesawing-perth-test-reaches-day-five-20261213-p61lzr.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/fe9f354327705332cc8a013bf677f25a89b7a67a",
-  "publishedAt": "2026-12-12T10:25:50.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "78493272ede34fad",
-  "headline": "Lincolnshire council expands free Christmas events for children",
-  "summary": "Lincolnshire County Council is planning to broaden a scheme that offers free Christmas activities for children who receive free school meals, aiming to provide festive experiences for families facing financial hardship during the holiday season.",
-  "category": "other",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/c70a0690-f55e-11f1-a67a-55122d942ca0.jpg",
-  "publishedAt": "2026-12-12T09:17:46.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "8cf94d7b95d248a4",
-  "headline": "East Yorkshire food banks strain under rising demand",
-  "summary": "Food banks in East Yorkshire are under increasing pressure as demand surges and donations fall, prompting concerns that shortages could lead to higher rates of shoplifting in the area.",
-  "category": "other",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/e7175b60-f55c-11f1-a67a-55122d942ca0.jpg",
-  "publishedAt": "2026-12-12T09:07:35.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "c49b48e71792e653",
-  "headline": "Two wrecking yards catch fire in Adelaide's north",
-  "summary": "Separate fires broke out at two vehicle wrecking yards in Adelaide's northern suburbs on Saturday, causing an estimated $200,000 in damage. Firefighters responded to both sites, containing the blazes without reported injuries.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-12/two-car-wrecker-fires-in-northern-suburbs/107493072"
-   }
-  ],
-  "publishedAt": "2026-12-12T08:09:13.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "c2965e0479006fdc",
-  "headline": "NGV Gala previews 2026 triennial with art and fashion",
-  "summary": "The NGV Gala showcased contemporary art, design, fashion and food, offering an exclusive preview of the upcoming NGV Triennial in 2026. The event highlighted the museum's upcoming program and attracted a high-profile audience.",
-  "category": "entertainment",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/ngv-gala-orange-carpet-2026-20261212-p61lyj.html"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/life-and-luxury/arts-and-culture/high-society-and-heavyweight-benefactors-come-out-to-play-at-the-ngv-gala-20261213-p61m0p"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1795%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/8a170dac1c90aa8a3dc30cdc7d0c7f81d5b8693e",
-  "publishedAt": "2026-12-12T08:06:57.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "c2e34775f5b7c407",
-  "headline": "London artist iKeda hailed as pop’s new dancehall queen",
-  "summary": "Rising London musician iKeda, a Central Saint Martins fine-art graduate, has been dubbed the “second coming of M.I.A.” by fans. Her eclectic style blends visual art and dancehall influences, positioning her as a fresh voice in pop music.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/culture/music/wanna-call-ikeda-the-second-coming-of-m-i-a-she-s-fine-with-it-20261212-p61jvw.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.37436824462208257%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_569%2C$y_251/t_crop_custom/q_86%2Cf_auto/fe178b8d8eab48e73d6ca394940e4e7f948c376c",
-  "publishedAt": "2026-12-12T08:00:00.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "656438561fe96621",
-  "headline": "Family of Fiji stabbing victim seeks answers two years on",
-  "summary": "Two years after Jason’s stabbing death in Fiji, his family says newly released DFAT documents reveal contradictions in the police investigation. They argue the official suicide ruling remains questionable and call for a fresh inquiry.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/queensland/two-years-after-jason-s-stabbing-death-in-fiji-his-family-is-still-seeking-answers-20261212-p61lq3.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.564681884855152%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_189%2C$y_13/t_crop_custom/q_86%2Cf_auto/fe82abb6567fd078cd74953758260b33423a0315",
-  "publishedAt": "2026-12-12T08:00:00.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "56ac22186ea7ea15",
-  "headline": "Analysis shows stark political divides across Victorian polling booths",
-  "summary": "A review of Victorian polling booth results highlights areas of strong Liberal support in Toorak, unexpected Green gains in Tarneit, and a town where One Nation secured 73% of the vote, illustrating the state’s political fragmentation.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/toorak-s-blue-wall-tarneit-s-green-surprise-and-the-town-that-went-73-percent-one-nation-20261212-p61lt6.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_44/t_crop_custom/q_86%2Cf_auto/8eaa1a072bfc9a19329457644e9f743a17d068c9",
-  "publishedAt": "2026-12-12T08:00:00.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "298b31051c040d53",
-  "headline": "Explosion at Serbian explosives factory injures hundreds",
-  "summary": "A massive blast at the Prva Iskra Baric explosives plant near Belgrade caused extensive damage, injuring around 700 people and killing several. Fires spread to nearby homes, prompting evacuations of the town of about 6,000 residents. Authorities are battling blazes and assessing casualties.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/powerful-blast-at-serbian-explosives-factory-injures-many-20261212-p61lyx.html"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/hundreds-injured-explosion-serbian-explosives-factory/irujlacvv"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/8c6f6b6243aa4514cac427f8933fc163357547a9",
-  "publishedAt": "2026-12-12T07:59:12.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "1cddca6c6f96e76f",
-  "headline": "Commonwealth Bank reports app and internet banking issue recovering",
-  "summary": "Commonwealth Bank confirmed that problems affecting its NetBank platform and mobile app are being resolved. The bank said there is no evidence the disruptions are linked to a cyber incident.",
-  "category": "markets",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
-   }
-  ],
-  "publishedAt": "2026-12-12T07:52:58.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "95fc708761739f8c",
-  "headline": "Gotye sues rapper Doechii over unlicensed sample",
-  "summary": "Australian singer Gotye has filed a lawsuit against rapper Doechii, alleging that her track “Anxiety” used an unlicensed sample of his hit “Somebody That I Used To Know.” The case centres on copyright infringement claims.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/life-and-luxury/arts-and-culture/gotye-sues-grammy-winner-doechii-for-15m-over-somebody-sample-20261212-p61lxs"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
-  "publishedAt": "2026-12-12T07:42:08.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "0fc50650c715c295",
-  "headline": "Ryanair and Jet2 disclose data breaches affecting hundreds of thousands",
-  "summary": "Ryanair reported a breach affecting about 500,000 passengers, while Jet2 confirmed that personal data of 75,000 customers was compromised. Both airlines are investigating the incidents and notifying affected travellers.",
-  "category": "tech",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-  "publishedAt": "2026-12-12T07:37:42.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "3a2c9d03a0b1e2f1",
-  "headline": "Surf-aware tips highlight hidden dangers at quieter beaches",
-  "summary": "While surf culture is a key part of Australian life, experts warn that less-crowded beaches can pose unexpected risks. Awareness of rip currents and local conditions can help prevent accidents.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/being-surf-aware-is-a-lifesaver-20261212-p61k5e.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2298%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/8032a4a3ad52267d51c46f73e26e1e2f6f8f06a3",
-  "publishedAt": "2026-12-12T07:30:00.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "08390819248bb023",
-  "headline": "Tasmanian government cyber attack finds no personal data breach",
-  "summary": "The Tasmanian government confirmed a cyber intrusion but said no personal information was accessed or compromised. Authorities are investigating the incident and have taken steps to secure systems.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
-   }
-  ],
-  "publishedAt": "2026-12-12T07:29:24.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "a4f2b282bc7d20fa",
-  "headline": "Kirkbi to acquire remaining Merlin shares",
-  "summary": "Kirkbi, the investment arm of Lego's owners, announced plans to purchase the remaining 52.5 % of shares in UK theme-park operator Merlin, completing its takeover of the company that runs attractions such as Alton Towers and Legoland.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
-  "publishedAt": "2026-12-12T07:25:38.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "8a89bcf8433938cf",
-  "headline": "Freedman’s Decorum wins consolation race after flashback performance",
-  "summary": "Trainer Michael Freedman guided Decorum to a consolation victory in the $10 million Golden Eagle after a close finish in October, overcoming earlier doubts about the horse’s form.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/racing/freedman-survives-flashbacks-before-decorum-brings-consolation-win-20261212-p61lxm.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.353%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/eb76bebe5157068140d68ec9d5eac69073fa4630",
-  "publishedAt": "2026-12-12T07:06:25.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "a117a8c3870391b6",
-  "headline": "Recycling centre offers free toy swaps for affordable Christmas gifting",
-  "summary": "A local recycling centre has set up two donation containers for families to drop off or exchange toys, aiming to make the festive season cheaper for households.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba86/live/4b995370-f4ba-11f1-adce-d13ac0b54061.png",
-  "publishedAt": "2026-12-12T07:05:58.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
- },
- {
-  "id": "f069ce02ea6e70ca",
-  "headline": "Mechanics warn DIY car repairs from social media can be hazardous",
-  "summary": "Garage owners report a rise in motorists attempting self-repair after watching online tutorials, highlighting safety risks and potential damage to vehicles.",
-  "category": "tech",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c88/live/4f7eb890-f5fa-11f1-be2f-bd5c85e46cfc.jpg",
-  "publishedAt": "2026-12-12T07:05:38.000Z",
-  "createdAt": "2026-12-12T08:57:57.712Z"
  }
 ]
