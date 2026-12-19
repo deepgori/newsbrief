@@ -1,5 +1,623 @@
 [
  {
+  "id": "af72cba950adfef9",
+  "headline": "Aldi reports internal IT security breach",
+  "summary": "Aldi confirmed its internal IT systems were hit by a security breach. The company said no customer data was compromised, but the incident highlights ongoing cyber risks for retailers.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/aldi-falls-victim-to-security-breach-20261220-p61nqx.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4ab1959f8975f91c3a0d34cf1263148a63d47e10",
+  "publishedAt": "2026-12-19T20:35:57.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "6e0af44412fd4ec4",
+  "headline": "Qantas Link pilots to strike, causing passenger delays",
+  "summary": "Pilots at Qantas Link have announced industrial action ahead of Christmas, which could disrupt flights before and after the holiday period. The strike adds pressure on the airline during a busy travel season.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/passengers-face-delays-as-pilots-strike-20261220-p61nqv.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/f12f4769623b13e7be0a5bbf211190c64479b506",
+  "publishedAt": "2026-12-19T20:35:40.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "cce6dc95937b13de",
+  "headline": "Man critically injured after incident in Sydney’s Inner West",
+  "summary": "A man was taken to hospital with critical injuries following an incident in Petersham, Sydney’s Inner West. Police are investigating the circumstances surrounding the event.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/man-critically-injured-after-incident-in-sydney-s-inner-west-20261220-p61nqw.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/fc5ab219e4fc357f25a4344498a9e41b1203eaa2",
+  "publishedAt": "2026-12-19T20:35:21.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "d181b59c6f537254",
+  "headline": "Melania Trump denounces lawmaker’s unsubstantiated Epstein claims",
+  "summary": "Former first lady Melania Trump accused a Republican lawmaker of spreading “baseless lies” about the Jeffrey Epstein files, rejecting suggestions that the documents contain embarrassing revelations about her.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files-20261220-p61nqq"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.21528766009351494%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7fea0b8ae4b368ea69c6300749ad5c464c594dd9",
+  "publishedAt": "2026-12-19T20:30:23.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "4ad336736ad20a27",
+  "headline": "Brown Brothers prosecco recalled over mislabelled alcohol content",
+  "summary": "Bottles of Brown Brothers prosecco were recalled after being incorrectly labelled as alcohol-free, despite containing 11.5% alcohol. The recall aims to correct the labelling error and ensure consumer safety.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930"
+   }
+  ],
+  "publishedAt": "2026-12-19T20:16:17.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "3b1c59658fee4bcb",
+  "headline": "Victim of 19th-century murder receives graveside justice in Victoria",
+  "summary": "A long-standing injustice from the 1800s was addressed when a graveside ceremony honoured a murder victim in central Victoria, shedding light on a historic case that had been concealed for over a century.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582"
+   }
+  ],
+  "publishedAt": "2026-12-19T19:35:24.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "f91fc6b0212b44f5",
+  "headline": "GLP-1 weight-loss drugs bring new stigma for users",
+  "summary": "As GLP-1 medications become popular for weight loss, users report facing stigma and pressure beyond the health benefits, highlighting social challenges linked to the drugs’ growing use.",
+  "category": "health",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/ozempic-shaming-uncomfortable-side-of-weight-loss-drug-boom/20du52uhr"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/ccd99fd/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2F43%2Fb49782e1438e89731fe0721b0485%2Fgfx-111226-weight-loss-drug-shame-header-v4-1.png",
+  "publishedAt": "2026-12-19T19:34:07.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "a28755f67b69beb2",
+  "headline": "Australians grapple with grief during Christmas season",
+  "summary": "For many Australians who have lost loved ones, the festive period can intensify feelings of grief and expectation, prompting discussions about mental health support during the holidays.",
+  "category": "health",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/grief-during-the-holidays-christmas/t8cq7tbpc"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/bffe209/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F20%2Ffed12f9643868e232458e1317f0a%2Fgfx-271126-grief-over-holidays-lead-image-v4.png",
+  "publishedAt": "2026-12-19T19:33:49.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "0b4c2280e43d30e0",
+  "headline": "Jewish community worries about antisemitic threats after royal commission",
+  "summary": "Following the royal commission into antisemitism, a prominent Jewish Australian says safety remains a top concern as fears of terror attacks persist across the community.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820"
+   }
+  ],
+  "publishedAt": "2026-12-19T19:33:35.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "1aef6210b7bb0355",
+  "headline": "Houthis threaten Red Sea ports after Saudi strikes",
+  "summary": "After Saudi-led strikes killed seven people in Yemen’s capital, Houthi forces warned they would target Red Sea ports and have attacked Saudi Arabia’s power grid, raising regional security concerns.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
+   }
+  ],
+  "publishedAt": "2026-12-19T19:28:03.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "b0a4ca564b5a5383",
+  "headline": "William Tyrrell case reaches potential breakthrough after 12 years",
+  "summary": "The long-running mystery of missing boy William Tyrrell may finally see answers this week, as new investigations aim to resolve one of Australia’s most baffling cases.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968"
+   }
+  ],
+  "publishedAt": "2026-12-19T19:21:16.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "c888c6ecc5ebea1c",
+  "headline": "Top US Democrat outraged by $6bn arms sale to Israel",
+  "summary": "A leading Democratic lawmaker expressed outrage over the US State Department’s plan to sell $7.8 billion worth of weapons to four allies, including a large arms package to Israel.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+  "publishedAt": "2026-12-19T19:12:38.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "40d44650c2fdc5ac",
+  "headline": "Food charities see rising demand as donations fall",
+  "summary": "Charities supporting people in need report increasing demand for food assistance while donations have dropped, prompting calls for more community support.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396"
+   }
+  ],
+  "publishedAt": "2026-12-19T19:12:28.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "e2128a565b5eb9b6",
+  "headline": "Anglo American copper mine in Chile ordered to halt operations after spill",
+  "summary": "Chile's environmental regulator has ordered a 10-day suspension of Anglo American's copper mine east of Santiago following a spill, impacting production.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-19T19:07:20.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "3980c1db5b8361dd",
+  "headline": "Primary school’s radical play area sparks debate over its future",
+  "summary": "A school that revived attendance and reduced playground violence with an old-fashioned play space now faces a principal’s push to shut it down.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland/these-students-took-a-radical-approach-to-play-the-principal-wants-to-shut-it-down-20261220-p61lpq.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/89374c0521074aeec50eae5a0b5ad735e0318109343b8ac58509af777efdb00a",
+  "publishedAt": "2026-12-19T19:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "9f7ee3ac5d9949d0",
+  "headline": "Romania blames Russia for Black Sea drone attacks on commercial ships",
+  "summary": "Romania's president says Russia launched drone strikes on three commercial vessels in the Black Sea, raising regional security concerns.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+  "publishedAt": "2026-12-19T18:51:13.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "69dae3b3e5c12899",
+  "headline": "Monash IVF patients fear data may be on dark web after breach concerns",
+  "summary": "Australia's second-largest IVF provider faces criticism as patients worry their personal and medical details could be exposed online following a data breach scare.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/panic-stations-monash-ivf-patients-fearful-and-angry-as-its-image-falls-apart-like-jenga-20261220-p61myd.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1%2C$y_0/t_crop_custom/q_86%2Cf_auto/792e24a24a8a4071b7f2d67cea3290b526689484",
+  "publishedAt": "2026-12-19T18:50:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "946e527f279c5e57",
+  "headline": "Chef murder in New York sparks anger in Asian American community",
+  "summary": "The killing of a New York chef has become a flashpoint for Asian American activists, highlighting longstanding concerns about violence and silence in the community.",
+  "category": "world",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:45:30.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "ecb75de8fa3ff67c",
+  "headline": "Matthew Dellavedova reaches 100-win milestone this season",
+  "summary": "Australian basketball star Matthew Dellavedova records his 100th win of the season, joining an elite group of players with the achievement.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:43:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "5980342dfd4dfe9a",
+  "headline": "Australian indie game Loftia raises millions in funding",
+  "summary": "Developers of the solarpunk game Loftia secure multi-million dollar investment, building on a vibrant social media following and ambitious design goals.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:30:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "3ca6db25e37fdc36",
+  "headline": "Experts advise solo Christmas spenders to focus on personal needs",
+  "summary": "Psychologists suggest practical tips for those spending the holidays alone, emphasizing self-care and realistic expectations to enjoy the season.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:30:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "e453a4e6c9aa5a08",
+  "headline": "Loneliness and AI chatbots prompt Australians to seek meaning",
+  "summary": "Commentators explore how increasing isolation and the rise of AI chatbots affect Australians' search for purpose and connection during the festive period.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/lifestyle/life-and-relationships/in-an-age-of-loneliness-and-ai-chatbots-where-do-australians-find-meaning-20261220-p61mcx.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.22904418526622103%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_97/t_crop_custom/q_86%2Cf_auto/551386d1c850d663fef5b5c69a5830e63c0e4de0",
+  "publishedAt": "2026-12-19T18:30:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "8347a7809d1dc0a6",
+  "headline": "Gruen team reveals biggest Christmas advertising scam",
+  "summary": "The advertising panel behind the ABC’s Gruen show investigates the most significant Christmas-time marketing ploy, exposing tactics used to boost sales.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/tv-and-radio/want-to-know-the-biggest-christmas-con-the-gruen-team-have-the-answers-20261220-p61myx.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.20797527045520692%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_92%2C$y_113/t_crop_custom/q_86%2Cf_auto/fb5432f01d3da4fba4532a02a2d395115a85ce92",
+  "publishedAt": "2026-12-19T18:30:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "4821a557f090ea2f",
+  "headline": "Two-thousand-year-old Christmas story still resonates",
+  "summary": "Writers reflect on the enduring appeal of the Christmas narrative, noting its continued cultural relevance after two millennia.",
+  "category": "other",
+  "region": "australia",
+  "importance": 1,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/lifestyle/life-and-relationships/two-thousand-years-on-the-christmas-story-still-calls-us-home-20261220-p61n3y.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3912%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_239/t_crop_custom/q_86%2Cf_jpg/b0b7b80c5bc49305b765687a3b8e544e57e2f50e",
+  "publishedAt": "2026-12-19T18:30:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "9f335011a081604b",
+  "headline": "Wall Street rally follows volatile week, cash discipline praised",
+  "summary": "Analysts say the recent market bounce after a sharp sell-off highlights the value of holding cash and deploying it when others are selling.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:19:58.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "7f565a5f7fd16c82",
+  "headline": "High-density housing plans paused as planning minister takes control",
+  "summary": "Over 50 development applications for high-density housing are redirected to the planning minister, putting city-wide activity centre projects on hold.",
+  "category": "property",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/politics/victoria/high-density-housing-plans-on-hold-as-activity-centre-plan-put-on-the-chopping-block-20261220-p61nmr.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/ce8b29619b086a817b4f72eee00001703085aaf9",
+  "publishedAt": "2026-12-19T18:01:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "bbb438bbe6ee04a3",
+  "headline": "Secondi vintage furniture shop sells out within hours",
+  "summary": "Secondi, a vintage furniture retailer founded by Emma Lunn as a COVID-era side hustle, reports that its second-hand chairs, mirrors and other objects are snapped up within hours of listing. The rapid turnover highlights strong consumer appetite for affordable, sustainably sourced home goods and the potential for niche online retailers to scale quickly in Australia.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/life-and-luxury/design/the-australian-vintage-furniture-shop-that-sells-out-in-hours-20261220-p60lxl"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.20742018518518518%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_139%2C$y_71/t_crop_custom/q_86%2Cf_auto/06c5a9bcad66872c2d3811f3c068e49482683df7",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "b23d1d1d450cbf5b",
+  "headline": "Lab-grown duck eyed for Australian menus amid uncertain demand",
+  "summary": "Companies in several countries, including Australia, are developing lab-grown duck meat as a potential menu item. While the technology promises reduced environmental impact, critics note challenges such as consumer acceptance and a recent decline in investment for cultured meat ventures. The product remains in trial phases with no clear timeline for commercial rollout.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "1734e20e66c76307",
+  "headline": "Experts urge Australia to plan for cyber-induced supermarket shortages",
+  "summary": "Rising cyber-attack incidents that have emptied supermarket shelves abroad are prompting Australian experts to call for national emergency-preparedness campaigns. They point to programmes in the UK, New Zealand and Canada that educate consumers on stockpiling and alternative supply options, arguing similar measures could mitigate disruption if Australian retailers face similar attacks.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "da17473e260dde74",
+  "headline": "AI hype spills into Christmas meals, warns SMH",
+  "summary": "A SMH commentary reflects on a year where artificial intelligence has moved from finance and data breaches to targeting holiday traditions, suggesting AI-generated content could soon influence what Australians eat for Christmas. The piece cautions consumers to stay aware of AI-driven marketing and the broader societal impacts of rapid AI adoption.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/companies/how-the-year-of-ai-pocalypse-ate-your-christmas-lunch-20261220-p61j82.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_104%2C$y_0/t_crop_custom/q_86%2Cf_auto/2f630311c61df52717be9652951bca2890567142",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "8f45b06713255555",
+  "headline": "Australia spent more than $500 million on Nauru detention in past year",
+  "summary": "Newly released documents reveal that Australia allocated over $500 million to offshore detention programmes on Nauru during the last 12 months. The figures shed light on the scale of funding for the controversial system, prompting renewed debate over its cost-effectiveness and humanitarian implications.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "e16596c9736b7604",
+  "headline": "Apartment complex evolves into self-made village amid social isolation",
+  "summary": "Residents of a newly built apartment block have transformed the development into a close-knit village, organising communal activities and shared spaces to combat rising social isolation. The grassroots initiative demonstrates how design and resident engagement can foster community spirit in high-density housing.",
+  "category": "property",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"
+   }
+  ],
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "45b10da7aa3cf83d",
+  "headline": "Tips to avoid disappointing cruise shore excursions",
+  "summary": "A SMH guide advises travellers to research cruise shore excursions thoroughly, checking operator reviews, activity suitability and booking policies. By planning ahead and selecting reputable providers, passengers can reduce the risk of sub-par experiences and make the most of limited time at each port.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/traveller/reviews-and-advice/how-to-ensure-your-next-cruise-shore-excursion-isn-t-a-flop-20261220-p5znfj.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_53/t_crop_custom/q_86%2Cf_jpg/f303625180ec7c50f4b201a22dbf268c654788d5",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "7dac580bf68ade8e",
+  "headline": "Australia’s oldest museum restores world’s largest bird-beauty salon",
+  "summary": "The Australian Museum, preparing for its 200th anniversary, is restoring a collection of over 600 bird specimens housed in what is described as the world’s largest beauty salon for birds. The project highlights the institution’s commitment to preserving natural history and engaging the public with unique displays.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/art-and-design/inside-world-s-largest-beauty-salon-for-birds-as-australia-s-oldest-museum-prepares-for-200th-birthday-20261220-p61k82.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.1793091771080257%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_63/t_crop_custom/q_86%2Cf_auto/d1104275cd80d67fdf07ccada06b30e30a723ad4",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "2efeb9aae5941bad",
+  "headline": "Battery recycler Ecocycle receives $10m grant amid audit allegations",
+  "summary": "Ecocycle, a battery recycling company, has been awarded a $10 million government grant despite facing accusations of mishandling batteries and failing to comply with audit requirements. The grant approval has sparked criticism and raised questions about oversight of the firm’s operations.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/recycling-giant-gets-10m-grant-despite-audit-mystery-20261220-p61ly1.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/cfb4dd3d6c85236a834faf5cda64c3dd639719fb",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "d80fb57aaf9035ac",
+  "headline": "Former Commonwealth Bank executive buys Bellevue Hill mansion for $30.75m",
+  "summary": "A retired Commonwealth Bank executive has purchased an architecturally designed mansion in Bellevue Hill, eastern Sydney, for $30.75 million. The previous owner was known for running a luxury car dealership, marking a high-profile property transaction in the Australian market.",
+  "category": "property",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/property/news/former-commonwealth-bank-exec-pays-30-75m-for-bellevue-hill-mansion-20261220-p61m8v.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.6537037037037037%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/10ab6eb5e4821279db3dc5e819005cb34c7a03d0",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
+  "id": "87fc9df3a288fe8b",
+  "headline": "Australian tourist dies after entering onsen alone in Japan",
+  "summary": "Bernie Southwood-Jones died while using a hotel onsen in Japan during a family holiday. She had been enjoying local bath houses before the incident. Her family issued a warning about the risks of solitary use of such facilities.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/mum-had-so-much-more-life-to-live-family-s-warning-after-australian-s-shock-death-in-japan-20261220-p61mit.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.19540670666907978%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_264%2C$y_203/t_crop_custom/q_86%2Cf_auto/224b38778c091dcc22f4c6ff14a1ed8f06cae654",
+  "publishedAt": "2026-12-19T18:00:00.000Z",
+  "createdAt": "2026-12-19T20:36:15.219Z"
+ },
+ {
   "id": "0c98fa87f2ad5f8e",
   "headline": "Rinehart’s $8m pledge triggers fundraising race ahead of 2028 election",
   "summary": "Gina Rinehart’s pledge of eight million dollars has sparked a progressive fundraising frenzy, setting the stage for an unprecedented spending battle to shape the fate of the Albanese government at the 2028 federal election.",
@@ -222,6 +840,10 @@
    {
     "name": "BBC",
     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/prince-william-expected-to-visit-australia-as-sydney-named-host-of-2027-earthshot-prize/axniy22mb"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.2809%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/q_86%2Cf_auto/572d3cc52f58b56c19a315071eab7d69cdc53220",
@@ -23009,221 +23631,5 @@
   ],
   "publishedAt": "2026-12-12T21:17:46.000Z",
   "createdAt": "2026-12-13T14:23:50.692Z"
- },
- {
-  "id": "752666dedde3359c",
-  "headline": "BBL kicks off in India as Scorchers beat Renegades",
-  "summary": "The Big Bash League opens overseas with a match in India, where the Scorchers recovered from a shaky start to defeat the Renegades, marking the first BBL game played outside Australia.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC Sport",
-    "url": "https://www.abc.net.au/news/2026-12-13/bbl-season-starts-in-india-with-scorchers-beating-renegades/107493784"
-   }
-  ],
-  "publishedAt": "2026-12-12T20:32:03.000Z",
-  "createdAt": "2026-12-13T14:23:50.692Z"
- },
- {
-  "id": "f9260f15fabdf6b6",
-  "headline": "Trump expected to sign Vietnam trade deal at G20 summit",
-  "summary": "President Donald Trump is slated to sign a trade agreement with Vietnam during the G20 summit in Florida, alongside a meeting with Chinese leader Xi Jinping.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T20:28:14.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "a7353a25dcf00447",
-  "headline": "Nicky Hilton lobster comment sparks etiquette debate",
-  "summary": "Comments by socialite Nicky Hilton about her nanny on a podcast have ignited discussion over elite etiquette and perceived ignorance amid a cost-of-living crisis.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/north-america/the-nicky-hilton-lobster-outrage-sums-up-2026-20261213-p61lzh"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4760026215975011%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_460%2C$y_92/t_crop_custom/q_86%2Cf_auto/e684b51808b187296f937221d1e4254177c68743",
-  "publishedAt": "2026-12-12T20:28:04.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "5d460d2554d92408",
-  "headline": "Victorian gun licence applications face four-month processing delay",
-  "summary": "New firearm licence applications in Victoria now take on average more than four months to process, on top of a mandatory 28-day waiting period, prompting concerns from gun owners about the lengthy timeline.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958"
-   }
-  ],
-  "publishedAt": "2026-12-12T20:14:36.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "5ca4a3092d707df7",
-  "headline": "Australian prodigy Cameron Myers eyes 2028 Olympic target",
-  "summary": "Young athlete Cameron Myers, who set a world-record time in the 1500m, says his focus is on achieving a personal best before turning to the 2028 Los Angeles Olympics.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/athletics-cameron-myers-2027-world-championships-australia/107492930"
-   }
-  ],
-  "publishedAt": "2026-12-12T20:05:29.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "0088bba46faf3810",
-  "headline": "Iran war adds $2,340 cost to American families, Fed hikes risk inflation",
-  "summary": "The ongoing conflict in Iran is estimated to cost each American household $2,340, with Federal Reserve rate hikes potentially worsening inflation pressures.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-16896310",
-  "publishedAt": "2026-12-12T19:50:00.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "8a01efe2869fdf26",
-  "headline": "Long-nosed potoroo feared extinct after Grampians fires",
-  "summary": "Surveys in Grampians National Park have failed to locate the vulnerable long-nosed potoroo for over a year, raising concerns the species may be locally extinct following recent bushfires.",
-  "category": "science",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634"
-   }
-  ],
-  "publishedAt": "2026-12-12T19:09:08.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "d707797f3b84b168",
-  "headline": "Belgian prime minister resigns after budget talks collapse",
-  "summary": "Bart De Wever stepped down as Belgium’s prime minister following months of stalled negotiations over the national budget, prompting a political reshuffle.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-  "publishedAt": "2026-12-12T19:03:04.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "f6a8dae1bf66f30f",
-  "headline": "Malaysian influencers confront refugees in online videos",
-  "summary": "Content creators in Malaysia are posting videos that confront and scold Rohingya refugees, reflecting growing hostility towards the refugee population.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492"
-   }
-  ],
-  "publishedAt": "2026-12-12T18:55:57.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "b5848e969290cf69",
-  "headline": "Australia looks to Korea for data breach protection ideas",
-  "summary": "Analysts suggest Australia could adopt measures used in Korea to strengthen cybersecurity after recent commercial data breaches, aiming to improve data protection standards.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056"
-   }
-  ],
-  "publishedAt": "2026-12-12T18:53:28.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "388887949de8c2d4",
-  "headline": "Western Sydney airport fire station understaffed during landing",
-  "summary": "The aviation safety authority is investigating why staffing at the Western Sydney airport fire station fell below minimum levels during the arrival of a major passenger aircraft last week.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064"
-   }
-  ],
-  "publishedAt": "2026-12-12T18:51:50.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "7a489ea491b4210b",
-  "headline": "Principal Financial outage blocks customers from 401(k) access",
-  "summary": "A technical failure at Principal Financial Group has prevented customers from viewing their retirement accounts, raising questions about industry safeguards.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
-   }
-  ],
-  "publishedAt": "2026-12-12T18:20:23.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
- },
- {
-  "id": "99d7932748fc1d68",
-  "headline": "Beneficiaries of Roth IRAs must watch key timing rules",
-  "summary": "When inheriting a Roth IRA, beneficiaries need to be aware of when the distribution clock starts and other rules that affect how and when they must empty the account.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-40723611",
-  "publishedAt": "2026-12-12T17:57:00.000Z",
-  "createdAt": "2026-12-13T01:04:41.845Z"
  }
 ]
