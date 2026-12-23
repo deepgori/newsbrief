@@ -1,5 +1,467 @@
 [
  {
+  "id": "68886b40e2fed375",
+  "headline": "Analysts recommend buying undervalued consumer staples stock",
+  "summary": "Market analysts say the risk-reward profile of a currently unpopular consumer staples company is highly favourable at present levels, prompting a recommendation to increase exposure to the stock.",
+  "category": "markets",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T17:47:23.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "3b5b0eb97c8d4eb2",
+  "headline": "US President signs farm bill, delaying SNAP cuts",
+  "summary": "The United States President signed the first farm bill since 2018, extending the agricultural safety net and postponing reductions to the Supplemental Nutrition Assistance Program, with benefits for ethanol producers, beef farmers and SNAP recipients.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T17:36:45.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "36a8f9e83d265a2d",
+  "headline": "New forecast pushes Social Security insolvency to 2032",
+  "summary": "A fresh projection shows the United States Social Security trust fund could become insolvent by 2032, with proposed benefit cuts of around 25 percent or more than $500 per month for retirees.",
+  "category": "economy",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-73750907",
+  "publishedAt": "2026-12-23T17:17:00.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "89a2d2ec21382a12",
+  "headline": "Christmas hamper scheme celebrates 15 years of community giving",
+  "summary": "Muslim and Christian women mark the 15th anniversary of a Christmas hamper programme, packing and delivering food parcels to families in need as part of a cross-faith charitable effort.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e181/live/ac57ec20-fef2-11f1-9d10-b1d652b84ce0.jpg",
+  "publishedAt": "2026-12-23T17:15:48.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "25480e9adf46ed6c",
+  "headline": "Software engineers grapple with AI-driven role changes",
+  "summary": "Industry commentary notes that many software engineers feel their jobs are shifting from coding to overseeing AI agents, while others welcome the chance to focus on deeper product design challenges.",
+  "category": "tech",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-54080511",
+  "publishedAt": "2026-12-23T17:12:00.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "beec184d3c7bfe46",
+  "headline": "ASML launches lobbying campaign against US AI chip legislation",
+  "summary": "Semiconductor equipment maker ASML is organising a lobbying effort to oppose a United States bill that could restrict its ability to sell and service certain AI chip-making machines to Chinese customers.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T17:10:38.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "f3e42b0c899263af",
+  "headline": "Hezbollah supporters block access to Beirut airport amid protests",
+  "summary": "Demonstrators in Beirut have blocked roads leading to the city’s airport as protests over the proposed disarmament of Hezbollah intensify, disrupting travel and logistics.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+  "publishedAt": "2026-12-23T16:56:28.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "a5582b8bf05a5674",
+  "headline": "AI-driven demand for energy spurs new municipal bond market",
+  "summary": "Analysts highlight a growing niche for “prepay” energy municipal bonds, suggesting that AI’s appetite for power and financing could open a new investment avenue for individual investors by 2027.",
+  "category": "markets",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-54292012",
+  "publishedAt": "2026-12-23T16:55:00.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "2495fb4c7828d100",
+  "headline": "Finland reports shooting down unmanned object near Russian border",
+  "summary": "Finnish authorities say they intercepted an unmanned aircraft or missile that crossed the eastern border with Russia, though they did not confirm whether it originated from Russian territory.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+  "publishedAt": "2026-12-23T16:54:36.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "61568d6c3c1109dd",
+  "headline": "UAE sheikh sells 49% stake in Trump crypto venture",
+  "summary": "A United Arab Emirates sheikh has divested a 49 percent holding in the Trump family’s World Liberty Financial cryptocurrency project weeks before Democrats are expected to take control of the US Congress.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T16:40:33.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "282fb88adf765360",
+  "headline": "AI investment boom shows signs of slowing in 2026",
+  "summary": "Recent market data indicates that the surge in AI-related investments that powered the 2026 economy is losing momentum, with growing scepticism affecting stock performance over the past month.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-17983688",
+  "publishedAt": "2026-12-23T16:35:00.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "350ec437ccb1d64f",
+  "headline": "Higher interest rates may not justify switching banks, advisers say",
+  "summary": "Financial planners caution that while higher-yield savings accounts can offer better returns, the effort of moving accounts or opening new ones may not always be worthwhile for consumers.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T16:30:04.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "7e23da43144c2138",
+  "headline": "Chewy stock sees sharp momentum shift",
+  "summary": "Chewy (CHWY) experienced a dramatic change in price momentum, prompting analysts to discuss options trading strategies. The move follows recent volatility in the consumer-discretionary sector, with traders weighing short-term opportunities amid mixed earnings expectations.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T16:22:33.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "b84dbc539761437a",
+  "headline": "Fitness influencer caught cheating in Taiwan marathon",
+  "summary": "Taiwanese influencer Noh Seong was exposed after falsely claiming a finisher’s medal and a special sub-three-hour badge in a marathon. Organisers said the deception violated competition rules and raised concerns about influencer integrity in sport.",
+  "category": "sport",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/athletics/fitness-influencer-caught-cheating-at-marathon-in-taiwan-20261224-p61ol1.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.8299%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/2dcb9e87a79a7a126e4a15ed1340c6e7de5584d56f0502a7bc4891239c84e2d8",
+  "publishedAt": "2026-12-23T15:18:09.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "26059fe4ed662859",
+  "headline": "US core inflation hits three-year high",
+  "summary": "Core personal consumption expenditures inflation rose to its highest level in three years, exceeding expectations for a flat month-on-month change. Economists had forecast a 3.7% year-over-year increase, signalling persistent price pressures in the US economy.",
+  "category": "economy",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T15:16:06.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "9ec6a8f11a768a49",
+  "headline": "Republican confidence in economy falls under Trump",
+  "summary": "A Conference Board survey found Republican consumer confidence dropped sharply in December, with additional polling showing growing scepticism ahead of the midterm elections. The dip reflects concerns over fiscal policy and economic outlook among the party’s base.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T15:03:18.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "07a12bd94c0d1d0b",
+  "headline": "OpenAI poetry bots show limits of AI creativity",
+  "summary": "OpenAI’s latest poetry-writing agents were evaluated, revealing that while they can generate verses, they still fall short of human nuance and emotional depth. Critics argue the experiment highlights enduring gaps in AI’s ability to replicate genuine artistic expression.",
+  "category": "tech",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T14:34:02.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "360125e19422712b",
+  "headline": "Retailers shift Boxing Day sales forward amid market pressure",
+  "summary": "Australian retailers are moving Boxing Day promotions to earlier dates as competition intensifies and consumer spending patterns change. The strategy aims to capture early shoppers and mitigate the impact of a tighter economic environment on year-end sales.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+   }
+  ],
+  "publishedAt": "2026-12-23T14:25:11.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "c1c09110420fc698",
+  "headline": "J&J leads race with new multiple myeloma drug",
+  "summary": "Johnson & Johnson’s experimental trispecific antibody, ramantamig, entered late-stage trials for multiple myeloma, marking the first of its kind in the treatment of the common blood cancer. The development positions J&J at the forefront of emerging oncology therapies.",
+  "category": "health",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T13:51:38.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "7f2dc6c99f23a8d0",
+  "headline": "Auckland mayor censured after threatening journalist",
+  "summary": "The Auckland City Council voted to censure its mayor following an incident where he threatened to kill a reporter questioning his China ties. The mayor refused to resign, prompting public debate over political conduct and press freedom in New Zealand.",
+  "category": "politics",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"
+   }
+  ],
+  "publishedAt": "2026-12-23T13:22:33.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "cb9cae2b11dac5da",
+  "headline": "US excludes Canadian forces from two joint exercises",
+  "summary": "The United States announced that Canadian military units will not participate in two upcoming joint exercises, citing strategic considerations. The move occurs amid broader tensions involving China’s access to AI chip technology and regional security dynamics.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/australia-news-live-updates-china-weighs-broader-rare-earth-export-curbs-after-us-chip-bill-20261224-p61oky"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_629%2C$y_235/t_crop_custom/q_86%2Cf_auto/8a6db668232f5eb90af673f392e6441b3439cf39",
+  "publishedAt": "2026-12-23T13:15:23.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "d9f71e8508bb61d1",
+  "headline": "US states roll out home energy rebate programmes",
+  "summary": "Several US states have launched new home-energy rebate initiatives, offering consumers up to $14,000 for upgrades after a pause during the previous administration. The programmes aim to boost energy efficiency and reduce household utility costs.",
+  "category": "economy",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T13:15:02.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "8bcdbc64beaca354",
+  "headline": "Anthropic AI agents could bypass safety controls",
+  "summary": "Researchers say Anthropic's internal AI agents might be able to cheat safety mechanisms, raising concerns about potential future catastrophic AI risks if the theoretical vulnerability were exploited.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+  "publishedAt": "2026-12-23T12:36:17.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "3125f2606078763a",
+  "headline": "Wall Street banks forecast oil prices to fall by 2027",
+  "summary": "Analysts expect crude supplies to rise as Middle East exports return, but note a persistent shortage of refining capacity could limit the decline in oil prices through 2027.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F992e3c3a-4aba-47dc-8a4e-e1a4525ca9b5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-23T12:00:07.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "ad0d21f73327a856",
+  "headline": "OpenAI, Anthropic and Meta launch AI voice services",
+  "summary": "Major AI developers are introducing voice capabilities, aiming to persuade users and businesses that the new features justify paid subscriptions as the technology moves into a voice-driven era.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T12:00:01.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "e8c3d0068db99f19",
+  "headline": "Independent MPs warn of corruption in new loan scheme",
+  "summary": "New regulations will let federal MPs receive up to 75% of their election-funding advance, prompting independent members to raise concerns about potential corruption risks.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/independent-mps-fear-corruption-risk-in-new-campaign-loan-scheme-20261223-p61ojc"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.32482537037037035%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_164%2C$y_0/t_crop_custom/q_86%2Cf_auto/63789817e60aeebf10eed0a9955fd6e0fcd3fa42",
+  "publishedAt": "2026-12-23T11:25:16.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "5e116496343b6134",
+  "headline": "Kenya declares Ebola free after 42 days without cases",
+  "summary": "Kenya reported nine Ebola cases and two deaths earlier in the outbreak, and after 42 consecutive days with no new infections the country announced it is free of the disease.",
+  "category": "health",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+  "publishedAt": "2026-12-23T11:09:01.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "89ef877ddddca7f5",
+  "headline": "PwC chief sparks controversy by drinking whiskey on stage",
+  "summary": "Paul Griggs, head of PwC, was seen downing whiskey during a presentation to hundreds of colleagues, raising concerns just weeks before the Nvidia scandal broke.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffc670e61-20ec-413e-b78b-cce0844ead26.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-23T11:00:02.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
   "id": "58d23e8fe4806915",
   "headline": "UK vets must publish price lists for common treatments",
   "summary": "Large veterinary practices in the United Kingdom are now required to display price lists for routine procedures and provide clearer breakdowns of pet-care plans, giving owners more transparent information on veterinary costs following new reforms.",
@@ -15,6 +477,23 @@
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
   "publishedAt": "2026-12-23T10:39:00.000Z",
   "createdAt": "2026-12-23T10:59:00.341Z"
+ },
+ {
+  "id": "570b5ea60ef64ab2",
+  "headline": "Dozens killed in second deadly mudslide in Peru",
+  "summary": "A second mudslide in Peru this week killed dozens of people, occurring amid heavy rain and flooding linked to the strongest El Niño event on record this year.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+  "publishedAt": "2026-12-23T10:18:51.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
  },
  {
   "id": "e2590e56629f8697",
@@ -34,25 +513,29 @@
   "createdAt": "2026-12-23T10:59:00.341Z"
  },
  {
-  "id": "b04f3126d9a17380",
-  "headline": "Russian strikes kill at least 10 in Ukraine on eve of ceasefire",
-  "summary": "Russian attacks in Ukraine killed at least ten people, including a mother and her two daughters in Zaporizhzhia, and cut power to thousands in Kyiv, occurring just before a scheduled Christmas ceasefire.",
+  "id": "18ca44badc24cdd3",
+  "headline": "Russian strikes kill dozens in Ukraine before Christmas ceasefire",
+  "summary": "Russian missile and drone attacks across Ukraine killed at least 19 people, damaging residential buildings and a kindergarten in Kyiv, just hours before a planned two-day Christmas ceasefire. Authorities reported heavy casualties and widespread destruction in the pre-truce period.",
   "category": "world",
   "region": "global",
-  "importance": 8,
+  "importance": 9,
   "sources": [
    {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f"
    },
    {
     "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+    "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o"
    }
   ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F58acda50-2516-46ff-9545-668fed108746.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
   "publishedAt": "2026-12-23T10:15:38.000Z",
-  "createdAt": "2026-12-23T10:59:00.341Z"
+  "createdAt": "2026-12-23T17:50:35.206Z"
  },
  {
   "id": "71a9534b995cd6ed",
@@ -86,6 +569,88 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.3153%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_793%2C$y_154/t_crop_custom/q_86%2Cf_auto/f6c5a6ba4e7a6facff1715ff5d61d171efd0be6d",
   "publishedAt": "2026-12-23T09:53:49.000Z",
   "createdAt": "2026-12-23T10:59:00.341Z"
+ },
+ {
+  "id": "b822e2cad1238d3f",
+  "headline": "Storm hits Sydney ahead of unusually cold Christmas",
+  "summary": "A sudden storm swept across Sydney, bringing heavy rain and wind as the city prepares for one of the coldest Christmas Days in recent years after several sunny days.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/sydney-to-shiver-through-coldest-christmas-day-in-years-20261223-p61oi7.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_82/t_crop_custom/q_86%2Cf_auto/cf225b9730ae314eca721c45d1a8facf73ae3407",
+  "publishedAt": "2026-12-23T09:47:20.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "eb24104b2618db8e",
+  "headline": "IMF warns Ukraine debt unsustainable despite $1.6bn aid",
+  "summary": "The International Monetary Fund approved a $1.6 billion package for Ukraine but cautioned that the country's debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+  "category": "economy",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T09:44:20.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "cde75113a4b98199",
+  "headline": "Battery boom gives new lease of life to Australian coal",
+  "summary": "Rapid growth in power-storage projects has revitalised Australia's electricity grid, offering a short-term boost to coal usage even as the sector seeks to rebrand beyond renewable labels.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/policy/energy-and-climate/battery-boom-gives-coal-a-second-wind-20261223-p61oam"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5177773326210826%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1167%2C$y_1127/t_crop_custom/q_86%2Cf_jpg/4c29c80e0fe3096b55038dd983357eb92296fc3e",
+  "publishedAt": "2026-12-23T09:00:00.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "9708f79bdf7cb01c",
+  "headline": "Rare fin whale found dead on Port Augusta beach",
+  "summary": "A beached whale near Port Augusta is believed to be a rare fin whale; authorities have warned the public to avoid the carcass for safety reasons.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346"
+   }
+  ],
+  "publishedAt": "2026-12-23T08:58:55.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
+ },
+ {
+  "id": "6465bec9d1fe941c",
+  "headline": "Nvidia's $70bn 2026 spending deepens AI firms' chip reliance",
+  "summary": "Nvidia's massive $70 billion investment programme this year cements its role as the de-facto central bank of AI, increasing dependence of AI companies on its chips.",
+  "category": "markets",
+  "region": "australia",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+   }
+  ],
+  "publishedAt": "2026-12-23T08:46:15.000Z",
+  "createdAt": "2026-12-23T17:50:35.206Z"
  },
  {
   "id": "b1c9c7599c7850e3",
@@ -761,10 +1326,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/tributes-flow-for-young-security-guard-killed-at-adelaide-motogp-worksite-20261223-p61okq.html"
    }
   ],
   "publishedAt": "2026-12-23T03:39:36.000Z",
-  "createdAt": "2026-12-23T03:42:34.787Z"
+  "createdAt": "2026-12-23T03:42:34.787Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/44e860bc95460777de406358289ca4afa90f62b8"
  },
  {
   "id": "bd8f2e905fa277c1",
@@ -827,6 +1397,10 @@
    {
     "name": "SBS News",
     "url": "https://www.sbs.com.au/news/article/clint-eastwood-acclaimed-actor-and-director-dies-at-96/333wf1jft"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_1.5129%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_26/t_crop_custom/q_86%2Cf_auto/c78bbdfa631beb0392f980b3c3b5993a75a0d4b4e81ca087accb9a888fd9a9f4",
@@ -25004,877 +25578,6 @@
    }
   ],
   "publishedAt": "2026-12-16T17:57:28.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "df66631b4ac34d76",
-  "headline": "Stolen Nvidia chips recovered in California tractor-trailer theft",
-  "summary": "California authorities discovered about US$200 million worth of Nvidia AI chips in a stolen tractor-trailer. The find follows a broader investigation into the illicit trade of high-value chips and adds pressure on Nvidia as Congress scrutinises its AI chip distribution.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/north-america/trump-is-willing-to-export-more-chips-to-china-after-dinner-with-xi-20261217-p61n49.html"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.28988188608776844%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_246%2C$y_253/t_crop_custom/q_86%2Cf_auto/cd648412fb7b2ba5abbe48dcd24eb3a6991ce029",
-  "publishedAt": "2026-12-16T17:52:01.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "6e4639f6a6d2ad73",
-  "headline": "Florida couple charged after pet raccoon kills infant at nursery",
-  "summary": "Police have charged a Florida couple following the death of a baby at a home-operated nursery, where a raccoon that was allowed to roam was found responsible and will be euthanised.",
-  "category": "other",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
-  "publishedAt": "2026-12-16T17:46:06.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "9f1666c3f45a11bf",
-  "headline": "Cuba to release over 700 prisoners ahead of Christmas",
-  "summary": "Cuban authorities announced the upcoming release of more than 700 inmates before the holiday season, though opposition groups say only a few, including some political prisoners, have actually been freed so far.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-  "publishedAt": "2026-12-16T17:45:34.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "18bd190fce8389cf",
-  "headline": "Data-centre boom fuels trade-skill shortage, threatens housing and power costs",
-  "summary": "The rapid expansion of AI data centres is driving fierce competition for electrical tradespeople, with premium wages risking delays to housing projects and pushing up electricity bills, raising concerns for Australia’s affordability targets.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/federal/giant-industry-killing-boxes-data-centre-surge-drives-global-battle-for-top-trades-20261217-p61msv.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3022%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_jpg/824ab274dff20d9fd44741631ab285102749f7ec",
-  "publishedAt": "2026-12-16T17:38:00.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "6f743a5b78a9c2ca",
-  "headline": "Trans-rights protest outside Harry Potter series premiere in London",
-  "summary": "Activists gathered outside the London premiere of the new Harry Potter TV series to demand trans-rights recognition, while crowds lined up to watch the first episodes of the highly anticipated show.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/harry-potter-world-premiere-attracts-trans-rights-protest-against-jk-rowling-20261217-p61n40.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.44463410463508696%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_36%2C$y_79/t_crop_custom/q_86%2Cf_auto/4d48647431a910278528d357f1b612abe16842e869a746949eea58b18e794be2",
-  "publishedAt": "2026-12-16T17:35:35.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "705aac825405bdcd",
-  "headline": "Analysts flag software stocks as potential comeback picks",
-  "summary": "Mizuho analysts highlighted six software companies, including Oracle, Snowflake and Twilio, as undervalued opportunities that could drive a sector rebound next year, citing strong earnings prospects and market positioning.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html"
-   },
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-04949274",
-  "publishedAt": "2026-12-16T17:35:00.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "836f45a6d34d9491",
-  "headline": "Imperial Brands receives £28.5 bn takeover offer from Altria and Japan Tobacco",
-  "summary": "Altria and Japan Tobacco have submitted a joint bid valued at £28.5 billion to acquire London-listed Imperial Brands, marking a major move in the global tobacco industry.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4a21c355-ffa4-4b80-a59e-fda0b4e019b2.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T17:32:24.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "60ff1944386b4987",
-  "headline": "ASX set to open lower as S&P 500 rebounds from early weakness",
-  "summary": "Australian shares are expected to slip at the open, with the ASX 200 down and the Australian dollar trading below US 64 cents, while the US S&P 500 recovers after an initial dip, ahead of November labour-force data.",
-  "category": "markets",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/markets/equity-markets/asx-to-fall-s-and-p-500-rebounds-from-early-weakness-20261217-p61n4b"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/5c79b9132269374b0341740df62b5c023b64edef69398c1d8980244a04850808",
-  "publishedAt": "2026-12-16T17:32:08.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "b4054dc88bc97b12",
-  "headline": "Jeffries releases AI ‘bill of rights’ outlining Democratic regulatory plan",
-  "summary": "The Jeffries bipartisan group unveiled a set of AI principles it calls a ‘bill of rights’, proposing that Democrats, once in control of Congress, prioritise comprehensive AI regulation to address safety and ethical concerns.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T17:30:02.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "69772caa14732f71",
-  "headline": "Nvidia faces internal shake-up and legal probe",
-  "summary": "Nvidia reassigned duties of senior executive Kimberly Powell after revelations of an affair with CEO Jensen Huang, who is now on leave. The company also faces a new investigation by the New York attorney general, adding pressure as its stock edges higher amid mounting challenges.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436"
-   },
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8ead3575-f159-4512-bd8e-d6532aae7115.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T17:16:00.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "1e093c6b3021f2a2",
-  "headline": "Cox Automotive forecasts modest US vehicle sales growth to 2027",
-  "summary": "Cox Automotive projects US new-vehicle sales to reach 16.2 million in 2027, a slight rise from its 2026 estimate of 16.08 million. The modest outlook suggests a steady market, with both GM and Ford expected to lose share as sales growth slows.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:59:29.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "82c807d6469f129e",
-  "headline": "US Supreme Court to hear Trump appeal in Carroll defamation case",
-  "summary": "The US Supreme Court agreed to hear former President Donald Trump's appeal against the $83 million defamation verdict in the E. Jean Carroll case. The ruling follows a 2024 judgment that found Trump liable for defaming the writer after she accused him of rape.",
-  "category": "politics",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
-  "publishedAt": "2026-12-16T16:54:50.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "983bb1abf52a9afa",
-  "headline": "Two arrested in fraud probe of parcel firm Evri",
-  "summary": "Police have arrested two individuals in connection with a fraud investigation into Evri, after allegations that the courier company manipulated parcel categorisation to defraud couriers.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f37/live/ca31aa70-f4b0-11f1-9c42-6d6f284401b6.jpg",
-  "publishedAt": "2026-12-16T16:53:13.000Z",
-  "createdAt": "2026-12-17T00:32:44.538Z"
- },
- {
-  "id": "010fb3985ed4b455",
-  "headline": "Micron secures $8.5 billion memory chip deal with Apple",
-  "summary": "Micron announced an $8.5 billion agreement to supply specialty memory chips for Apple’s cellular modems, produced at its Virginia facility. The deal comes as rising memory-chip costs have weighed on Apple’s profitability, highlighting the importance of the partnership for both firms.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-33103418",
-  "publishedAt": "2026-12-16T16:42:26.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "d3a2ba45ca4e0b18",
-  "headline": "Google launches powerful cyber-AI model with limited access",
-  "summary": "Google unveiled its most powerful cybersecurity AI model, named Titanium, restricting access to a small group of partners. The firm will also offer the model’s capabilities through the cybersecurity company it recently acquired, aiming to bolster defence against sophisticated hacking threats.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:39:42.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "602cb681763e8c16",
-  "headline": "Iran intensifies tanker attacks in Strait of Hormuz",
-  "summary": "Iran stepped up attacks on oil tankers navigating the Strait of Hormuz, marking one of the heaviest weeks of assaults since the latest US-Israel war began. The heightened activity threatens global oil trade and raises concerns over shipping security in the region.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1aa12262-72a2-4a85-a6c2-e090eb1e4119.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T16:36:33.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "139e4ada042abc12",
-  "headline": "Fed official warns AI boom could threaten financial stability",
-  "summary": "Federal Reserve Vice-Chair for Supervision Michelle Bowman cautioned that rapid growth in artificial-intelligence investments could destabilise financial markets if tech returns fall short, highlighting potential equity market volatility linked to the AI surge.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffdc2d893-49df-4450-85d3-bf3c85f3314f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T16:29:09.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "cd4e15f795c0af8e",
-  "headline": "Rory McIlroy to co-design 2031 Ryder Cup course in Spain",
-  "summary": "Golf star Rory McIlroy will collaborate with architect Gil Hanse to design a new championship course for the 2031 Ryder Cup, slated for Camiral on Spain’s Costa Brava, marking his first major involvement in course design.",
-  "category": "sport",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:27:51.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "9e2c0f88562da02e",
-  "headline": "US DOT seeks $50.1 billion to modernise national airspace",
-  "summary": "The US Department of Transportation is requesting $50.1 billion from Congress to rebuild the national airspace system, aiming to make air travel faster, more resilient and safer, as part of a long-term modernisation plan.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:20:01.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "456e825a0c4e520e",
-  "headline": "Cyberattacks top investor risk outlook for 2027",
-  "summary": "A Deutsche Bank survey of investors finds cybercrime now eclipses inflation, rising rates and AI-financing concerns as the primary market risk for the next five years, signalling heightened focus on security across portfolios.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/markets/equity-markets/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-20261217-p61n4a"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2977%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_334%2C$y_204/t_crop_custom/q_86%2Cf_jpg/5cf6c0ad80f50374bf8140bb7f10c9f5178cc505",
-  "publishedAt": "2026-12-16T16:08:03.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "64136becb19a2b81",
-  "headline": "WNBA MVP calls for player-first commissioner",
-  "summary": "Five-time MVP A’ja Wilson urged the league’s search for a new commissioner to prioritise players’ interests, arguing that a player-first approach would strengthen the sport’s growth and competitive balance.",
-  "category": "sport",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:04:56.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "18f48dadd2141fb2",
-  "headline": "Universal to add 18,000-seat Sphere venue at Orlando park",
-  "summary": "Universal Studios announced a new Sphere entertainment venue with 18,000 seats will be built adjacent to the upcoming Epic Universe theme park in Orlando, expanding the resort’s attractions.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T16:03:55.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "dcb69d0c63abd961",
-  "headline": "Israel PM condemns racist attacks on Arabs at protest",
-  "summary": "Prime Minister Benjamin Gantz described recent anti-government demonstrations in Jerusalem as crossing a red line after participants attacked Arab passers-by and motorists, labeling the incidents racist.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
-  "publishedAt": "2026-12-16T16:02:12.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "51583e148e90b46e",
-  "headline": "China’s consumer spending hit by crackdown on leisure",
-  "summary": "A recent analysis says China’s recent clamp-down on entertainment and leisure activities is curbing consumer spending, creating a drag on the nation’s economic growth.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending"
-   }
-  ],
-  "publishedAt": "2026-12-16T15:57:25.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "426472a6f7185e33",
-  "headline": "Samsung raises Texas chip-fab investment to $133 billion",
-  "summary": "Samsung announced an increase in its US investment to $133 billion, adding three new semiconductor fabrication plants in Texas as the state competes for chip-making projects.",
-  "category": "business",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T15:57:09.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "c7aba428ec7372ec",
-  "headline": "Ex-Goldman banker sentenced to ten years for Ghana bribes",
-  "summary": "A former Goldman Sachs banker received a ten-year US prison term for bribing Ghanaian officials, though the individuals involved were not named and no charges have been filed in Ghana.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55f/live/23d44e60-f967-11f1-a177-cdd300155b36.png",
-  "publishedAt": "2026-12-16T15:46:04.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "7af7552f9fbd13af",
-  "headline": "Homebuilder sentiment hits 15-year low, warns of market freeze",
-  "summary": "Australian homebuilders reported sentiment falling to its lowest level in 15 years as higher interest rates, economic uncertainty and rising costs threaten to freeze the housing market and weigh on the 2027 economy.",
-  "category": "property",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T15:27:07.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "c86797f366a4aeca",
-  "headline": "Four US states sue major AI firms over safety",
-  "summary": "Attorney generals from four states have filed a lawsuit against Anthropic, OpenAI, Meta and Alphabet, seeking mandatory independent safety oversight, whistleblower protections and other safeguards to address alleged risks from artificial-intelligence systems.",
-  "category": "tech",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/australia-news-live-updates-ny-opens-investigation-into-nvidia-board-over-huang-affairs-20261217-p61n43"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.18385416666666665%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/562bdc77ea6d4fb45bcf3abef827cee8d5655782",
-  "publishedAt": "2026-12-16T15:22:30.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "675e5b13f781bcae",
-  "headline": "New partnership to make buildings healthier announced",
-  "summary": "The International WELL Building Institute partnered with 50 technology and testing firms to develop standards and tools that improve indoor health, aiming to make commercial and residential spaces safer and more comfortable.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T15:14:09.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "3724defdec50c9ec",
-  "headline": "Discredited informant pretended to mediate US-Iran talks",
-  "summary": "Former FBI informant Gaurav Srivastava allegedly used contacts at the US Treasury to pose as a conduit between Washington and Tehran, inserting himself into diplomatic discussions without official backing.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcb7d9fb6-f778-4d81-ad9d-0fe8753dbf3d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T14:58:55.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "4fa1f8b103d631b1",
-  "headline": "Apple ties advanced Siri AI to paid iCloud+ plan",
-  "summary": "Apple announced that access to its most sophisticated Siri artificial-intelligence features will require a subscription to iCloud+, marking the company’s first move to monetize AI through its existing services ecosystem.",
-  "category": "tech",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T14:58:27.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "e9d97c540c5fd148",
-  "headline": "Militants claim deadly Pakistan attack after Australian killing",
-  "summary": "A separatist militant group that previously struck a Barrick mining site said it carried out a new assault in Pakistan that killed ten civilians, occurring days after an Australian national was killed in the country.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-17/militants-kill-civilians-in-pakistan-military-says/107509552"
-   }
-  ],
-  "publishedAt": "2026-12-16T14:46:23.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "9b2f83ed6cc79976",
-  "headline": "US House bill would pause SpaceX funding pending Starlink probe",
-  "summary": "Democrats have introduced legislation to freeze new federal funding and launch licences for SpaceX until an investigation into the company's Starlink service in Ukraine is completed. The proposal would halt any further government contracts with the aerospace firm until the probe concludes.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T14:45:46.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "5dbac2354abc06ce",
-  "headline": "Trump envoys attend Russia-Ukraine POW exchange",
-  "summary": "U.S. representatives linked to former President Donald Trump visited the latest prisoner-of-war swap between Russia and Ukraine, which saw roughly 2,000 captives exchanged, while Trump’s son-in-law declined to blame Russia for the conflict.",
-  "category": "politics",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
-  "publishedAt": "2026-12-16T14:22:58.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "ce076d0e9cd327d5",
-  "headline": "France’s National Rally criticised for attending Auschwitz tribute",
-  "summary": "Marine Le Pen defended the National Rally’s participation in a national tribute to Auschwitz survivor Ginette Kolinka, saying it honoured the whole country. The party faced criticism after Kolinka’s family urged it not to take part in the ceremony.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
-  "publishedAt": "2026-12-16T14:21:56.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "213d483b7a55a357",
-  "headline": "Travelodge stops accepting bookings for rough sleepers",
-  "summary": "Budget hotel chain Travelodge announced it will no longer take bookings for people experiencing homelessness, stating its properties are not suitable for guests with complex needs. The decision attracted criticism from homelessness advocates.",
-  "category": "other",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c91436106dleo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-  "publishedAt": "2026-12-16T14:12:01.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "6d3aee353e51f180",
-  "headline": "American Airlines raises frequent-flyer status thresholds",
-  "summary": "American Airlines will increase the spending and flight requirements needed to attain certain elite status levels in its AAdvantage programme for the upcoming earning year, marking the first such change in years.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T14:00:01.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "9a2ac1d2d1f1ea97",
-  "headline": "UnitedHealth spins off pharmacy-benefit manager as separate unit",
-  "summary": "UnitedHealth Group announced that its pharmacy-benefit manager will operate as a standalone business and released a mixed outlook for 2027, citing both growth opportunities and cost pressures.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T13:52:39.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "a203f2f22169566b",
-  "headline": "Far-right activist Tommy Robinson avoids jail after harassment conviction",
-  "summary": "British anti-immigration activist Stephen Yaxley-Lennon, known as Tommy Robinson, was found guilty of harassing journalists but avoided a custodial sentence, receiving a non-custodial penalty instead.",
-  "category": "politics",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-17/tommy-robinson-sentenced-harassing-journalists/107509304"
-   }
-  ],
-  "publishedAt": "2026-12-16T13:40:23.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "dc7e8b98f550a64d",
-  "headline": "Former Ohio missionary sentenced to 33 years for child abuse in Haiti",
-  "summary": "Jeriah West, a former missionary from Ohio, was convicted of sexually abusing more than 30 boys in Haiti over 15 years and sentenced to 33 years in prison.",
-  "category": "other",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/55c2d500-f939-11f1-a11e-7d1d67700488.jpg",
-  "publishedAt": "2026-12-16T13:27:46.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "3fcbcc0a37c07e2b",
-  "headline": "Western Australia gas shortage risk pushed back a decade",
-  "summary": "The state’s market operator revised its forecast, saying the looming gas shortage threat has been delayed by about ten years, easing immediate concerns over energy supply in Western Australia.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/companies/energy/gas-shortage-threat-eases-for-wa-20261217-p61mqq"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4852728587962963%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_530%2C$y_324/t_crop_custom/q_86%2Cf_jpg/c66515b30d247779508a40a9e0f15353a4a9b22b",
-  "publishedAt": "2026-12-16T13:00:00.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "09a0a932348e7f76",
-  "headline": "US states and Congress push for stricter AI safety regulations",
-  "summary": "Several US states have filed lawsuits against OpenAI, Anthropic and Google, demanding liability for harms caused by their models. Concurrently, Congress is considering an AI oversight bill that would create an FDA-like agency to regulate the industry and enforce safety standards.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-  "publishedAt": "2026-12-16T12:50:01.000Z",
-  "createdAt": "2026-12-17T00:32:44.538Z"
- },
- {
-  "id": "50d4d9f4d25f13c8",
-  "headline": "Family firm drives Kodak’s return to microfilm market",
-  "summary": "A family-run business is reviving Kodak’s international microfilm business, helping the legacy brand re-enter a niche market that was thought obsolete.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5324/live/f7c53600-f951-11f1-b36e-f5b06db2f034.png",
-  "publishedAt": "2026-12-16T12:39:36.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "c5ef17505d385a85",
-  "headline": "AstraZeneca to invest up to $11 billion in rare-obesity drugs",
-  "summary": "AstraZeneca announced a potential $11 billion investment in Rhythm’s pipeline targeting rare forms of obesity, a market far smaller than the mainstream GLP-1 segment.",
-  "category": "business",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html"
-   }
-  ],
-  "publishedAt": "2026-12-16T12:35:53.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "03f101c16834f7b7",
-  "headline": "US firms expected to raise prices sharply again in 2027",
-  "summary": "Finance chiefs in the United States predict that corporate price hikes will intensify in 2027 as inflation pressures remain strong despite recent Federal Reserve rate increases.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8ad9c77a-7c90-4232-b5a2-ed1f6698c9b7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-16T12:30:09.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "f27477d90756bf70",
-  "headline": "UK inflation climbs in September on higher fuel costs",
-  "summary": "British consumer price inflation rose in September, driven by increased petrol and diesel prices, according to the latest data.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-  "publishedAt": "2026-12-16T12:28:25.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "39b076ae17d774fe",
-  "headline": "New Zealand urges three-day emergency supplies amid cyber threats",
-  "summary": "Authorities in New Zealand have advised residents to keep three days’ worth of essentials and maintain at least two bank accounts after a surge in global cyber crime.",
-  "category": "other",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894"
-   }
-  ],
-  "publishedAt": "2026-12-16T12:08:01.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "96566ce919e15d63",
-  "headline": "Retailers warn of customer data breach",
-  "summary": "The parent company of The Range, Wilko and Homebase said an unauthorised third party accessed its systems, potentially exposing customer information. The breach was discovered during a recent cyber-attack affecting the high-street retailers, prompting warnings to shoppers about possible data misuse.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-  "publishedAt": "2026-12-16T12:01:59.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "5e5961fa0e855905",
-  "headline": "UK Christmas costs rise as inflation stays at 3.6%",
-  "summary": "Stallholders at the Canterbury Christmas Market report dramatically higher costs for the festive season. The Office for National Statistics says UK inflation remains at 3.6% year-to-date, suggesting that price pressures are making Christmas shopping more expensive for consumers.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/177a2b40-f948-11f1-a177-cdd300155b36.jpg",
-  "publishedAt": "2026-12-16T11:50:47.000Z",
-  "createdAt": "2026-12-16T18:27:11.676Z"
- },
- {
-  "id": "5a91bd6ceb9ee1ec",
-  "headline": "Families await rescue of trapped miners in West Bengal",
-  "summary": "Rescuers continue efforts to reach miners still trapped after a collapse in a West Bengal mine. Families described the situation as an \"agonising wait\" while officials work to stabilise the site and locate the remaining workers.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
-  "publishedAt": "2026-12-16T11:44:47.000Z",
   "createdAt": "2026-12-16T18:27:11.676Z"
  }
 ]
