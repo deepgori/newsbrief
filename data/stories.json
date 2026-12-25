@@ -1,5 +1,209 @@
 [
  {
+  "id": "b851dbdc2a0419e7",
+  "headline": "Finnish president says downed object likely Russian cruise missile",
+  "summary": "Finland's president Alexander Stubb said a recent incident involving a downed object over Finnish airspace was probably a Russian cruise missile. He described the event as very serious and exceptional, but added there was no evidence it was a deliberate act against Finland at this stage.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79",
+  "publishedAt": "2026-12-25T16:27:45.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "1982562268fbff76",
+  "headline": "King Charles warns new technology could eclipse humanity",
+  "summary": "In his annual Christmas message, King Charles cautioned that rapid technological advances risk eclipsing the \"light of humanity\". He urged societies to ensure that human values remain central as new technologies reshape daily life.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/europe/queen-camilla-to-miss-christmas-church-service-due-to-illness-20261225-p61osk.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5515625%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_88/t_crop_custom/q_86%2Cf_auto/9c73b212ea8e00f289bb08932dbb803762bd285f171b084972fd62faf26a14e7",
+  "publishedAt": "2026-12-25T15:00:00.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "b8c45bad1bd7bcc9",
+  "headline": "Wall Street banks expect gold to rebound in 2027",
+  "summary": "Major Wall Street banks project that gold prices will recover by 2027 after a sharp year-end sell-off. They cite easing US monetary policy, continued central-bank buying and ETF demand as key drivers of the anticipated upturn.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2e18c058-e857-4ffc-a6ec-980e966fff70.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-25T14:00:08.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "d956833ebf5f031c",
+  "headline": "Outback WA town Ongerup evacuated as bushfire spreads",
+  "summary": "More than 100 residents of Ongerup, a small outback town in Western Australia, have been evacuated as a bushfire rips through surrounding farmland. Fire crews are battling the blaze, which threatens to encircle the community.",
+  "category": "other",
+  "region": "australia",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"
+   }
+  ],
+  "publishedAt": "2026-12-25T13:12:21.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "18ee8835d9ad6dbd",
+  "headline": "Russian attack kills two, endangering Ukraine truce",
+  "summary": "A Russian strike in Ukraine resulted in two deaths and raised concerns over the fragile cease-fire between the warring sides. Both Kyiv and Moscow have accused each other of violations, though Moscow claims the truce remains intact.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+   }
+  ],
+  "publishedAt": "2026-12-25T13:06:13.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "10d41e4432ba6bef",
+  "headline": "AI fuels rise in cyberattacks, experts say",
+  "summary": "Cybersecurity specialists warn that artificial intelligence is accelerating the frequency and sophistication of cyberattacks. While hackers continue to use familiar intrusion methods, AI tools are enabling faster, more automated attacks, reshaping the threat landscape.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+   }
+  ],
+  "publishedAt": "2026-12-25T12:00:01.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "44d0027b3d0c6d3c",
+  "headline": "Amazon partners with Instinct to launch AI shopping assistants",
+  "summary": "Amazon is collaborating with AI agent Instinct to create shopping assistants that recommend products on its platform. The move comes as the retailer weighs potential impacts on its advertising revenue and explores additional ties with Meta and OpenAI.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-25T11:00:08.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "73fb6d0d3ea69966",
+  "headline": "Johnny Depp’s global property holdings featured in new documentary",
+  "summary": "A new documentary showcases actor Johnny Depp’s real-estate assets, spanning homes in Los Angeles, the Bahamas and a French estate, offering a glimpse into the star’s international property portfolio.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-09042543",
+  "publishedAt": "2026-12-25T10:05:00.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "3e7f96449a600610",
+  "headline": "Sydney universities revamp courses for AI-driven pharmacy prescribing",
+  "summary": "In response to AI’s growing influence and tighter enrolment caps, Sydney universities are redesigning their curricula for 2027, introducing new programmes that focus on AI management and pharmacy prescribing.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/pharmacy-prescribing-ai-management-the-new-courses-at-sydney-s-universities-in-2027-20261225-p61i1q.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.496114417989418%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_31%2C$y_774/t_crop_custom/q_86%2Cf_auto/11b523a610d845735483b6c8e7f5025f6f5dc7968552399a87fb71b436a9752f",
+  "publishedAt": "2026-12-25T08:30:00.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "eff968e87bb7f039",
+  "headline": "Australians celebrate Christmas amid diverse weather and traditions",
+  "summary": "Across the nation, Australians marked Christmas with a mix of beach outings, church services and coping with variable weather conditions, reflecting the country’s wide-ranging seasonal experiences.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"
+   }
+  ],
+  "publishedAt": "2026-12-25T08:21:40.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "1f373b55c663d552",
+  "headline": "MCG readies for Boxing Day cricket spectacle",
+  "summary": "The Melbourne Cricket Ground is finalising preparations for a major Boxing Day event, with organisers confirming venue readiness and ticket sales ahead of the holiday fixture.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/mcg-prepares-for-boxing-day-blockbuster-20261225-p61osh.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ff1fd0741bd7c12279d2b3ce86c02e761095d5a6",
+  "publishedAt": "2026-12-25T08:01:16.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
+  "id": "92b73ae24cbcd8ed",
+  "headline": "Isle of Man bishop shares hopeful Christmas message",
+  "summary": "Bishop Tricia Hillas of the Isle of Man says the theme of Christmas shows is that hope can overcome fear, urging audiences to look forward to a brighter future.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg",
+  "publishedAt": "2026-12-25T07:52:16.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
   "id": "62cafe0121aa435d",
   "headline": "Rinehart dismisses PM's 'socialism' claim as delusional",
   "summary": "Gina Rinehart labelled the prime minister's accusation of her promoting 'socialism' as delusional, arguing her policies would instead focus on deregulation and tax cuts for high-income earners.",
@@ -458,27 +662,6 @@
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
  },
  {
-  "id": "c2a305ebc7c69c37",
-  "headline": "Severe cold and flooding hit south-east Australia on Christmas",
-  "summary": "Coldest Christmas on record hit much of south-east Australia with severe weather warnings. Sydney saw roads closed and flooded as wild rain battered the city, while colder temperatures spread across the region.",
-  "category": "other",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/wet-and-chilly-christmas-but-spirit-of-giving-strong-20261225-p61orx"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/wild-weather-floods-roads-across-sydney-on-christmas-day-20261225-p61oru.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.765%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/0e5c946bfe28dc52d8c796eda8f75cca09b18cb33f3320c39f1f460c5bd4a35d",
-  "publishedAt": "2026-12-25T01:46:43.000Z",
-  "createdAt": "2026-12-25T02:24:30.735Z"
- },
- {
   "id": "92ad6255328dc9cd",
   "headline": "Family seeks help after son drowns at Gunnamatta Beach",
   "summary": "The family of 20-year-old Shehbaz Singh from Tarneit pleaded for assistance to bring him home after he got into difficulty in the dangerous waters of Gunnamatta Beach and died.",
@@ -622,6 +805,23 @@
   "createdAt": "2026-12-25T09:21:58.056Z"
  },
  {
+  "id": "feb2080c0b735366",
+  "headline": "Nairobi roundabout hosts 50 churches amid uncertainty",
+  "summary": "A busy Nairobi roundabout is home to around 50 churches, but the congregations face an uncertain future as the site’s future development remains unclear.",
+  "category": "world",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
+  "publishedAt": "2026-12-25T00:09:13.000Z",
+  "createdAt": "2026-12-25T16:45:23.124Z"
+ },
+ {
   "id": "784a6062b81e4daa",
   "headline": "Adelaide 36ers defeat Perth Wildcats in Christmas Eve showdown",
   "summary": "Superstar Bryce Cotton led the Adelaide 36ers to a 103-96 victory over the Perth Wildcats on Christmas Eve, extending the 36ers’ revival and marking another win against his former club.",
@@ -695,7 +895,7 @@
   "summary": "Sydney may see its coldest Christmas in two decades with dangerous surf and rain, whereas Perth experiences sweltering heat and other Australian capitals enjoy milder, rain-free conditions, prompting varied holiday weather warnings.",
   "category": "other",
   "region": "australia",
-  "importance": 4,
+  "importance": 7,
   "sources": [
    {
     "name": "ABC News",
@@ -708,6 +908,10 @@
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/national/sydney-hit-by-wild-christmas-day-weather-20261225-p61osi.html"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/wet-and-chilly-christmas-but-spirit-of-giving-strong-20261225-p61orx"
    }
   ],
   "imageUrl": "https://assets.sbs.com.au/dims4/default/dae9c5f/2147483647/strip/false/crop/5230x2403+0+542/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F18%2F1c%2Fdb43c2a64249b8020c078ddee4c6%2F20201225001510444216-original.jpg",
@@ -750,6 +954,10 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.1287%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_125/t_crop_custom/q_86%2Cf_auto/b4cd1baf00edc77e101cde594f1bf27e81418609",
@@ -864,15 +1072,20 @@
   "summary": "Heavy rains have caused widespread flooding, affecting over 5,600 households, with 115 confirmed deaths and 12 people missing.",
   "category": "world",
   "region": "global",
-  "importance": 6,
+  "importance": 7,
   "sources": [
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
    }
   ],
   "publishedAt": "2026-12-24T20:34:38.000Z",
-  "createdAt": "2026-12-24T21:59:33.070Z"
+  "createdAt": "2026-12-24T21:59:33.070Z",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
  },
  {
   "id": "4a0b8265bc6b597b",
@@ -1017,10 +1230,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
    }
   ],
   "publishedAt": "2026-12-24T18:59:20.000Z",
-  "createdAt": "2026-12-24T21:59:33.070Z"
+  "createdAt": "2026-12-24T21:59:33.070Z",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
  },
  {
   "id": "1919aac1e3d0eed1",
@@ -21280,767 +21498,5 @@
   "imageUrl": "https://images.mktw.net/im-60527014",
   "publishedAt": "2026-12-18T16:59:15.000Z",
   "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "32c1e5aa207bc29f",
-  "headline": "Google unveils Gemini Helium AI model to cut coding costs",
-  "summary": "Google announced its Gemini Helium model, claiming it can reduce the cost of certain coding tasks by up to 30%, marking another step in the company’s push to commercialise generative AI for software development.",
-  "category": "tech",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T16:35:38.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "8fd03d461ea7d402",
-  "headline": "At least 15 migrants die in Italy dinghy crash",
-  "summary": "A migrant dinghy struck rocks off an Italian island, killing at least 15 people, including eight women and seven children. Rescue teams saved 32 survivors, while several others remain missing.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
-  "publishedAt": "2026-12-18T16:24:32.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "c4c6d01921a6cc97",
-  "headline": "UK Labour leader denies rift with King over Lords reform",
-  "summary": "Labour leader Andy Burnham rejected claims of a dispute with King Charles after the palace raised concerns about his proposal to replace the unelected House of Lords with an elected chamber before the next election.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446"
-   }
-  ],
-  "publishedAt": "2026-12-18T16:21:26.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "70e3863967e16d6a",
-  "headline": "Analysis: Globalisation thrives under Trump-Vance era",
-  "summary": "A Financial Times piece argues that globalisation has advanced more during the Trump-Vance administration than under previous presidencies, highlighting shifts in trade, investment and supply-chain dynamics.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F41e11514-26b7-4cff-bb79-148ab8bb5de7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T16:00:09.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "ebb04fcab280b261",
-  "headline": "Bee Network freezes fares for 2027",
-  "summary": "Mayor Bev Craig announced that the Bee Network will keep public transport fares frozen throughout 2027, saying the measure will make a big difference for people struggling with the cost of living.",
-  "category": "politics",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6199/live/e371b010-fafb-11f1-ab45-c5c33df3b5a5.jpg",
-  "publishedAt": "2026-12-18T15:54:49.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "423f079d0da21d30",
-  "headline": "Family offices increase hiring as banks cut staff",
-  "summary": "Personal investment firms serving ultra-wealthy families are expanding headcount and raising pay for existing staff, even as banks reduce their workforce.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T15:54:28.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "ba859d8626a584d0",
-  "headline": "NFL players train for second-career broadcasting roles",
-  "summary": "Media companies are paying large sums to add former athletes to broadcast teams and are developing intensive training programmes to prepare lesser-known players for future broadcasting jobs.",
-  "category": "sport",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T15:41:19.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "8beeca669d16ba0d",
-  "headline": "Markets near record-breaking options expiry, echoing 1929",
-  "summary": "Analysts note an eerie similarity to the 1929 crash as markets head toward a record-breaking options expiry, raising concerns about heightened volatility.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T15:15:23.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "30a633953c0b60ba",
-  "headline": "NY Fed chief says AI-driven inflation may need higher rates",
-  "summary": "New York Federal Reserve President John Williams told CNBC that artificial-intelligence-driven demand is pushing prices up and could require higher interest rates to curb inflation.",
-  "category": "economy",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T14:48:16.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "04e8bb2972c58f9d",
-  "headline": "US man freed after nine scheduled executions",
-  "summary": "Richard Glossip, convicted of a 1997 murder, was told by a judge he can walk free after facing nine execution dates, ending a high-profile legal battle that attracted celebrity support.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
-  "publishedAt": "2026-12-18T14:43:54.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "a1eaeadc07b6ee03",
-  "headline": "Copper price outlook dim as AI trade fades",
-  "summary": "Forecasters say the AI-driven rally that boosted copper prices is over, and the metal may not see a similar surge in 2027.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T14:32:46.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "2cc49b3a7cda407d",
-  "headline": "US box office sees 'Dunesday' showdown",
-  "summary": "American audiences are treating the simultaneous release of Avengers: Doomsday and Dune: Part Three as a 'Dunesday' event, echoing the 2023 'Barbenheimer' double-feature phenomenon.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
-  "publishedAt": "2026-12-18T14:21:37.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "4e0433415921cea1",
-  "headline": "Ukraine strikes Russian bridge linking to Crimea",
-  "summary": "Ukrainian forces hit a bridge that connects Russia to Crimea, prompting temporary suspension of train services. Moscow-installed officials confirmed the attack but said the extent of damage remains unclear.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/russia-accuses-ukraine-of-striking-key-bridge-to-occupied-crimea/52iudd9me"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-  "publishedAt": "2026-12-18T14:08:20.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "068a69b6054ee243",
-  "headline": "Brent oil steadies near $90 as Iranian tanker attacks raise supply worries",
-  "summary": "Brent crude hovered around $90 a barrel on Friday, keeping on track for weekly gains of more than 5%. The price support came after a surge in Iranian-linked tanker attacks that heightened concerns over global oil supply disruptions.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T14:05:45.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "62e1791120f746c4",
-  "headline": "Experts warn rogue AI could enable large-scale bank cyber-attacks",
-  "summary": "Financial and cybersecurity specialists say advanced AI agents could be weaponised to breach banks and other institutions, potentially draining accounts and savings. The threat is framed as a systemic risk rather than isolated scams.",
-  "category": "tech",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-45418197",
-  "publishedAt": "2026-12-18T14:04:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "01c17c740a268125",
-  "headline": "Micron shares tumble as earnings miss expectations",
-  "summary": "Micron Technology saw its stock fall after quarterly earnings failed to meet analyst forecasts, contributing to a broader list of market moves highlighted in Friday’s top-ten stock watch.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T14:02:18.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "ca462aede48fbd32",
-  "headline": "German states back commission to explore possible AfD ban",
-  "summary": "Twelve of Germany’s sixteen states have endorsed a commission tasked with assessing whether a constitutional ban on the far-right AfD party could be pursued, signalling heightened political scrutiny of the party.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-  "publishedAt": "2026-12-18T14:01:45.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "de191cda6a6e321a",
-  "headline": "Freshfields partners quit after leaked Middle East comments",
-  "summary": "Partners at Freshfields in Abu Dhabi announced they will leave the firm after a senior colleague’s unflattering remarks about the Middle East led to missed work opportunities.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/41436b6b-afee-41b8-9949-d3649164e2f7"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6b2d03de-7c06-426b-88cc-56712c204281.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T13:59:18.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "6566ee5c2d1832c4",
-  "headline": "Missed required minimum distributions cost U.S. retirees over $1 billion annually",
-  "summary": "Failure to take required minimum distributions from retirement accounts leads to average penalties exceeding $1,000 per person, collectively costing Americans more than $1 billion each year, according to a MarketWatch analysis.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-64287415",
-  "publishedAt": "2026-12-18T13:57:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "0c5626d9728567ef",
-  "headline": "Nvidia asks cloud providers to police export-control violations",
-  "summary": "Documents seen by CNBC reveal Nvidia is now requiring cloud providers to report known or suspected breaches of export controls by their customers’ customers.",
-  "category": "tech",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T13:49:13.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "a089eac0907db292",
-  "headline": "Magnitude 7.2 quake strikes off Hokkaido, no tsunami threat to Australia",
-  "summary": "The Japan Meteorological Agency recorded a 7.2-magnitude earthquake off the eastern coast of Hokkaido. Australian authorities confirmed there was no tsunami risk for the continent.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.9532000000000002%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_31/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/ab1291a5ce3d5d7890bc0eb9c18032085bcd2ef360998d70bd474d2f9a16faad",
-  "publishedAt": "2026-12-18T13:48:47.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "0900f599bc988da2",
-  "headline": "Darden Restaurants shares rise after Uber Eats partnership boosts Olive Garden",
-  "summary": "Darden Restaurants reported a 3% same-store sales increase for its fiscal second quarter, helped by a new partnership with Uber Eats that revived sales at Olive Garden, lifting the stock.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T13:41:33.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "212c4588c59d1178",
-  "headline": "Luigi Mangione sentenced for killing UnitedHealthcare CEO as Japan announces massive military build-up",
-  "summary": "28-year-old Luigi Mangione faces life imprisonment after being convicted of murdering UnitedHealthcare’s chief executive. In a separate development, Japan unveiled a record-size $635 billion defence spending plan aimed at countering China’s growing influence.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/australia-news-live-updates-luigi-mangione-faces-us-sentencing-for-killing-healthcare-ceo-20261219-p61noa"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1362%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_7/t_crop_custom/q_86%2Cf_auto/db6d99972783454d11ae09a245cb8f3abec1d12d",
-  "publishedAt": "2026-12-18T13:37:22.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "e81d133a111cea01",
-  "headline": "Hull offers nearly 100 free or low-cost family activities over Christmas",
-  "summary": "The city of Hull is providing almost one hundred events and activities for families during the Christmas period, many of which are free or available at a low cost, to encourage community participation.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1a3/live/d0d68ad0-f64a-11f1-998e-cbcd9eefb829.jpg",
-  "publishedAt": "2026-12-18T13:30:41.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "37cadfd494c7b2de",
-  "headline": "Nvidia shares surge 12% after CEO grilled in US Congress",
-  "summary": "Nvidia stock jumped nearly 12% on Thursday, marking its biggest daily rise since the announcement of Jensen Huang’s return as chief executive. The rally followed a tense congressional hearing where CEO Jensen Huang was questioned about the company’s AI practices.",
-  "category": "markets",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T13:24:32.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "b8b13f73c24f80ed",
-  "headline": "Woman struggles to raise funds to keep elderly relative warm this winter",
-  "summary": "Samantha Taylor says she is finding it increasingly difficult to raise enough money to ensure an elderly family member stays warm during the colder months, despite a recent decline in her fundraising income.",
-  "category": "other",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a741/live/03e944f0-fae5-11f1-a65d-436487679be5.jpg",
-  "publishedAt": "2026-12-18T13:17:13.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "e2b743aa466a6e02",
-  "headline": "Labor Department rule opens 401(k) plans to private-equity managers",
-  "summary": "A new rule from the US Labor Department aims to give alternative-asset managers greater access to 401(k)-type retirement plans, addressing a long-standing push by private-equity firms to enter the retirement-savings market.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T13:15:02.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "83f0ede0009573f9",
-  "headline": "Anthropic to join Nasdaq-100 as co-founders named People of the Year",
-  "summary": "Anthropic is set to be added to the Nasdaq-100 index, prompting expectations of strong demand for its shares. The company’s co-founder siblings, Dario and Daniela Amodei, were also highlighted as FT People of the Year for their role in AI development.",
-  "category": "business",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8c8723a8-5d73-463e-af80-9b48b2f0db6b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T13:00:10.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "957cb40c794e8cca",
-  "headline": "Justin Timberlake reveals childhood abuse in documentary",
-  "summary": "In a new TV documentary, pop star and actor Justin Timberlake says he was abused as a toddler at a Baptist day-care centre.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-  "publishedAt": "2026-12-18T12:49:23.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "a1a25e1ef6a62149",
-  "headline": "Kering chief blames Gucci staff for brand woes",
-  "summary": "Kering CEO François-Henri de Meo told employees at a town-hall meeting that Gucci’s poor performance stems from a “depressed” workforce that has not adopted a constructive turnaround approach. The remarks highlight internal tensions as the luxury group seeks to revive sales.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F33022392-e280-4394-9c10-631d022a4de7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T12:41:39.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "c1d9ce48d0768ed3",
-  "headline": "Eight killed as floods batter Tanzania’s main city",
-  "summary": "Heavy rains caused severe flooding in Dar es Salaam, Tanzania, killing eight people. Authorities warned that additional rainfall is expected in the coming days, raising concerns about further damage and displacement in the densely populated capital.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ck053336011zo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
-  "publishedAt": "2026-12-18T12:34:50.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "e6cafff8e23b3d5b",
-  "headline": "Pan Macmillan chief says publishing remains resilient",
-  "summary": "Joanna Prior, chief executive of Pan Macmillan, said the book-publishing sector is “ridiculously resilient” despite AI advances and recent celebrity scandals. She discussed how publishers can adapt to technological change and highlighted her favourite best-sellers of the year.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F6031d194-a993-40c5-b9ef-f06505f9d9ac.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T12:30:10.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "b1d0b092a997b2dc",
-  "headline": "Stealth QE fuels funding-market stress, says FT",
-  "summary": "Financial Times analysis says Scott Bessent’s ‘stealth QE’ is accelerating and already creating strains in funding markets.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa5cb03fc-5764-472c-b691-43c6716cbb26.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T12:30:10.000Z",
-  "createdAt": "2026-12-18T19:01:26.674Z"
- },
- {
-  "id": "ce7698ea8431e74d",
-  "headline": "UK construction firms found guilty of cartel overcharging public projects",
-  "summary": "The Competition and Markets Authority concluded that a cartel of building companies rigged bids for schools and hospitals, inflating costs for public contracts. The regulator said the illegal scheme breached competition law and harmed taxpayers.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-  "publishedAt": "2026-12-18T12:20:42.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "be2370fa44bed664",
-  "headline": "Aluminium squeeze on LME raises costs for manufacturers",
-  "summary": "Executives say speculative trading on the London Metal Exchange has distorted the benchmark price of aluminium, creating a historic squeeze that pushes production costs higher for manufacturers worldwide.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe0b11f95-9052-48dd-ad65-689388c490b6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T12:13:35.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "1be356553fa2af52",
-  "headline": "S&P 500 jumps 4.4% in two days, analyst warns of 12% fall",
-  "summary": "The S&P 500 surged 4.4% over two sessions, but former Merrill Lynch technical analyst Mary Ann Bartels cautioned that a 12% decline could follow if the Federal Reserve continues raising rates. She also noted Nike’s request for more time from investors.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-48625886",
-  "publishedAt": "2026-12-18T12:13:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "4a083d5999e2e7ac",
-  "headline": "Airlines target premium travellers to boost long-term profits",
-  "summary": "United, Delta and other carriers said they are focusing on high-fare premium cabins, betting that affluent travellers will sustain profitability even as broader demand fluctuates.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T12:00:01.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "d119c76801980a29",
-  "headline": "Strategists warn market rally may be short-lived",
-  "summary": "Bank of America noted that equities are oversold and that a seasonal support level sparked the recent rally, but strategists cautioned the bounce could fade if underlying momentum weakens.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-71105215",
-  "publishedAt": "2026-12-18T12:00:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "ad21f86131ef2652",
-  "headline": "Short seller warns AI funding boom could reverse quickly",
-  "summary": "Investor Jim Chanos said AI financing is on “steroids” and likened it to the dot-com era, warning that a slowdown in spending could trigger sharp declines for AI-related stocks.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-61603256",
-  "publishedAt": "2026-12-18T11:40:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "56dda630497b9c89",
-  "headline": "EU considers forcing streaming services to show more European content",
-  "summary": "Brussels is drafting rules that would require platforms such as Netflix and Disney+ to allocate a larger share of their libraries to European productions, aiming to close a loophole that currently favours British content.",
-  "category": "tech",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe11126f3-d4a9-493a-8166-2306013d0bb0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T11:00:08.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "e2c3858e77664e2c",
-  "headline": "Adelaide parklands protesters vow to return after tree-cutting plan",
-  "summary": "More than a thousand demonstrators gathered outside South Australia’s parliament to oppose a proposal to fell trees in Adelaide’s parklands, promising to continue their campaign with renewed vigour.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032"
-   }
-  ],
-  "publishedAt": "2026-12-18T10:34:37.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "69f1a0fe5cfea599",
-  "headline": "GTA 6 demand lifts UK shop sales in November",
-  "summary": "Strong demand for the upcoming Grand Theft Auto VI title, boosted by Black Friday discounts, pushed UK retail volumes up 0.3 % in November compared with the previous month.",
-  "category": "business",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
-  "publishedAt": "2026-12-18T10:28:56.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "00269ef58bcf503a",
-  "headline": "JPMorgan strategists flag money-supply as profit growth predictor",
-  "summary": "London-based strategists at JPMorgan say the rate of money-supply growth is the most reliable leading indicator for corporate profit trends in the coming year.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-96544642",
-  "publishedAt": "2026-12-18T10:16:00.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "b545615876705efe",
-  "headline": "Two killed in head-on collision in Victoria’s Goulburn Valley",
-  "summary": "A head-on crash on a Victorian highway left two people dead and one injured, marking a tragic start to the holiday season in the Goulburn Valley region.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/two-dead-one-injured-in-goulburn-valley-head-on-collision-20261218-p61nny.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5889328063241106%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/6470afcff36447b639b990a603cb44c0aa35bacfffdadbd4fbeeed2e0989c038",
-  "publishedAt": "2026-12-18T10:10:08.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
- },
- {
-  "id": "56eec240fbca21b2",
-  "headline": "New Victorian Labor leader named as Liberal MP faces grooming probe",
-  "summary": "The Victorian Labor Party has announced its new leader while a Liberal MP has been asked to stand aside pending a police investigation into historic sexual-assault allegations.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/new-victorian-labor-leader-named-liberal-mp-accused-of-grooming-20261218-p61nnz.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/6b4c86cd9ac993ec3b41653bc15a71a6ac3499c7",
-  "publishedAt": "2026-12-18T09:30:24.000Z",
-  "createdAt": "2026-12-18T14:15:09.449Z"
  }
 ]
