@@ -1,5 +1,204 @@
 [
  {
+  "id": "3cf64c656d2de51a",
+  "headline": "Global house prices on longest decline since 2008",
+  "summary": "Rising interest rates and tighter household budgets have pushed property markets worldwide into their longest period of falling real house prices since the global financial crisis of 2008.",
+  "category": "property",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc4ab6c58-6c2a-44c6-8ca1-05f0bbfa1cec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-26T14:00:09.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "fe477506dd02966c",
+  "headline": "Berkshire Hathaway voting power shifts to Buffett estate",
+  "summary": "The estate of Warren E. Buffett has become the official owner of Berkshire Hathaway shares that represent almost 30 percent of the company’s voting rights, keeping control of the conglomerate within the family for the time being.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+   }
+  ],
+  "publishedAt": "2026-12-26T13:52:10.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "83aef6a5449b65b4",
+  "headline": "UK Boxing Day sales start with slightly lower footfall",
+  "summary": "Early data from MRI Software shows that foot traffic across UK retail locations on Boxing Day was 0.2 percent below the level recorded a year earlier, indicating a modestly slower start to the post-Christmas shopping period.",
+  "category": "business",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+  "publishedAt": "2026-12-26T13:45:48.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "6bf06a588fb5c977",
+  "headline": "Nvidia and Micron drive S&P 500 earnings growth for another year",
+  "summary": "Analysts say that strong profit contributions from Nvidia and Micron are set to sustain the S&P 500’s earnings growth through the next twelve months before broader challenges emerge.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-54187033",
+  "publishedAt": "2026-12-26T13:01:00.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "880159510042a990",
+  "headline": "Professors propose poor-country designs to tackle US affordability crisis",
+  "summary": "Economists Vijay Govindarajan and Amos Winter argue that products created for the world’s poorest markets could offer unexpected solutions to America’s housing and cost-of-living challenges.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-43624261",
+  "publishedAt": "2026-12-26T12:35:00.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "e4284fc7a9a08972",
+  "headline": "Congo Ebola outbreak exceeds 7,000 deaths",
+  "summary": "The Democratic Republic of Congo’s deadliest Ebola outbreak has now claimed more than 7,000 lives since it was declared earlier this year, marking the worst epidemic in the country’s history.",
+  "category": "health",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+   }
+  ],
+  "publishedAt": "2026-12-26T12:09:19.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "c5a4b7060e29491d",
+  "headline": "BBL collision leaves Sixers fielder bloodied",
+  "summary": "During a Big Bash League match at the SCG, Jafer Chohan and Lachlan Shaw collided while chasing a ball, resulting in Chohan sustaining a bloodied injury.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278"
+   }
+  ],
+  "publishedAt": "2026-12-26T11:22:44.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "076902694d96424a",
+  "headline": "Perth homes damaged by embers from grass fire",
+  "summary": "Embers from a grass fire in Perth have caused damage to several residential properties, prompting local authorities to assess the extent of the impact.",
+  "category": "property",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/homes-damaged-by-embers-from-a-grass-fire-in-perth-20261226-p61ouv.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/7032fa3f7f687da6bc584b1ceba5c8fba6a96c5e",
+  "publishedAt": "2026-12-26T10:20:10.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "5ff7896751636b6b",
+  "headline": "Telstra restores 4G and 5G data after outage",
+  "summary": "Telstra confirmed that its 4G and 5G mobile data services have been restored as of 5:58 pm AEDT following a network disruption earlier in the day.",
+  "category": "tech",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
+   }
+  ],
+  "publishedAt": "2026-12-26T08:37:57.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "2caee2fb00550621",
+  "headline": "Boko Haram attack kills 56 soldiers near Lake Chad",
+  "summary": "Boko Haram militants killed 56 Chadian soldiers in an assault near the Niger border, authorities said. The strike is part of a broader resurgence of jihadist violence across West Africa, raising security concerns in the Lake Chad region.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+  "publishedAt": "2026-12-26T08:34:20.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "2b16813eaf5bb878",
+  "headline": "Police recover body after car driven into Darwin wharf",
+  "summary": "Northern Territory police have retrieved a man's body from Darwin Harbour after a vehicle was driven off a popular wharf near the city centre. The incident is under investigation, with officials confirming the recovery.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216"
+   }
+  ],
+  "publishedAt": "2026-12-26T08:21:33.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
+  "id": "a88745047f9f59bf",
+  "headline": "Tribeca Loyal leads early in Sydney Hobart race",
+  "summary": "Supermaxi yacht Tribeca Loyal took an early lead as the fleet set off for the annual Sydney Hobart race. The race, a key event in the sailing calendar, saw strong winds and competitive starts.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/tribeca-loyal-takes-early-lead-in-sydney-hobart-20261226-p61ouo.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/0e39af9e33dadf6e29453345a31423d9a7a5db9e",
+  "publishedAt": "2026-12-26T08:02:17.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
+ },
+ {
   "id": "a0632e4bb9511b80",
   "headline": "Iran labels Royal Australian Navy as terrorist organisation",
   "summary": "Iran has designated the Royal Australian Navy as a terrorist organisation, escalating diplomatic tensions with Canberra and marking a new low in bilateral relations between the two countries.",
@@ -55,7 +254,7 @@
   "summary": "A tropical low intensifying off the Queensland coast is expected to develop into a cyclone on Sunday, prompting a cyclone watch for the far-north coastline.",
   "category": "other",
   "region": "australia",
-  "importance": 4,
+  "importance": 5,
   "sources": [
    {
     "name": "SMH",
@@ -133,6 +332,23 @@
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce7a/live/3da37460-ea58-11f1-89b9-f318b11567ea.jpg",
   "publishedAt": "2026-12-26T07:11:56.000Z",
   "createdAt": "2026-12-26T07:52:03.050Z"
+ },
+ {
+  "id": "c20d45e42bdce14f",
+  "headline": "Lloyd extends premiership lead after whip-grab incident",
+  "summary": "Zac Lloyd widened his lead over James McDonald in the Randwick premiership, while a bizarre whip-grab incident involving two riders who fell in separate races dominated post-race discussion.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/racing/whip-grab-overshadows-falls-as-lloyd-grows-premiership-lead-with-treble-20261226-p61oth.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.23486360612109114%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/8b8d46687d7ebe568939043ea8c7b894c982f139",
+  "publishedAt": "2026-12-26T07:11:24.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
  },
  {
   "id": "abe813d862f29aaf",
@@ -380,10 +596,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/probe-into-death-in-custody-20261226-p61oup.html"
    }
   ],
   "publishedAt": "2026-12-26T04:58:58.000Z",
-  "createdAt": "2026-12-26T07:52:03.050Z"
+  "createdAt": "2026-12-26T07:52:03.050Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ca75e75167bc960ea3479e97429bbb7ed4456289"
  },
  {
   "id": "ad1e74110769e6f7",
@@ -471,23 +692,6 @@
   ],
   "imageUrl": "https://assets.sbs.com.au/dims4/default/77128ed/2147483647/strip/false/crop/7110x3267+0+737/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F0a%2F43%2F62727efd4d4881660451a51c0943%2Fgettyimages-2009717153.jpg",
   "publishedAt": "2026-12-26T03:40:02.000Z",
-  "createdAt": "2026-12-26T07:52:03.050Z"
- },
- {
-  "id": "d96ac24be3811e96",
-  "headline": "Boxing Day Test cricket at the MCG captured in photo gallery",
-  "summary": "A photo gallery showcases the overcast Boxing Day Test at Melbourne Cricket Ground, where Australia won the toss and set out to level the series against New Zealand amid early-season rain interruptions.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/photo-gallery-boxing-day-test-cricket-at-the-mcg-20261226-p61oto.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3532%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/2a2cb38edc910c891296be7f140d6d80b7bc47ba",
-  "publishedAt": "2026-12-26T03:31:48.000Z",
   "createdAt": "2026-12-26T07:52:03.050Z"
  },
  {
@@ -606,20 +810,25 @@
   "createdAt": "2026-12-26T01:48:28.976Z"
  },
  {
-  "id": "3bbd2a8691bde4f1",
-  "headline": "Missile strikes hit Kyiv after US-brokered Christmas ceasefire",
-  "summary": "Missile strikes were reported in Kyiv moments after the 48-hour US-brokered ceasefire for Christmas and New Year’s Day, marking the first of three agreed pauses between Russia and Ukraine.",
+  "id": "529693497ab14cab",
+  "headline": "Russia launches missile strikes on Kyiv as cease-fire ends",
+  "summary": "Russia resumed missile attacks on Ukraine after the Christmas cease-fire collapsed, killing at least one person and injuring 13 in Kyiv, where power and water supplies were also disrupted.",
   "category": "world",
   "region": "global",
-  "importance": 7,
+  "importance": 9,
   "sources": [
    {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+   },
+   {
     "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+    "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
    }
   ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
   "publishedAt": "2026-12-26T00:49:11.000Z",
-  "createdAt": "2026-12-26T01:48:28.976Z"
+  "createdAt": "2026-12-26T14:45:10.148Z"
  },
  {
   "id": "a10c2908825b6368",
@@ -669,6 +878,23 @@
   ],
   "publishedAt": "2026-12-26T00:03:02.000Z",
   "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "674ff70b217fb6a3",
+  "headline": "Love Is Blind South Africa sparks lobola debate",
+  "summary": "The reality show Love Is Blind South Africa has ignited discussion over the tradition of lobola, with some viewing it as cultural heritage and others arguing it can make women feel owned.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+  "publishedAt": "2026-12-26T00:02:20.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
  },
  {
   "id": "3c55004bc1833609",
@@ -758,7 +984,7 @@
   "summary": "Day one of the Boxing Day Test at the MCG was disrupted by rain, prompting an early lunch, while a close no-ball call saw Jack Clayton caught on the first morning. Australia faced early wickets as New Zealand’s double strike added pressure.",
   "category": "sport",
   "region": "australia",
-  "importance": 5,
+  "importance": 7,
   "sources": [
    {
     "name": "SMH",
@@ -855,6 +1081,23 @@
   ],
   "publishedAt": "2026-12-25T21:05:11.000Z",
   "createdAt": "2026-12-25T21:40:16.699Z"
+ },
+ {
+  "id": "c22adaa55e31d940",
+  "headline": "Bruce Willis' wife urges US dementia registry",
+  "summary": "Emma Heming Willis called for the creation of a national dementia registry in the United States, saying it would boost research into the condition that has affected her husband’s ability to speak his famous line.",
+  "category": "health",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+  "publishedAt": "2026-12-25T21:01:04.000Z",
+  "createdAt": "2026-12-26T14:45:10.148Z"
  },
  {
   "id": "a6c11fb760cb0fc4",
@@ -1306,6 +1549,14 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/reckless-and-dangerous-shot-down-object-highly-likely-to-be-russian-missile-finland-says/fqohvrtc5"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79",
@@ -19992,392 +20243,5 @@
   "imageUrl": "https://images.mktw.net/im-69618437",
   "publishedAt": "2026-12-19T15:00:00.000Z",
   "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "393b78a18b501108",
-  "headline": "US Congress eyes ‘Secure 3.0’ retirement savings reforms",
-  "summary": "Congress may revisit the US retirement savings system in its next session, with proposals that could expand plan access, introduce auto-IRAs, simplify rollovers and bolster emergency savings options.",
-  "category": "economy",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T14:30:01.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "e88c34e6dbf9f560",
-  "headline": "High inflation and AI concerns cloud economic outlook for 2024",
-  "summary": "The economy faces a mix of high inflation, rising interest rates and anxiety over artificial-intelligence impacts, raising doubts about whether the new year will bring stronger growth.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-27886616",
-  "publishedAt": "2026-12-19T14:00:00.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "fec3a072b335e7fb",
-  "headline": "Vance and Rubio distance from Trump as 2028 race looms",
-  "summary": "Vice-president and secretary of state are positioning themselves for a potential 2028 presidential run, deliberately moving away from former President Trump while holding key roles in his administration.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f99def3-9b8a-406b-b822-53d61847f1b4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-19T14:00:00.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "bd5ca07587788fc6",
-  "headline": "Credit spread widening hints stock market may fall further",
-  "summary": "A bond-market indicator shows credit spreads are not as tight as needed, suggesting the recent stock-market sell-off could continue.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-34464143",
-  "publishedAt": "2026-12-19T13:31:00.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "f4273fec3a8fc180",
-  "headline": "‘Chipdollar’ theory linking AI to dollar strength has fatal flaw",
-  "summary": "The new ‘chipdollar’ theory, which argues that AI-driven semiconductor commerce is boosting the US dollar, is undermined by a key flaw in its underlying assumptions.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-74959311",
-  "publishedAt": "2026-12-19T13:20:00.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "d2ddc18cf9d8645b",
-  "headline": "Gen Z on cusp of 30 says adulthood expectations clash with reality",
-  "summary": "A CNBC Make It survey of over 500 Gen Zers nearing 30 reveals mixed feelings about entering adulthood, with many questioning whether the world will meet their expectations.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T13:10:02.000Z",
-  "createdAt": "2026-12-19T17:41:48.415Z"
- },
- {
-  "id": "ecbc2617c8e40e8d",
-  "headline": "CNBC survey shows policy split among US Democrats",
-  "summary": "A CNBC poll found Democrats differ on the urgency of issues such as Medicare for All, with members of the Democratic Socialists of America favouring faster action than other Democratic voters.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T13:00:01.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "287750dd4bf37d11",
-  "headline": "US mail carrier pursues TikTok fame alongside postal job",
-  "summary": "Katrina Richardson, a USPS mail carrier earning $44,000 a year, is building a side career as a TikTok creator, saying she wants to give her life a fulfilling direction beyond her regular job.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T13:00:01.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "35c9edd30b7cc47c",
-  "headline": "Prince William to announce Earthshot Prize in Sydney next year",
-  "summary": "Prince William confirmed his first visit to Australia in 13 years to unveil the 2027 Earthshot Prize gala in Sydney, highlighting environmental action. The announcement was welcomed by Australian supporters including actress Cate Blanchett, singer Kylie Minogue and wildlife presenter Robert Irwin.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/delighted-prince-william-announces-2027-australia-visit-his-first-in-13-years-20261220-p61no6.html"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/prince-william-expected-to-visit-australia-as-sydney-named-host-of-2027-earthshot-prize/axniy22mb"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2809%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/q_86%2Cf_auto/572d3cc52f58b56c19a315071eab7d69cdc53220",
-  "publishedAt": "2026-12-19T13:00:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "23043828832cae75",
-  "headline": "Five questions to consider before retiring",
-  "summary": "A MarketWatch guide outlines key questions retirees should answer to ensure a happy post-work life, stressing the need for purpose beyond a paycheck.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-29492890",
-  "publishedAt": "2026-12-19T13:00:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "59b12108bb09fa89",
-  "headline": "Analysts flag three stocks that could benefit from Democratic control of Congress",
-  "summary": "MarketWatch suggests that a shift to Democratic majorities may boost certain overlooked companies, highlighting potential winners as policy directions change.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-40077870",
-  "publishedAt": "2026-12-19T12:30:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "d2645fde42bae146",
-  "headline": "Sixers upset in Big Bash after power surge backfires",
-  "summary": "In a Big Bash match, the Sixers called a power surge in the 15th over, but the move backfired as Kiwi quick Lockie Ferguson ripped through the middle order, handing the opposition a win.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/ruthless-thunder-over-sinks-sixers-in-big-bash-upset-20261219-p61nqk.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3300682715013672%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/07b4adfbee00ae6bc2514ef649da4fb6b8b2be2e",
-  "publishedAt": "2026-12-19T12:29:10.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "4aed00529c756e4a",
-  "headline": "Mathew Leckie makes first start for Melbourne City in scoreless derby",
-  "summary": "Former Socceroos forward Mathew Leckie returned to the starting XI for Melbourne City, playing his first match since a World Cup injury as the club held Melbourne Victory to a 0-0 draw in the Christmas Derby.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/soccer/christmas-derby-live-melbourne-victory-and-melbourne-city-face-off-at-aami-park-after-rough-start-to-a-league-season-20261219-p61nq7.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.45764909248055313%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_59/t_crop_custom/q_86%2Cf_auto/cdd2696570d1e5214583fb0c5d8860e2a1458b97",
-  "publishedAt": "2026-12-19T12:08:01.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "933722f7ef47c0b7",
-  "headline": "Disney CEO ties ‘Avengers: Doomsday’ to ‘One Disney’ growth strategy",
-  "summary": "Wall Street analysts note that CEO Josh D'Amaro’s ‘One Disney’ plan leverages franchise flywheels like the Avengers to boost revenue, while acknowledging that fresh content remains essential for long-term growth.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T12:00:01.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "28c34551460bfae8",
-  "headline": "China cancels Dune screenings after costume designer cites Dalai Lama inspiration",
-  "summary": "Chinese cinemas pulled advance screenings of ‘Dune: Part Three’ after the film’s costume designer said a monk-like robe was inspired by the Dalai Lama, prompting apologies from the studio and the cancellation of the premiere in several cities.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/culture/movies/china-cancels-dune-3-premiere-after-costume-designer-s-dalai-lama-comments-20261220-p61nqp.html"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/asia/china-pulls-dune-screenings-over-dalai-lama-20261220-p61nr9"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-  "publishedAt": "2026-12-19T11:37:12.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "aa285698ad9f386f",
-  "headline": "US defence bill deadlocked over Iran stand-off",
-  "summary": "Lawmakers remain split as Democrats push to curb former President Donald Trump’s military actions against Iran. The stalemate threatens to derail the US defence spending bill for the first time in 65 years, raising concerns over funding continuity for defence programmes.",
-  "category": "politics",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35c95c90-0e05-4d00-8815-ae3e5eaf6583.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-19T11:00:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "5fc2a23dd9f0c861",
-  "headline": "AI helps run bootleg GTA VI on PCs",
-  "summary": "Fans have used artificial intelligence to get a console-only bootleg version of GTA VI working on personal computers. While the technical feat showcases AI’s creative potential, analysts say it is unlikely to have any material impact on official sales once the game launches.",
-  "category": "tech",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T09:46:52.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "c2fac29645d52887",
-  "headline": "Australia’s migration intake hits multi-year low",
-  "summary": "New figures show net overseas migration has fallen sharply, driven by a steep decline in student visa arrivals. The drop pushes Australia’s overall migration intake to its lowest level in several years, prompting concerns about labour market and population growth impacts.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/net-overseas-migration-falls/vvq51ekql"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/acd7c0e/2147483647/strip/false/crop/5616x2580+0+582/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F1e%2F86%2F1c750fba48179a93aae37db08ea1%2Fgettyimages-497127998.jpg",
-  "publishedAt": "2026-12-19T08:54:38.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "0731505951bfeeca",
-  "headline": "Inglis falls just short of century as Head scores Adelaide ton",
-  "summary": "Josh Inglis was dismissed for 99 on day three of the Adelaide Test while Travis Head went on to make a century. Both performances highlighted Australia’s reliance on individual resilience, but analysts noted the lack of big partnerships continues to undermine the team’s overall batting strength.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/heartbreak-as-inglis-falls-one-run-short-of-century-20261219-p61nqn.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/253f25fbe73a6dac945fbd541771b79034ed1b45",
-  "publishedAt": "2026-12-19T08:17:09.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "2c3b7e1b5053e819",
-  "headline": "Labor leader Gabrielle Williams warns of toxic party culture",
-  "summary": "In an interview, new Labor leader Gabrielle Williams criticised the legacy of former premier Daniel Andrews, describing an internal culture that discourages good people from joining the party. She pledged reforms to address the toxic environment and rebuild public trust.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/victoria/tearing-apart-our-own-new-labor-leader-gabrielle-williams-takes-on-toxic-party-culture-20261219-p61nly.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3543%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_365%2C$y_215/t_crop_custom/q_86%2Cf_auto/dfe1b097da82672fe22b40b19a75451ae711b25b",
-  "publishedAt": "2026-12-19T08:00:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
- },
- {
-  "id": "fbbe5d23e8bb40e3",
-  "headline": "Marc Fennell’s book charts Britain’s colonial plunder",
-  "summary": "In his new book, Marc Fennell examines Britain’s history of cultural theft, from the Elgin Marbles to the Gweagal Shield. He blends humour with investigative journalism to highlight the ongoing debate over the return of stolen artefacts.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/culture/books/first-a-podcast-then-a-tv-series-now-stuff-the-british-stole-is-an-enthralling-and-enlightening-book-20261219-p5zq6u.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5861%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_738/t_crop_custom/q_86%2Cf_auto/fed7f8e1f64397de8aa15e661dcbe1e7894269c6",
-  "publishedAt": "2026-12-19T08:00:00.000Z",
-  "createdAt": "2026-12-19T13:10:54.702Z"
  }
 ]
