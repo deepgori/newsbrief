@@ -1,5 +1,240 @@
 [
  {
+  "id": "64ce70d4208d2849",
+  "headline": "Man charged after allegedly striking police officer in Alice Springs",
+  "summary": "A 39-year-old man was charged with nine offences, including reckless endangerment and drink-driving, after allegedly hitting a police officer with his car on Christmas Eve in Alice Springs.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770"
+   }
+  ],
+  "publishedAt": "2026-12-26T01:08:26.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "3bbd2a8691bde4f1",
+  "headline": "Missile strikes hit Kyiv after US-brokered Christmas ceasefire",
+  "summary": "Missile strikes were reported in Kyiv moments after the 48-hour US-brokered ceasefire for Christmas and New Year’s Day, marking the first of three agreed pauses between Russia and Ukraine.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+   }
+  ],
+  "publishedAt": "2026-12-26T00:49:11.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "a10c2908825b6368",
+  "headline": "Pete Hegseth appoints controversial Christian figure to religious defence role",
+  "summary": "Pete Hegseth announced the creation of an Office of Religious Affairs and appointed a controversial Christian leader to head the new arm, establishing a direct line between chaplains and the office.",
+  "category": "politics",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/pete-hegseth-appoints-controversial-christian-figure-to-head-new-religious-defence-arm/2qrud5sab"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/61eabd9/2147483647/strip/false/crop/7367x3385+0+765/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbf%2F91%2Faf0567d84f7e997bf77f8a8b5628%2F20261216157847379370-original.jpg",
+  "publishedAt": "2026-12-26T00:28:59.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "8a42c3107b2201d7",
+  "headline": "Perth trail running group faces criticism over bushland impact",
+  "summary": "A trail running group in Perth’s southern suburbs says it could be “decimated” after concerns were raised that its activities are harming threatened bushland in the area.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564"
+   }
+  ],
+  "publishedAt": "2026-12-26T00:08:49.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "48a8512ad38d38f6",
+  "headline": "Descendants call for re-examination of WA shipwreck story",
+  "summary": "Relatives of Samuel Isaacs, who helped rescue survivors of the SS Georgette 150 years ago, urge a rethink of the famous Western Australian shipwreck narrative.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538"
+   }
+  ],
+  "publishedAt": "2026-12-26T00:03:02.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "3c55004bc1833609",
+  "headline": "NFL player reports death threats after controversial play",
+  "summary": "Green Bay Packers linebacker Zaire Franklin says his family has received death threats following a play the Chicago Bears deemed dirty during a recent game.",
+  "category": "sport",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694"
+   }
+  ],
+  "publishedAt": "2026-12-26T00:00:36.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "43ebfb43af392883",
+  "headline": "Detection dogs trained to sniff out toxic toads in NT",
+  "summary": "In the Northern Territory’s tropical north, specially trained dogs are used to locate invasive cane toads, targeting a species that poses a severe ecological threat.",
+  "category": "science",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"
+   }
+  ],
+  "publishedAt": "2026-12-25T23:35:43.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "0dc02c5c33704c9b",
+  "headline": "Australian researcher may help solve dark galaxy mystery",
+  "summary": "Astronomers have long searched for evidence of dark galaxies, and a new clue from an Australian scientist could finally shed light on the cosmic mystery.",
+  "category": "science",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/cosmic-mystery-astronomer-australian-space-dark-galaxy/aj3yqno5k"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/88d0d18/2147483647/strip/false/crop/1920x882+0+199/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F31%2F8b%2F4a9aac8d4e9695d75556b85ca1b4%2F20260410190659116955-original.jpg",
+  "publishedAt": "2026-12-25T23:21:26.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "3fbdae4fe2c90a4a",
+  "headline": "China warns of retaliation over US chip export restrictions",
+  "summary": "Beijing issued an unusually aggressive warning that it will retaliate against the United States’ new restrictions on advanced chip exports, saying it could cause chaos in international supply chains.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/north-america/massive-disruption-china-hits-trump-with-unusually-aggressive-warning-over-us-chip-law-20261226-p61ot1.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.4453%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_550%2C$y_0/t_crop_custom/q_86%2Cf_auto/cf142ea526a247a17ea3a5b49d3198b69dae45c6",
+  "publishedAt": "2026-12-25T22:58:45.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "63e49ea0d876b45c",
+  "headline": "Melbourne to Hobart Westcoaster Yacht Race cancelled",
+  "summary": "The 54-year-old Melbourne to Hobart Westcoaster Yacht Race was called off for the first time after dangerous weather conditions were forecast, organisers said.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642"
+   }
+  ],
+  "publishedAt": "2026-12-25T22:52:10.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "67c3878ba90bcfd1",
+  "headline": "Boxing Day Test sees rain interruptions and close no-ball call",
+  "summary": "Day one of the Boxing Day Test at the MCG was disrupted by rain, prompting an early lunch, while a close no-ball call saw Jack Clayton caught on the first morning. Australia faced early wickets as New Zealand’s double strike added pressure.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/clayton-caught-after-close-no-ball-call-20261226-p61otm.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/a2d5248c585a59b37d65ec3965450177d6d8dced",
+  "publishedAt": "2026-12-25T22:51:52.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "4e8dc6af4ca1405b",
+  "headline": "Police launch shoplifting blitz during Boxing Day sales",
+  "summary": "Queensland police have increased patrols at Brisbane shopping centres after a woman was caught with a car full of stolen goods during the Boxing Day sales. Officers warn shoppers that a crackdown on shoplifting will be in force throughout the holiday period.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland/police-warn-of-shoplifting-blitz-after-woman-found-with-boot-full-of-booty-20261226-p61ot6.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_2.2074%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/61746d43928b373745e089f68952d083fdaa81f3b3e9db76cbc7fcb89ba523b0",
+  "publishedAt": "2026-12-25T22:44:12.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "131c73a06b642de4",
+  "headline": "Residents question benefits of Macquarie Park data-centre expansion",
+  "summary": "Seven data centres are proposed or approved for Macquarie Park, covering an area equal to 22 football fields. Local residents are demanding clarity on community benefits and infrastructure impacts as the northern Sydney suburb becomes a hub for the state’s data-centre boom.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/where-s-our-cut-the-northern-sydney-suburb-at-the-epicentre-of-nsw-s-data-centre-boom-20261226-p61lpe.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.132375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/2adfc26d1c1184b16635b14ef51024f7e9a11a50",
+  "publishedAt": "2026-12-25T22:30:00.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
+  "id": "1e718ae8c94e1935",
+  "headline": "NAB chief Andrew Irvine faces pressure amid softening economy",
+  "summary": "National Australia Bank CEO Andrew Irvine is under scrutiny as staff morale falls, investors demand higher profits and the Australian economy shows signs of weakening. Analysts question whether Irvine can steer the bank through the challenges without a clear successor in place.",
+  "category": "business",
+  "region": "australia",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/companies/financial-services/no-successor-no-easy-fix-as-nab-s-andrew-irvine-bats-to-survive-20261226-p61nvh"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5129734794164325%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_295%2C$y_296/t_crop_custom/q_86%2Cf_auto/e64dcbc3d19de1d57b6f5f3ddb4a05adb00d17ce",
+  "publishedAt": "2026-12-25T22:00:00.000Z",
+  "createdAt": "2026-12-26T01:48:28.976Z"
+ },
+ {
   "id": "333e49564d6c4907",
   "headline": "Lucy, Noah and Theodore top ACT baby name list for 2026",
   "summary": "The most popular baby names in the Australian Capital Territory for 2026 are Lucy for girls, and Noah and Theodore for boys.",
@@ -775,10 +1010,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/boxing-day-sales-australia-v-new-zealand-cricket-test-at-the-mcg-and-the-sydney-to-hobart-starts-after-wild-weather-20261226-p61ot5"
    }
   ],
   "publishedAt": "2026-12-25T06:14:39.000Z",
-  "createdAt": "2026-12-25T09:21:58.056Z"
+  "createdAt": "2026-12-25T09:21:58.056Z",
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.1345637162586315%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_279%2C$y_40/t_crop_custom/q_86%2Cf_auto/714d00bd6e66e87f8c6f2622e1ddd6910948f63d"
  },
  {
   "id": "17e3aa8d807be314",
@@ -20176,560 +20416,5 @@
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
   "publishedAt": "2026-12-19T01:58:10.000Z",
   "createdAt": "2026-12-19T07:02:53.113Z"
- },
- {
-  "id": "cdb1840ccb642338",
-  "headline": "Exhibition showcases historic railway that linked Western Australia to the nation",
-  "summary": "An archival exhibition highlights the construction of the trans-national railway built with camel assistance after federation, illustrating how the infrastructure project united Australia.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/exhibition-tells-story-of-the-trans-australian-railway/107511606"
-   }
-  ],
-  "publishedAt": "2026-12-19T01:33:51.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "5c7dd9ceba357778",
-  "headline": "Man charged with murder after Noble Park North stabbing",
-  "summary": "A Keysborough man turned himself in to police after a body was discovered on Friday afternoon in Noble Park North, leading to a murder charge.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/man-charged-with-murder-after-fatal-noble-park-north-stabbing-20261219-p61nnt.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2759259259259259%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/f700d60e67649482a3da2ec600f6976df5865209",
-  "publishedAt": "2026-12-19T01:24:40.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "bf27a6c24590fc96",
-  "headline": "Toddler killed after bus collision in Baldivis",
-  "summary": "Police say a two-year-old girl was on the carriageway just after 6 pm when she was struck by a bus in Baldivis, resulting in her death.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/western-australia/toddler-dies-after-being-hit-by-bus-in-baldivis-20261219-p61npk.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2219074175089998%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_340%2C$y_243/t_crop_custom/q_86%2Cf_jpg/b0abc2852b0ad1feab458032f6c59eae22b0275b",
-  "publishedAt": "2026-12-19T01:22:56.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "20715d9ef83f89e6",
-  "headline": "RSPCA rescues emaciated dog Gabby, warns of rising surrenders",
-  "summary": "Gabby, severely underweight, has been adopted through the RSPCA, which predicts an increase in animal surrenders as cost-of-living pressures mount.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818"
-   }
-  ],
-  "publishedAt": "2026-12-19T01:02:05.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "8b55920fc0d4c973",
-  "headline": "Cost-of-living pressure and AI shift Australian Christmas shopping habits",
-  "summary": "Rising living costs and the influence of artificial intelligence are changing the festive shopping patterns of Australians, with traditional favourites losing popularity.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/the-christmas-favourites-losing-their-place-in-australians-festive-plans/56k7yobh9"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/3f8ad50/2147483647/strip/false/crop/5230x2403+0+542/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9a%2F60%2F5f3b91e74af398eb041445084378%2F20201225001510444216-original.jpg",
-  "publishedAt": "2026-12-19T01:00:52.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "ee5e3850742c19bf",
-  "headline": "Queensland tribunal upholds confinement of 13-year-old for safety reasons",
-  "summary": "A tribunal confirmed the child safety department’s decision to keep a teenage boy in restrictive care, citing risks of sexual assault, track intrusion and police shooting.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976"
-   }
-  ],
-  "publishedAt": "2026-12-19T00:58:17.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "3b75d7b9ddcd9e03",
-  "headline": "Rihanna recounts gunfire incident at LA home, cites ChatGPT involvement",
-  "summary": "In newly unsealed court records, the singer described the moment gunfire hit her Los Angeles residence and alleged the suspect may have used ChatGPT to plan the attack.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-  "publishedAt": "2026-12-19T00:33:50.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "32ae760970adefdd",
-  "headline": "NT police express disappointment as truck driver avoids hit-and-run charge",
-  "summary": "During a coronial inquest, Northern Territory police said they were dissatisfied that the driver of a truck that killed a 23-year-old Aboriginal man on the Stuart Highway was not prosecuted for a hit-and-run.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130"
-   }
-  ],
-  "publishedAt": "2026-12-19T00:31:42.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "489a7f63e5ee2ebd",
-  "headline": "Kenyan cancer patients face severe financial strain despite drug price deal",
-  "summary": "A new agreement to provide cheaper cancer medicines will aid some patients in Kenya, but experts warn the measure falls short of addressing the overwhelming financial burden many still endure.",
-  "category": "health",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7795/live/91d21850-fad1-11f1-b462-6bbda1ac84cb.jpg",
-  "publishedAt": "2026-12-19T00:28:59.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "26817daf88c93fe2",
-  "headline": "Luigi Mangione sentenced to over 35 years for killing healthcare executive",
-  "summary": "In New York, Luigi Mangione received a sentence exceeding 35 years after pleading guilty to the 2024 murder of health-insurance chief Brian Thompson.",
-  "category": "other",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
-  "publishedAt": "2026-12-19T00:16:22.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "9fd69d4a352ced56",
-  "headline": "US soldier convicted of wire fraud over $400,000 Maduro bet",
-  "summary": "A former special-forces soldier was found guilty of wire fraud after placing a $560,000 bet on Venezuelan leader Nicolás Maduro’s removal, though he was acquitted of additional insider-trading charges.",
-  "category": "other",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-  "publishedAt": "2026-12-19T00:12:39.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "1ec423fc430e7685",
-  "headline": "Disabled WA man becomes homeless after release from prison",
-  "summary": "A care provider highlighted the case of a disabled Western Australian man who, after being released from prison, ended up homeless, underscoring gaps in the justice system’s support services.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238"
-   }
-  ],
-  "publishedAt": "2026-12-19T00:02:35.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "896a9245e1f9fc7c",
-  "headline": "Indian film reaches Oscars after boy's thank-you letter",
-  "summary": "A 10-year-old student from a remote Ladakh boarding school wrote a thank-you letter to Spanish sponsors, helping his school’s film gain attention for the Oscars.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
-  "publishedAt": "2026-12-19T00:01:55.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "8c58994371186839",
-  "headline": "Grace Cummings’ stripped-back songs blend drama and theremin",
-  "summary": "Grace Cummings’ recordings feature elaborate strings and drama, while her live shows use a classic rock set-up augmented by a theremin.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/culture/live-reviews/this-artist-won-t-play-a-venue-this-small-for-a-long-time-and-the-crowd-knows-it-20261215-p61mj7.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2817238627294493%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_34/t_crop_custom/q_86%2Cf_auto/de83d7fc249e7382eebf61acb0d85005a8071f44",
-  "publishedAt": "2026-12-18T23:41:21.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "19e6aa9774056d13",
-  "headline": "Motorbike rider killed in collision with bus north of Hobart",
-  "summary": "A motorbike rider died and his 15-year-old passenger was injured after the bike collided with a bus north of Hobart, Tasmania.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696"
-   }
-  ],
-  "publishedAt": "2026-12-18T23:37:41.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "25f7b0bb2a4de62a",
-  "headline": "Wallabies lock Nick Frost signs three-year deal with Lyon",
-  "summary": "Australian lock Nick Frost has agreed a three-year contract with French Top 14 side Lyon. Fellow Wallabies lock Jeremy Williams is also in talks for a move to Europe, signalling a potential exodus of key players to overseas clubs.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/rugby-union/wallabies-lock-frost-signs-french-deal-as-williams-eyes-european-move-20261219-p61noy.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/3532e7e508893ecb4311bc91e2c9e4e9aa40d72f",
-  "publishedAt": "2026-12-18T23:36:57.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "cb4784c75032a231",
-  "headline": "US drought-prone state pitches data-centre opportunities to Australians",
-  "summary": "Officials from a water-stressed US state highlight similarities with rural Queensland, urging Australian investors to consider the region for new data-centre projects as demand for low-cost, reliable power grows.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102"
-   }
-  ],
-  "publishedAt": "2026-12-18T23:31:44.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "54773a717c26de57",
-  "headline": "Travis Head scores another Adelaide Oval century in fifth Test",
-  "summary": "Australian batsman Travis Head delighted the home crowd by reaching a three-figure score for the fifth consecutive Test at Adelaide Oval, helping Australia start day three positively.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/adelaide-test-day-three-live-updates-travis-head-chases-a-century-steve-smith-just-chases-runs-for-australia-20261219-p61noq.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.7671%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_630%2C$y_103/t_crop_custom/q_86%2Cf_auto/990ace81f534914581058203ab18ee3909dc6189",
-  "publishedAt": "2026-12-18T23:21:21.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "368a39dc1fafbdbc",
-  "headline": "Jim Cramer shares two investing lessons on CNBC",
-  "summary": "Wall Street veteran Jim Cramer outlines two core lessons he has learned over his career, offering guidance for investors on risk management and market timing.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T23:14:06.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "e036ecd645ea0bd0",
-  "headline": "Rose Davies and Cameron Myers win top Australian Athletics awards",
-  "summary": "Rose Davies and Cameron Myers were honoured with major Australian Athletics awards, capping off their standout 2026 seasons. The accolades recognise their performances across national and international competitions.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660"
-   }
-  ],
-  "publishedAt": "2026-12-18T23:09:33.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "0d475edd9570f1a4",
-  "headline": "Hong Kong activist Joshua Wong writes letters from prison",
-  "summary": "Hong Kong pro-democracy activist Joshua Wong, serving a ten-year sentence, has been sending letters to friends as a way to keep a connection to the city amid his incarceration and the broader crackdown on dissent.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
-  "publishedAt": "2026-12-18T23:01:59.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "80b98da5d84b340b",
-  "headline": "Scottish retail surge deemed essential amid cost-of-living crisis",
-  "summary": "The Scottish Retail Consortium says the recent surge in Christmas shopping is essential for retailers, noting that the cost-of-living crisis has hit trading and made the seasonal boost crucial for business survival.",
-  "category": "economy",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
-  "publishedAt": "2026-12-18T23:01:42.000Z",
-  "createdAt": "2026-12-19T01:44:29.021Z"
- },
- {
-  "id": "782ae7d41e997fab",
-  "headline": "Prediction market odds drop for Lutnick’s resignation after Senate hearing",
-  "summary": "Odds that US Commerce Secretary Howard Lutnick will leave his post fell after lawmakers questioned him on chip export controls, with President Trump noting Lutnick defended himself well.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b"
-   }
-  ],
-  "publishedAt": "2026-12-18T22:43:03.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z",
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd8de3595-3a27-437d-b24d-bca16e21d081.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
- },
- {
-  "id": "99b20cde5a5746d3",
-  "headline": "Kmart confirms customer data accessed after third-party breach",
-  "summary": "Kmart has notified customers that personal information was accessed following a cybersecurity breach at third-party provider Yotpo, prompting the retailer to advise affected shoppers to monitor their accounts.",
-  "category": "business",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/companies/retail/aldi-reveals-supplier-system-incident-amid-kmart-hack-20261219-p61nqf"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/kmart-latest-brand-hit-by-a-hack-20261219-p61nqe.html"
-   }
-  ],
-  "publishedAt": "2026-12-18T22:35:45.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z",
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/5d4e374/2147483647/strip/false/crop/3295x1514+0+342/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F23%2F75%2F70feda4840c68a2fa37f79cbbc50%2F20231102001859516471-original.jpg"
- },
- {
-  "id": "a0507d23f6d9c5fb",
-  "headline": "Japan issues megaquake advisory as aftershock risk rises",
-  "summary": "Japanese authorities issued a megaquake advisory after a magnitude-7.2 tremor off Hokkaido, noting the probability of a magnitude-8 quake within a week has risen to about one per cent.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620"
-   }
-  ],
-  "publishedAt": "2026-12-18T22:34:31.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
- },
- {
-  "id": "bc58159b51fb5cd3",
-  "headline": "Cambridge chancellor Chris Smith investigated over 2018 sexual misconduct claim",
-  "summary": "Lord Chris Smith, chancellor of the University of Cambridge, is under investigation following allegations of sexual misconduct relating to an incident at Pembroke College in 2018.",
-  "category": "world",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F349cf658-c984-42fe-b5f2-74fc5cb4ffc9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-18T22:25:29.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
- },
- {
-  "id": "9cadc1b312dfdcfc",
-  "headline": "Anthropic shares surge 12% to lift market cap above $2 trillion",
-  "summary": "Shares of AI start-up Anthropic jumped 12%, pushing its market capitalisation past $2 trillion for the first time after a volatile start to its Nasdaq debut following a record-setting IPO.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-   },
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda"
-   }
-  ],
-  "publishedAt": "2026-12-18T22:13:40.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z",
-  "imageUrl": "https://images.mktw.net/im-49241169"
- },
- {
-  "id": "57a803722d26e074",
-  "headline": "Sydney’s underground rail network marks 100 years",
-  "summary": "Sydney commemorates the centenary of its underground train system, a massive engineering project built with horse-drawn carts that now forms a core part of the city’s daily transport.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686"
-   }
-  ],
-  "publishedAt": "2026-12-18T22:04:43.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
- },
- {
-  "id": "591325e757877d02",
-  "headline": "BofA flags cybersecurity stocks as resilient contra-AI trade",
-  "summary": "Bank of America analysts say cybersecurity equities remain attractive regardless of AI spending trends, describing them as a “contra-AI” trade that can perform well whether AI investment accelerates, flattens or slows.",
-  "category": "markets",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-771629",
-  "publishedAt": "2026-12-18T22:01:00.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
- },
- {
-  "id": "c731ce3a603f6d03",
-  "headline": "Nvidia slips to second-last in major AI chip index",
-  "summary": "Nvidia’s share performance fell to near the bottom of a leading AI chip index for the year, ranking second-to-last after a sharp pullback from its earlier rally as the AI trade cooled.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-54768770",
-  "publishedAt": "2026-12-18T21:47:00.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
- },
- {
-  "id": "ff2177a197f99deb",
-  "headline": "Bendigo obstetrician suspended amid health regulator investigation",
-  "summary": "A long-serving obstetrician and gynaecologist in Bendigo has been suspended from practice as a health regulator investigates alleged misconduct, prompting a nearby hospital to urge patients to come forward with concerns.",
-  "category": "health",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-19/bendigo-obstetrician-suspended-amid-investigation/107506592"
-   }
-  ],
-  "publishedAt": "2026-12-18T21:44:50.000Z",
-  "createdAt": "2026-12-18T22:43:31.418Z"
  }
 ]
