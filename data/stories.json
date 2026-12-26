@@ -1,5 +1,228 @@
 [
  {
+  "id": "5869b139aa13accf",
+  "headline": "Airline loyalty programmes become major profit drivers",
+  "summary": "Loyalty schemes that offer perks such as priority boarding and free upgrades are now significant contributors to airline earnings, with airlines increasingly relying on these programmes to boost revenue and retain customers.",
+  "category": "business",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/companies/selling-status-prestige-and-comfort-the-psychology-behind-your-loyalty-to-an-airline-20261227-p61elg.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_2.118%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/79df3ec953c7bd984a20a15ce10e27e3d75df80b45e1d5b54d6e4041538bde8b",
+  "publishedAt": "2026-12-26T22:45:28.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "076f6c087da588cc",
+  "headline": "Poetry workshop helps Daniel J Townsend reshape self-perception",
+  "summary": "Musician Daniel J Townsend credits a poetry workshop with changing how he views his place in music and aims to use the experience to support people of all abilities in finding belonging.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020"
+   }
+  ],
+  "publishedAt": "2026-12-26T22:13:59.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "ed1d139c043fcea6",
+  "headline": "Top pop-culture moments of 2026 recalled",
+  "summary": "A look back at the most memorable pop-culture events of the year, from Kelly Clarkson’s bird-gate tirade to viral internet sensations, highlighting the highs and oddities of 2026.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/celebrity/from-birdgate-to-jimothy-these-are-our-top-pop-culture-moments-of-2026-20261227-p61klu.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.517361111111111%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/335bccb8728acdeb9c4b37ab462317238da803a1",
+  "publishedAt": "2026-12-26T22:00:00.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "564d64b75ece3c50",
+  "headline": "Trump aide describes Cuba as isolated and shaky",
+  "summary": "Mike Waltz, a senior adviser to former President Donald Trump, said in a video posted to X that Cuba is facing isolation and instability as international pressure on the island increases.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/central-america/trump-aide-says-cuba-is-shaky-isolated-as-pressure-grows-20261227-p61ovl"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/c6b3be6f44c7bdfd8d9b0adf2af7bad0d58677d1",
+  "publishedAt": "2026-12-26T21:58:32.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "38511e353a3f3cf0",
+  "headline": "Mary Fowler and Nathan Cleary announce engagement",
+  "summary": "Australian football star Nathan Cleary proposed to Matildas striker Mary Fowler over the Christmas break. The couple shared the news on social media, confirming their engagement to fans across the country.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/this-is-my-fiance-mary-fowler-and-nathan-cleary-announce-engagement-20261227-p61ovh.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.7873%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_335%2C$y_20/t_crop_custom/q_86%2Cf_auto/6801b7a5037032175c6cbdbf275d18cac23f355790fb1c8e3f254b2abf67d480",
+  "publishedAt": "2026-12-26T21:52:27.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "b228e9ef01862307",
+  "headline": "Israel says top Hezbollah commander targeted in air strike",
+  "summary": "Israel announced that it carried out an air strike on the most senior military commander of Hezbollah, marking the most significant attack on the group since Gadi Eisenkot became prime minister earlier this month.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+  "publishedAt": "2026-12-26T21:38:10.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "336f3911a4ea3d17",
+  "headline": "Cambridge United score bizarre own goal in League One loss",
+  "summary": "A series of errors led Cambridge United to score a spectacular own goal during their League One defeat to Notts County, prompting widespread amusement and criticism from fans and commentators.",
+  "category": "sport",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/europe/watch-the-most-ridiculous-own-goal-in-english-league-soccer-20261227-p61ov2"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_2.7154%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/06c8aa6248b6403ac45daf2d729203bfbf22c85b68db17b3357939925ecf46eb",
+  "publishedAt": "2026-12-26T21:30:35.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "a7c036dff11c878f",
+  "headline": "Wimmera warned of catastrophic fire risk amid extreme heat",
+  "summary": "Authorities have urged residents and visitors to leave early from the Wimmera region as extreme heat and gusty winds raise the danger of a major fire breaking out in western Victoria on Tuesday.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640"
+   }
+  ],
+  "publishedAt": "2026-12-26T21:25:37.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "8ce410f99627c063",
+  "headline": "Centenarian granted Australian permanent residency after 14-year visa wait",
+  "summary": "A 100-year-old man finally received permanent residency after a 14-year journey through Australia’s parent visa system, marking a rare milestone for the elderly migrant community.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/permanent-residency-at-100-years-australian-parent-visa/0d34mg9s2"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/11009fc/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F78%2F59%2F6c3106d34e16b846baa9e72f8171%2Fpr-at-100-header2.png",
+  "publishedAt": "2026-12-26T19:47:19.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "93b63ac859c3e807",
+  "headline": "Australia’s data-centre expansion valued at $115 billion raises environmental concerns",
+  "summary": "Investors are pouring billions into Australia’s data-centre boom, projected at $115 billion, while regulators and communities warn about rising energy use, water demand and local impacts.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/australias-data-centre-boom-explained/skygplvxm"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/d576eac/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F4f%2F33%2F100b539249aea18b603f174d861a%2Fdata-centre-boom-header.jpg",
+  "publishedAt": "2026-12-26T19:43:18.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "abe86d83ea287037",
+  "headline": "Experts warn Trump’s rhetoric could trigger US attack on Cuba",
+  "summary": "Former US President Donald Trump has refused to rule out military action against Cuba, prompting warnings from analysts and politicians that such a move would be a strategic gamble with unpredictable consequences.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/us-cuba-tensions-guantanamo-bay-drills-trump-maduro-anniversary/9qema810f"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/7a928b0/2147483647/strip/false/crop/3013x1384+0+39/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe6%2Fae%2Fbc3fa07f431ca56aeca77f633763%2Fafp-20261223-e3bh7kx-v1-highres-cubauscrisissanctionsdailylife.jpg",
+  "publishedAt": "2026-12-26T19:42:10.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "2534dba0b94009c6",
+  "headline": "Retiree with $5 million wealth cites travel as only splurge",
+  "summary": "A 45-year-old retiree who amassed $5 million and cleared all debt says business-class flights are the sole luxury he feels justified in spending on.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 1,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-38260927",
+  "publishedAt": "2026-12-26T19:15:00.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "8256c71df63c1aa5",
+  "headline": "Turkey offers protection to Hamas chief amid Israeli assassination fears",
+  "summary": "Turkey reportedly placed Hamas leader Khalil al-Hayya under protection after receiving intelligence suggesting Israel was planning to kill senior Hamas figures on Turkish soil.",
+  "category": "politics",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+  "publishedAt": "2026-12-26T19:03:59.000Z",
+  "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
   "id": "8ffbdc5f72614e42",
   "headline": "Soft plastics recycler warns of possible closure",
   "summary": "Australia’s largest soft-plastics recycling processor has cut operations to two days a week and says it could shut down unless the supply of raw material increases, highlighting a growing shortage in the recycling chain.",
@@ -581,6 +804,10 @@
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/national/queensland/cyclone-watch-issued-for-queensland-coast-as-tropical-low-intensifies-20261226-p61ou9.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.5024%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/02e15c6e98b9f88e5a66b2295ea02c2625a5fb29d675ea0e0535b2c9d5e384cd",
@@ -1146,6 +1373,10 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/trump-aide-says-cuba-is-losing-its-footing-20261227-p61ov5"
    }
   ],
   "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
@@ -19613,474 +19844,5 @@
   ],
   "publishedAt": "2026-12-19T22:56:49.000Z",
   "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "6e17205934318626",
-  "headline": "Molly Picklum wins second world title at Pipeline surf event",
-  "summary": "Molly Picklum became the first woman to claim a world title in the water at the iconic Pipeline surf competition, securing back-to-back victories for the Central Coast athlete.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/molly-picklum-wins-back-to-back-world-titles-with-historic-pipeline-triumph-20261220-p61nr7.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3281631127607057%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_525%2C$y_639/t_crop_custom/q_86%2Cf_auto/790b3d05c66dbbbd8bd09b9b1c6ba6a95cd1ca29",
-  "publishedAt": "2026-12-19T22:48:03.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "0406994186db6f3b",
-  "headline": "Fence erected around Darwin cathedral amid crime concerns",
-  "summary": "The Catholic Diocese of Darwin installed a large fence around its historic CBD cathedral after ongoing antisocial behaviour raised safety worries in the city.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252"
-   }
-  ],
-  "publishedAt": "2026-12-19T22:41:43.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "bab19f050bad1bfa",
-  "headline": "AI misuse raises privacy and image concerns in Australia",
-  "summary": "A Canberra restaurant apologised after AI-generated images altered guests’ identities, while experts warned that new AI-powered toys for children could invade privacy, highlighting growing concerns over the technology’s ethical use.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864"
-   }
-  ],
-  "publishedAt": "2026-12-19T22:35:21.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "aefbbd451bbb184d",
-  "headline": "Advocates push for overnight partner stays on maternity wards",
-  "summary": "Campaigners argue that denying partners the chance to stay overnight on maternity wards in public hospitals harms families, urging a review of visiting-hour policies to support new parents.",
-  "category": "health",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434"
-   }
-  ],
-  "publishedAt": "2026-12-19T22:32:27.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "9b505a9bab8167bc",
-  "headline": "Travis Head explains heart sticker, backs honour at Adelaide Oval",
-  "summary": "Travis Head revealed the personal meaning behind the heart sticker on his bat after scoring a Test century, while former captain Mark Taylor supported calls to permanently honour Head at the Adelaide Oval. Both pieces highlight the cricketer’s impact on and off the field.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/head-explains-heart-sticker-20261220-p61nrb.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/90f487d36c399bad181d9a0f6a8e6b7c3d1214e0",
-  "publishedAt": "2026-12-19T22:27:19.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "3f988b4266f1d1f7",
-  "headline": "Queensland council falls victim to IT impersonation scam",
-  "summary": "One of Queensland’s largest local councils was targeted by a data scam in which callers pretended to be IT support staff, highlighting growing sophistication in cyber-fraud aimed at government bodies.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864"
-   }
-  ],
-  "publishedAt": "2026-12-19T22:01:02.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "8e350580b9e9a625",
-  "headline": "Man dead, woman critical after spray-paint booth explosion in Southport",
-  "summary": "Emergency services responded to a house fire in Southport that was believed to have started when an explosion occurred in a makeshift spray-paint booth, leaving one man dead and a woman in critical condition.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/man-dead-wife-fighting-for-life-after-horror-garage-accident-20261220-p61ntp.html"
-   }
-  ],
-  "publishedAt": "2026-12-19T21:48:53.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z",
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/37819139ca47571e9eb5f6ef5781ef14f9355b69"
- },
- {
-  "id": "433091b711bdff2e",
-  "headline": "Residents move into historic buildings to keep them alive",
-  "summary": "A community chose to occupy a town’s historic structures rather than convert them into museums, preserving the buildings by living within them and maintaining their heritage value.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976"
-   }
-  ],
-  "publishedAt": "2026-12-19T21:30:39.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "0661cac71d740201",
-  "headline": "David Jones shelves empty as Adelaide stores clear stock after flagship closure",
-  "summary": "Following the announcement that David Jones will shut its iconic Rundle Mall store, the retailer’s remaining Adelaide outlets have begun clearing shelves, leaving shoppers facing sparse stock on the city’s streets.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814"
-   }
-  ],
-  "publishedAt": "2026-12-19T21:13:55.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "d14b0bccd8db2085",
-  "headline": "Ashton Kutcher becomes billionaire through Silicon Valley investments",
-  "summary": "Former TV star Ashton Kutcher has amassed billionaire status by backing a series of successful Silicon Valley ventures, turning his entertainment fame into a lucrative tech investment portfolio.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/north-america/hollywood-s-tarnished-star-becomes-an-unlikely-billionaire-20261220-p61n5c"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.7112%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_229%2C$y_186/t_crop_custom/q_86%2Cf_auto/4c7e0206e7bc68cc3bf4d354d813be2e052a08e4",
-  "publishedAt": "2026-12-19T21:03:18.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "59c6c3cd11320ed3",
-  "headline": "North Korean front company linked to $9.7bn Binance hack",
-  "summary": "Investigators say a mystery firm tied to North Korea recruited staff with stablecoins, used a fake CEO and a malware-laden coding test to infiltrate Binance, the world’s largest crypto exchange, facilitating a record $9.7 billion theft.",
-  "category": "markets",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/markets/currencies/the-mystery-firm-behind-a-record-9-7b-heist-at-binance-20261220-p61nqz"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_21/t_crop_custom/q_86%2Cf_auto/853b07dc6689844c1ea946e60aef2da5feb7ee43",
-  "publishedAt": "2026-12-19T20:59:03.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "700edf81470003ea",
-  "headline": "Joe Root moves ahead of Ponting with 42nd Test century",
-  "summary": "England captain Joe Root scored his 42nd Test hundred in South Africa, placing him one spot ahead of Australian legend Ricky Ponting for third on the all-time Test century list.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942"
-   }
-  ],
-  "publishedAt": "2026-12-19T20:54:14.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "1d21481371f8d381",
-  "headline": "Sydney diver ages wine bottles underwater in DIY project",
-  "summary": "A diver in Sydney has been submerging wine bottles at sea to let them age naturally, claiming the marine environment improves the flavour of his favourite drop.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374"
-   }
-  ],
-  "publishedAt": "2026-12-19T20:42:04.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "af72cba950adfef9",
-  "headline": "Aldi reports internal IT security breach",
-  "summary": "Aldi confirmed its internal IT systems were hit by a security breach. The company said no customer data was compromised, but the incident highlights ongoing cyber risks for retailers.",
-  "category": "business",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/aldi-falls-victim-to-security-breach-20261220-p61nqx.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4ab1959f8975f91c3a0d34cf1263148a63d47e10",
-  "publishedAt": "2026-12-19T20:35:57.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "6e0af44412fd4ec4",
-  "headline": "Qantas Link pilots to strike, causing passenger delays",
-  "summary": "Pilots at Qantas Link have announced industrial action ahead of Christmas, which could disrupt flights before and after the holiday period. The strike adds pressure on the airline during a busy travel season.",
-  "category": "business",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/passengers-face-delays-as-pilots-strike-20261220-p61nqv.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/qantaslink-industrial-action/107521250"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/work-and-careers/workplace/christmas-regional-flights-cancelled-as-qantas-pilot-dispute-blows-up-20261220-p61nt2"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/qantaslink-flights-cancelled-ahead-of-christmas-amid-last-resort-industrial-action/g2irg5fck"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/f12f4769623b13e7be0a5bbf211190c64479b506",
-  "publishedAt": "2026-12-19T20:35:40.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "cce6dc95937b13de",
-  "headline": "Man critically injured after incident in Sydney’s Inner West",
-  "summary": "A man was taken to hospital with critical injuries following an incident in Petersham, Sydney’s Inner West. Police are investigating the circumstances surrounding the event.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/man-critically-injured-after-incident-in-sydney-s-inner-west-20261220-p61nqw.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/fc5ab219e4fc357f25a4344498a9e41b1203eaa2",
-  "publishedAt": "2026-12-19T20:35:21.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "ef91ba5f50cd27cc",
-  "headline": "Melania Trump accuses Republican of baseless lies about Epstein files",
-  "summary": "",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/north-america/melania-trump-accuses-republican-of-baseless-lies-about-epstein-files-20261220-p61nr0.html"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files-20261220-p61nqq"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/melania-trump-accuses-kentucky-thomas-massie-epstein-files/107521334"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.18832025782446346%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_340%2C$y_131/t_crop_custom/q_86%2Cf_auto/72a6340517265c603af5a07d34df7fc8518d4e2b",
-  "publishedAt": "2026-12-19T20:30:23.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "4ad336736ad20a27",
-  "headline": "Brown Brothers prosecco recalled over mislabelled alcohol content",
-  "summary": "Bottles of Brown Brothers prosecco were recalled after being incorrectly labelled as alcohol-free, despite containing 11.5% alcohol. The recall aims to correct the labelling error and ensure consumer safety.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930"
-   }
-  ],
-  "publishedAt": "2026-12-19T20:16:17.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "3b1c59658fee4bcb",
-  "headline": "Victim of 19th-century murder receives graveside justice in Victoria",
-  "summary": "A long-standing injustice from the 1800s was addressed when a graveside ceremony honoured a murder victim in central Victoria, shedding light on a historic case that had been concealed for over a century.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582"
-   }
-  ],
-  "publishedAt": "2026-12-19T19:35:24.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "f91fc6b0212b44f5",
-  "headline": "GLP-1 weight-loss drugs bring new stigma for users",
-  "summary": "As GLP-1 medications become popular for weight loss, users report facing stigma and pressure beyond the health benefits, highlighting social challenges linked to the drugs’ growing use.",
-  "category": "health",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/ozempic-shaming-uncomfortable-side-of-weight-loss-drug-boom/20du52uhr"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/ccd99fd/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F3f%2F43%2Fb49782e1438e89731fe0721b0485%2Fgfx-111226-weight-loss-drug-shame-header-v4-1.png",
-  "publishedAt": "2026-12-19T19:34:07.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "a28755f67b69beb2",
-  "headline": "Australians grapple with grief during Christmas season",
-  "summary": "For many Australians who have lost loved ones, the festive period can intensify feelings of grief and expectation, prompting discussions about mental health support during the holidays.",
-  "category": "health",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/grief-during-the-holidays-christmas/t8cq7tbpc"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/bffe209/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F20%2Ffed12f9643868e232458e1317f0a%2Fgfx-271126-grief-over-holidays-lead-image-v4.png",
-  "publishedAt": "2026-12-19T19:33:49.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "0b4c2280e43d30e0",
-  "headline": "Jewish community worries about antisemitic threats after royal commission",
-  "summary": "Following the royal commission into antisemitism, a prominent Jewish Australian says safety remains a top concern as fears of terror attacks persist across the community.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820"
-   }
-  ],
-  "publishedAt": "2026-12-19T19:33:35.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "1aef6210b7bb0355",
-  "headline": "Houthis threaten Red Sea ports after Saudi strikes",
-  "summary": "After Saudi-led strikes killed seven people in Yemen’s capital, Houthi forces warned they would target Red Sea ports and have attacked Saudi Arabia’s power grid, raising regional security concerns.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
-   }
-  ],
-  "publishedAt": "2026-12-19T19:28:03.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "b0a4ca564b5a5383",
-  "headline": "William Tyrrell case reaches potential breakthrough after 12 years",
-  "summary": "The long-running mystery of missing boy William Tyrrell may finally see answers this week, as new investigations aim to resolve one of Australia’s most baffling cases.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968"
-   }
-  ],
-  "publishedAt": "2026-12-19T19:21:16.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "c888c6ecc5ebea1c",
-  "headline": "Top US Democrat outraged by $6bn arms sale to Israel",
-  "summary": "A leading Democratic lawmaker expressed outrage over the US State Department’s plan to sell $7.8 billion worth of weapons to four allies, including a large arms package to Israel.",
-  "category": "politics",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-  "publishedAt": "2026-12-19T19:12:38.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z"
- },
- {
-  "id": "40d44650c2fdc5ac",
-  "headline": "Food charities see rising demand as donations fall",
-  "summary": "Charities supporting people in need report increasing demand for food assistance while donations have dropped, prompting calls for more community support.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o"
-   }
-  ],
-  "publishedAt": "2026-12-19T19:12:28.000Z",
-  "createdAt": "2026-12-19T20:36:15.219Z",
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg"
  }
 ]
