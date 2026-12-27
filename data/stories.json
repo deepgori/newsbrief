@@ -1,5 +1,312 @@
 [
  {
+  "id": "c71a94dedb78498e",
+  "headline": "Darwin’s sacred banyan trees studied for climate resilience",
+  "summary": "Scientists are examining the deep-rooted banyan trees revered by First Nations and monks in Darwin, hoping their unique water-storage abilities could offer clues to cooling strategies for one of Australia’s hottest cities.",
+  "category": "science",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238"
+   }
+  ],
+  "publishedAt": "2026-12-27T01:00:35.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "6e87dc1b06e8e2a1",
+  "headline": "HBO releases Harry Potter as period drama for new audience",
+  "summary": "HBO has launched a period-drama version of Harry Potter and the Philosopher’s Stone, aiming to attract a new generation and re-engage Millennials who grew up with the original story.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/life-and-luxury/arts-and-culture/harry-potter-as-a-period-drama-hbo-leans-on-90s-nostalgia-20261227-p61ov6"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.9319363425925926%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_400%2C$y_22/t_crop_custom/q_86%2Cf_auto/e30632cef92baabd0df23514d71cc6cd2323ac49",
+  "publishedAt": "2026-12-27T01:00:00.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "4a4302ee7ceb5103",
+  "headline": "Israel strikes Lebanon as Tel Aviv protests turn violent",
+  "summary": "Israel’s air force hit targets in Lebanon, including Hezbollah’s chief of staff, while hundreds of pro-Netanyahu demonstrators clashed with police in Tel Aviv, breaking barricades and prompting the use of stun grenades. Prime Minister Eisenkot called the unrest a direct threat to societal stability.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/middle-east/eisenkot-stands-ground-as-israel-protests-turns-violent-again-20261227-p61ow4"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+  "publishedAt": "2026-12-27T00:32:28.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "2c531b8d96c49725",
+  "headline": "Sixers import Jafer Chohan to undergo facial surgery after SCG collision",
+  "summary": "English leg-spinner Jafer Chohan suffered a facial fracture in a collision at the Sydney Cricket Ground. Scans confirmed the injury and the Sixers have confirmed he will undergo surgery following the incident on Saturday night.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/cricket/sixers-import-to-undergo-surgery-after-brutal-scg-collision-20261227-p61ow5.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_2.118%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_52/t_crop_custom/q_86%2Cf_auto/37db04c80508c16560def86474cef0292b12f008db3c34b5d049fcd145795019",
+  "publishedAt": "2026-12-27T00:27:37.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "56cb1ee347f35b19",
+  "headline": "Nigerians celebrate 'Detty December' despite economic strain",
+  "summary": "Despite widespread economic hardship, Nigerians continue to host the month-long festive season known as 'Detty December', devising low-cost ways to celebrate and maintain social bonds throughout the holiday period, underscoring resilience amid financial strain.",
+  "category": "world",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+  "publishedAt": "2026-12-27T00:03:03.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "a7bc2f4772b079b6",
+  "headline": "Women Rangers lead fight against feral pigs in Kimberley",
+  "summary": "The newly formed Strong Nyikina Mangala Women Rangers are applying their unrivalled local knowledge to combat feral pig populations and related infectious diseases in the Kimberley, playing a pivotal role just weeks after beginning operations and supporting regional biodiversity and community health.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290"
+   }
+  ],
+  "publishedAt": "2026-12-27T00:00:27.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "8555e6f939dd7047",
+  "headline": "Late-night house fire leaves one dead, another critical",
+  "summary": "Emergency crews attended a house fire just after 2 am on Sunday in a residential suburb. A woman was found dead at the scene and a man remains in critical condition as firefighters continue their investigation.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland/woman-dead-and-man-fighting-for-life-after-late-night-house-fire-20261227-p61ow2.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.8825%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_jpg/24f640da7cb54f5ab18480deeaf223478f2b6e44",
+  "publishedAt": "2026-12-26T23:57:52.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "28fac85ecadd33ee",
+  "headline": "Steve Smith dismissed by spectacular catch",
+  "summary": "Steve Smith was dismissed early on day two of the BBL match at the MCG after Glenn Phillips completed a spectacular catch, sending Smith packing and ending his innings, while spectators applauded the impressive fielding effort.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/smith-livid-after-ridiculous-catch-sends-him-off-20261227-p61ow7.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/1767596538f63e0172454fe28a0498ebffd4b403",
+  "publishedAt": "2026-12-26T23:52:32.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "7204a3ba4c70edfd",
+  "headline": "Retired drover restores historic Cobb & Co wagons",
+  "summary": "A retired drover has turned his backyard workshop into a restoration studio, rebuilding historic Cobb & Co wagons from scrap metal and teaching wheelwright skills to a mate, finding purpose and camaraderie in retirement while preserving a piece of Australian transport heritage.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176"
+   }
+  ],
+  "publishedAt": "2026-12-26T23:48:17.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "8ed3c140bafdb970",
+  "headline": "Independent outlets revive video game journalism",
+  "summary": "A new wave of independent video-game journalism has emerged, featuring a print magazine launched in 2026 and a reader-backed website, both offering niche, creator-focused coverage as an alternative to mainstream outlets, aiming to restore editorial independence and depth.",
+  "category": "tech",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936"
+   }
+  ],
+  "publishedAt": "2026-12-26T23:35:09.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "e21aea9bfe0a39a1",
+  "headline": "Zelensky condemns international inaction as Russia resumes missile strikes",
+  "summary": "Ukrainian President Volodymyr Zelensky criticised countries that remain passive while Russia launched a fresh ballistic missile barrage across Ukraine, an hour after a US-brokered 48-hour truce ended on Christmas Day.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/europe/zelensky-condemns-those-standing-on-sidelines-during-russian-strikes-20261227-p61ovs.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2949%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/047d67e6fe86d2f30f3b554e30b4d101164f4240",
+  "publishedAt": "2026-12-26T23:25:16.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "88cc0ad986f77303",
+  "headline": "Manchester City climb to second in Premier League after Newcastle win",
+  "summary": "Manchester City reclaimed second place in the Premier League with a 2-1 victory at Newcastle, despite a costly goalkeeper error by Gianluigi Donnarumma that sparked Liverpool criticism.",
+  "category": "sport",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652"
+   }
+  ],
+  "publishedAt": "2026-12-26T23:19:30.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "784837bb7f6470ac",
+  "headline": "Korean cuisine faces decline at home while gaining global popularity",
+  "summary": "BBC reports highlight that traditional Korean restaurants are disappearing across South Korea, even as Korean food enjoys a surge in international interest, raising concerns about preserving culinary heritage.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
+  "publishedAt": "2026-12-26T23:05:52.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "0ed4712bbdb66c57",
+  "headline": "Police officer dies after medical episode during chase in Queensland",
+  "summary": "A police officer suffered a medical episode and died at the scene while pursuing a 20-year-old suspect in Beaudesert, south of Brisbane, on Boxing Day.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814"
+   }
+  ],
+  "publishedAt": "2026-12-26T23:04:37.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "9be418aff8b85215",
+  "headline": "Israel's new prime minister warns against incitement as protests turn violent",
+  "summary": "Prime Minister Gadi Eisenkot cautioned against dangerous incitement after anti-government protests escalated into violence, with several arrests made for threats against officials and alleged murder plots.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.18856837606837606%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/8f723cc6fff80fa2c86877b59f0e946e4ee44f68",
+  "publishedAt": "2026-12-26T23:03:56.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "2388603a268e4146",
+  "headline": "Russian airstrike injures three civilians in Zaporizhzhia after Christmas truce ends",
+  "summary": "Three civilians, including a 12-year-old child, were wounded in a Russian airstrike on the Zaporizhzhia region of Ukraine following the expiration of the Christmas cease-fire.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/aftermath-of-russian-attack-on-ukraine-after-christmas-truce-ends-20261227-p61ovx.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/3851167a122b4fe93c64d1a7e134025154a0116c",
+  "publishedAt": "2026-12-26T23:02:32.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "daf95464bc72bf45",
+  "headline": "Sydney police officer cites PTSD as factor in violent crimes",
+  "summary": "Officer Laurence Javan Alleman attributed his involvement in violent and depraved offences to post-traumatic stress disorder, noting his use of fake social media profiles and encrypted messaging to contact co-offenders.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nsw/sydney-cop-blames-ptsd-for-violent-and-depraved-crimes-20261227-p61n7c.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/de7fe45e8303666c76ad172c2195cf0a4cddeb6c",
+  "publishedAt": "2026-12-26T23:00:00.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "5465bba1c8380d47",
+  "headline": "Two Canberra schools suffer extensive damage in Boxing Day break-ins",
+  "summary": "Vandals broke into and heavily damaged two schools in Canberra's southern suburbs on Boxing Day, according to ACT police.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742"
+   }
+  ],
+  "publishedAt": "2026-12-26T22:45:29.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
   "id": "5869b139aa13accf",
   "headline": "Airline loyalty programmes become major profit drivers",
   "summary": "Loyalty schemes that offer perks such as priority boarding and free upgrades are now significant contributors to airline earnings, with airlines increasingly relying on these programmes to boost revenue and retain customers.",
@@ -81,6 +388,10 @@
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/national/this-is-my-fiance-mary-fowler-and-nathan-cleary-announce-engagement-20261227-p61ovh.html"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/life-and-luxury/arts-and-culture/australian-sport-royalty-cleary-and-fowler-announce-engagement-20261227-p61ovz"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.7873%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_335%2C$y_20/t_crop_custom/q_86%2Cf_auto/6801b7a5037032175c6cbdbf275d18cac23f355790fb1c8e3f254b2abf67d480",
@@ -136,6 +447,168 @@
   ],
   "publishedAt": "2026-12-26T21:25:37.000Z",
   "createdAt": "2026-12-26T22:47:18.194Z"
+ },
+ {
+  "id": "fc765822d1501c14",
+  "headline": "Experts question financial benefits of Australian film set in US locations",
+  "summary": "Industry analysts debate the cost-to-benefit ratio of the film 'The Mongoose', which uses regional Victorian settings to portray US landscapes, highlighting challenges in measuring its impact on the Australian film sector.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206"
+   }
+  ],
+  "publishedAt": "2026-12-26T21:10:42.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "9830700f50d5fb80",
+  "headline": "Fire investigators warn of e-bike and e-scooter hazards during Christmas",
+  "summary": "Modifying e-bikes and e-scooters, using unsuitable batteries or leaving them charging unattended can cause fatal fires, according to fire safety experts warning consumers ahead of the holiday season.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094"
+   }
+  ],
+  "publishedAt": "2026-12-26T21:09:19.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "fb9abb1cf167c398",
+  "headline": "Bunnings to install facial recognition despite data breach",
+  "summary": "Bunnings will proceed with a facial-recognition system in its stores from February, even after a recent breach that exposed personal data of 70,000 customers. The hardware retailer says the rollout remains on track despite privacy concerns.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+   }
+  ],
+  "publishedAt": "2026-12-26T21:02:18.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "556b40141a9e27a9",
+  "headline": "El Niño not reliable predictor for South Australian weather",
+  "summary": "While El Niño reliably forecasts rainfall for eastern Australia, experts say it does not accurately predict weather patterns in South Australia, limiting its usefulness for local farmers and planners.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252"
+   }
+  ],
+  "publishedAt": "2026-12-26T20:59:01.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "64a9b2820432d143",
+  "headline": "England captain Joe Root injured on opening day vs South Africa",
+  "summary": "England’s opening-day Test against South Africa was marred by a scare when captain Joe Root suffered an injury, prompting concerns over his availability for the remainder of the series.",
+  "category": "sport",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678"
+   }
+  ],
+  "publishedAt": "2026-12-26T20:57:12.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "c84272fd8079b673",
+  "headline": "Mother and son critically injured after Queensland house fire",
+  "summary": "A fire that destroyed a home in Queensland left a mother and her son fighting for their lives, with emergency services attending the blaze and hospitalising both patients.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/mother-and-son-fighting-for-life-after-queensland-fire-20261227-p61ova.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4e4d5432a42fd76c847d930e9e11b7a95385119d",
+  "publishedAt": "2026-12-26T20:37:43.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "2a6c0d78340ad0f6",
+  "headline": "Landslide in Indonesia's Mandeh area causes power cuts and road damage",
+  "summary": "A landslide captured on CCTV in Indonesia’s Mandeh region triggered power outages and damaged roads and vehicles, authorities are assessing the impact on local infrastructure.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
+  "publishedAt": "2026-12-26T20:33:37.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "700f4bcec6e325c1",
+  "headline": "South Gippsland farm built from upcycled materials launches organic flower business",
+  "summary": "Tree changer Natasha Wood has created an organic flower farm, events venue and accommodation on a South Gippsland property using largely recycled and repurposed materials, promoting low-cost sustainable living.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308"
+   }
+  ],
+  "publishedAt": "2026-12-26T20:13:06.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "a8e71448ef5003ed",
+  "headline": "Overton's catch seals Stars' Boxing Day upset over Scorchers",
+  "summary": "English import Craig Overton took a spectacular catch that helped the Stars defeat the Scorchers in a Boxing Day Big Bash League upset in Perth.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656"
+   }
+  ],
+  "publishedAt": "2026-12-26T20:09:49.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
+ },
+ {
+  "id": "77c81d2e873c6aa1",
+  "headline": "Hobart stadium contract largely redacted, some details hidden until 2042",
+  "summary": "The 1,453-page contract for Hobart’s new $1.25 billion stadium has been posted online, but more than two-thirds of the pages are blacked out, with some provisions not to be disclosed until 2042.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838"
+   }
+  ],
+  "publishedAt": "2026-12-26T19:48:31.000Z",
+  "createdAt": "2026-12-27T02:00:23.859Z"
  },
  {
   "id": "8ce410f99627c063",
@@ -522,10 +995,19 @@
    {
     "name": "CNBC",
     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/warship-spotted-off-coast-of-cuba-20261227-p61ove.html"
    }
   ],
   "publishedAt": "2026-12-26T17:15:53.000Z",
-  "createdAt": "2026-12-26T19:08:35.135Z"
+  "createdAt": "2026-12-26T19:08:35.135Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/465d304326ef7744c1a05152b64f2fcdc5a95ed2"
  },
  {
   "id": "1e7e84ca54234178",
@@ -655,10 +1137,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/nasty-collision-for-sydney-sixers-fielder-20261227-p61owc.html"
    }
   ],
   "publishedAt": "2026-12-26T11:22:44.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
+  "createdAt": "2026-12-26T14:45:10.148Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/d0b6798db9221c65fa9b03c22c0fe009c4b1749b"
  },
  {
   "id": "076902694d96424a",
@@ -808,6 +1295,10 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/cyclone-owen-first-of-the-season-develops/gt6x93mvm"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.5024%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/02e15c6e98b9f88e5a66b2295ea02c2625a5fb29d675ea0e0535b2c9d5e384cd",
@@ -971,7 +1462,7 @@
   "summary": "Electrolux Group said malicious code designed to steal customers’ credit-card details was present on five of its websites for almost four months, from September, prompting a security review and customer notifications.",
   "category": "business",
   "region": "australia",
-  "importance": 5,
+  "importance": 6,
   "sources": [
    {
     "name": "ABC News",
@@ -19400,449 +19891,5 @@
   ],
   "publishedAt": "2026-12-20T02:02:07.000Z",
   "createdAt": "2026-12-20T08:37:34.436Z"
- },
- {
-  "id": "a50fa4d6cfdacf24",
-  "headline": "Home Affairs suspends some online services after cyber incident",
-  "summary": "The Home Affairs department has taken several online services offline following a cyber incident, occurring a day after separate security breaches were reported by Aldi and Kmart.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/hackers-hit-department-of-home-affairs-20261220-p61ntk.html"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/8c9d04c/2147483647/strip/false/crop/5472x2514+0+488/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F47%2F50%2F2216a2e748cf9bf663f57b99446d%2Fgettyimages-2252627049.jpg",
-  "publishedAt": "2026-12-20T01:44:08.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "425e07d947e1ec80",
-  "headline": "South Australian government to trial expanded jetski exclusion zones on Adelaide beaches",
-  "summary": "The state government is considering extending jetski and electric hydrofoil exclusion zones beyond the current 200-metre limit at Henley Beach, with a trial that could lead to broader restrictions across Adelaide’s coastline.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322"
-   }
-  ],
-  "publishedAt": "2026-12-20T01:29:29.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "d546033cf9ee4081",
-  "headline": "Teenager and man charged over targeted shooting in Victoria's Gippsland",
-  "summary": "Police have charged a teenager and a man in connection with an allegedly targeted shooting that took place in Drouin, Gippsland region of Victoria earlier this month.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/picklum-clinches-back-to-back-world-titles-20261220-p61nry.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ecba68e5a3a4eac1e697ed2bdaf9287219dd97a5",
-  "publishedAt": "2026-12-20T01:22:05.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "9f15bc492f1a9b06",
-  "headline": "Melbourne braces for pre-Christmas heatwave with record temperatures",
-  "summary": "Parts of Melbourne are set to experience their hottest days in nearly a year ahead of Christmas, with a sweltering heatwave expected to give way to cooler summer storms later in the week.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/victoria-to-swelter-through-pre-christmas-heatwave-20261220-p61nrz.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.22062500000000002%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_106/t_crop_custom/q_86%2Cf_auto/55f1ac80593560c15ab0b3d4d0507f238fee8cc7",
-  "publishedAt": "2026-12-20T01:21:36.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "e293f1d61c16cb91",
-  "headline": "Hiking surge in Kenya fuels mountain tourism despite rising safety risks",
-  "summary": "A growing number of Kenyans are taking up hiking, boosting mountain tourism, but the increase has been accompanied by more accidents and fatalities, raising safety concerns among authorities.",
-  "category": "world",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
-  "publishedAt": "2026-12-20T01:15:27.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "b6f0297448d1ee8e",
-  "headline": "ASX expected to rise 0.5% as Wall Street rally fuels Santa hopes",
-  "summary": "Australian shares are poised to gain about 0.5% on Monday, buoyed by a Wall Street rally, though higher oil prices and global rate hikes could threaten a year-end recovery.",
-  "category": "markets",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/markets/equity-markets/asx-set-to-rise-as-wall-street-revives-hopes-of-santa-rally-20261220-p61nr5"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.265%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_647%2C$y_63/t_crop_custom/q_86%2Cf_auto/f8c721f3ddc5947dece64cc360433bfea3eaa9a6",
-  "publishedAt": "2026-12-20T01:00:00.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "b2d9c5ede9a8d012",
-  "headline": "Cracks force closure of two Sydney ferry wharves for months",
-  "summary": "Defects in gangway structures have been found, requiring urgent repairs and the shutdown of two additional Sydney ferry wharves, disrupting commuter services into the new year.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/defects-force-growing-list-of-sydney-ferry-wharves-to-close-for-months-20261220-p61m9d.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_107/t_crop_custom/q_86%2Cf_auto/436ab06c838d4186fd95f7b57606e0a73df36e81",
-  "publishedAt": "2026-12-20T00:59:00.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "f2d340ff44e3290d",
-  "headline": "Rain and storms threaten outdoor Christmas plans",
-  "summary": "Forecasts show wet weather across major cities during the holiday peak, prompting Australians to reconsider open-air celebrations for Christmas.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/queensland/outdoor-christmas-plans-up-in-the-air-with-wet-weather-on-the-way-20261220-p61nrp.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2043%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/c8e09d6d739cada3822ca2849780ffbd7af0b26e",
-  "publishedAt": "2026-12-20T00:55:56.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "c4b2e41457d25484",
-  "headline": "Family home hosts young offenders as alternative to prison",
-  "summary": "A family shares its house with young men serving community orders, arguing that living in a family setting offers better rehabilitation than incarceration.",
-  "category": "other",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
-  "publishedAt": "2026-12-20T00:49:44.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "51d270eacfedebf8",
-  "headline": "WA ATAR results released, slight dip in achievers",
-  "summary": "The Tertiary Institutions Service Centre reports 9,908 students attained an ATAR in 2026, a small decrease from the previous year.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/western-australia/wa-s-atar-results-revealed-for-class-of-2026-20261220-p61mna.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.413%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_221%2C$y_14/t_crop_custom/q_86%2Cf_auto/b92873a6afdb451ae8e37bc01b18b66136fb7b05",
-  "publishedAt": "2026-12-20T00:48:37.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "62161a11ed2d9aa0",
-  "headline": "Home Affairs architect calls out governance flaws after Bondi inquiry",
-  "summary": "Mike Pezzullo criticises political and bureaucratic leaders, saying the royal commission’s 74 recommendations expose serious governance failures in Home Affairs.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/federal/home-affairs-architect-demands-answers-from-burke-over-serious-flaws-exposed-by-bondi-inquiry-20261220-p61nrg.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1977%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/d73d06d4e8cf8d5a73b75b477e144f6d4209508f",
-  "publishedAt": "2026-12-20T00:48:07.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "71232eb06440cde4",
-  "headline": "Victoria's reserve price law helps buyers, little effect on auction sales",
-  "summary": "New data shows mandatory reserve price disclosure in Victoria has aided purchasers while having minimal impact on overall auction outcomes.",
-  "category": "business",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/reserve-prices-data-reveals-impact-on-auction-results/g3irsz067"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/3d2115d/2147483647/strip/false/crop/5480x2518+0+568/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8b%2F74%2F64e445c849b8a1ce96b26cb46c58%2F20261201133533651227-original.jpg",
-  "publishedAt": "2026-12-20T00:48:01.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "483b4fb946750084",
-  "headline": "AI bots making phone calls raise safety concerns",
-  "summary": "Experiments with artificial-intelligence bots placing phone calls on behalf of users have shown the technology can handle millions of calls, but experts warn of potential risks. The trial highlights both the capabilities and the caution needed as AI expands into everyday communications.",
-  "category": "tech",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-  "publishedAt": "2026-12-20T00:40:33.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "4607b62c2eeae601",
-  "headline": "89-year-old knitter creates quilts for sick children",
-  "summary": "Jim Woods, who learned knitting as a boy, now makes colourful quilts that are donated to hospitals for ill children.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026"
-   }
-  ],
-  "publishedAt": "2026-12-20T00:33:08.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "8d314c95284dad90",
-  "headline": "WA Premier Roger Cook eyes fourth term despite tough year",
-  "summary": "In an ABC interview, Premier Roger Cook reflects on 2026 as his most challenging year yet and expresses ambition for a rare fourth Labor term.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530"
-   }
-  ],
-  "publishedAt": "2026-12-20T00:15:20.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "1921b220482db48f",
-  "headline": "Australia chase series lead in Adelaide Test day four",
-  "summary": "Australia aim to take a series lead over New Zealand at Adelaide Oval as bowlers look for early wickets. Keeper Alex Carey suffered a painful finger blow, while Michael Neser opened the day by claiming a wicket with his first ball. The live action continues with the Aussies pressing for advantage.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/adelaide-test-day-four-live-updates-aussies-out-for-quick-wickets-as-black-caps-look-to-build-lead-20261220-p61npx.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5809%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_349%2C$y_0/t_crop_custom/q_86%2Cf_auto/b7e4d94c1e0660e67bf5519f9d0e23ef8f1dc827",
-  "publishedAt": "2026-12-20T00:08:01.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "102d96acbd4d60e4",
-  "headline": "WA grain farmers on track for record harvest despite input shortages",
-  "summary": "Western Australian growers expect just over 23 million tonnes of grain this season, overcoming low rainfall and concerns over diesel and fertiliser supplies.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320"
-   }
-  ],
-  "publishedAt": "2026-12-20T00:02:34.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "1c7e07e23eae014d",
-  "headline": "Netanyahu calls for protests to topple new Israeli government",
-  "summary": "Former prime minister Benjamin Netanyahu urges supporters to continue demonstrations until Prime Minister Gadi Eisenkot’s coalition is brought down, amid ongoing violent protests.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010"
-   }
-  ],
-  "publishedAt": "2026-12-19T23:51:49.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "bdc5aaa464ff5606",
-  "headline": "Aged care homes warn of more hospital trips after GP service closure",
-  "summary": "Aged care providers in New South Wales’ Southern Highlands say the loss of on-call rural GPs from January will likely increase ambulance transports for frail residents, raising concerns about hospital capacity and resident wellbeing.",
-  "category": "health",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934"
-   }
-  ],
-  "publishedAt": "2026-12-19T23:44:57.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "87d15ec94521bb66",
-  "headline": "US intelligence links Russian spies to Serbian factory explosions",
-  "summary": "U.S. intelligence agencies say Russian operatives are the most likely cause of recent explosions at a Serbian factory, suggesting a covert attack on a traditional ally that has balanced relations between Moscow and the West amid the Ukraine war.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/russian-spies-likely-culprits-of-serbian-factory-explosions-us-intelligence-20261220-p61nrq.html"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3306%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/886674865970ba6b5f6824b02484fabf1f34edbb",
-  "publishedAt": "2026-12-19T23:40:50.000Z",
-  "createdAt": "2026-12-20T02:20:47.799Z"
- },
- {
-  "id": "0247db7d97fc938d",
-  "headline": "NSW expands free vape recycling to over 100 sites",
-  "summary": "The New South Wales government announced that residents can now drop off old vapes at more than 100 recycling centres across the state at no cost, aiming to reduce fire risks from battery failures.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200"
-   }
-  ],
-  "publishedAt": "2026-12-19T23:12:39.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "bc43c5447ec59072",
-  "headline": "Korean student’s death spotlights AI cheating suspicions",
-  "summary": "The death of Lee Jin-woo, a study coach whose exam results had sparked AI cheating allegations, has intensified scrutiny of the pressure South Korean students face and the role of technology in education.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-  "publishedAt": "2026-12-19T23:05:29.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "92787d97ad914279",
-  "headline": "Police injured as Israeli protests turn violent",
-  "summary": "Police officers were wounded during anti-government demonstrations in Israel, prompting Prime Minister Gadi Eisenkot to vow a crackdown on the unrest as calls for the government’s resignation grow.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/police-injured-at-protests-in-israel-as-netanyahu-calls-for-new-government-to-be-toppled/dz2kfac8r"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/ae9a01e/2147483647/strip/false/crop/4880x2242+0+506/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F93%2F42%2F16efc90542c0b59b2af2ee3e604c%2F20261220171929123194-original.jpg",
-  "publishedAt": "2026-12-19T23:04:22.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "591798be2ecc2cec",
-  "headline": "Gold Coast Christmas lunch aims to reach 2,000 guests",
-  "summary": "Organisers of a community Christmas lunch on the Gold Coast expect to serve around 2,000 people this year, expanding a tradition that began in 2008 to provide a festive meal for those who might otherwise be alone.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092"
-   }
-  ],
-  "publishedAt": "2026-12-19T23:00:00.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
- },
- {
-  "id": "c28742ed6d0434b8",
-  "headline": "Eleven-year-old saves father’s life with makeshift tourniquet",
-  "summary": "Brandon Newton, 11, quickly applied a makeshift tourniquet after his father suffered a severe arm injury at a workshop, helping to stop bleeding and saving his life.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904"
-   }
-  ],
-  "publishedAt": "2026-12-19T22:56:49.000Z",
-  "createdAt": "2026-12-19T23:30:53.347Z"
  }
 ]
