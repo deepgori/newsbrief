@@ -1,5 +1,227 @@
 [
  {
+  "id": "877b0c55c8051ea4",
+  "headline": "Russia's war reaches NATO borders as drone crash reported in Poland",
+  "summary": "Poland says a suspected Russian drone crashed on its territory after Finland shot down a cruise missile, highlighting the spill-over of the Ukraine conflict onto NATO borders. The incident underscores heightened tensions across the alliance as the war expands beyond Ukraine.",
+  "category": "world",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F19018847-1593-48b5-a256-5d31d2dbb1f9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-27T15:08:39.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "e0ca20ef973ff874",
+  "headline": "Record Himalayan snowfall and rain raise avalanche risk",
+  "summary": "The Himalayas have experienced record snowfall and rain, prompting fears of avalanches and landslides. At least ten deaths have been recorded in the past 48 hours, with experts linking the extreme precipitation to the El Niño weather pattern.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+  "publishedAt": "2026-12-27T15:04:29.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "5166dff3415a340a",
+  "headline": "Child life specialist offers age-specific tips to manage nervousness",
+  "summary": "A child life specialist outlines strategies for helping children recognise and cope with nervousness at different ages, encouraging supportive communication and practical techniques to build confidence and emotional resilience.",
+  "category": "health",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
+   }
+  ],
+  "publishedAt": "2026-12-27T14:15:01.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "35c2f971a1f55581",
+  "headline": "UK rail operators warn of severe disruption on northern and Scottish routes",
+  "summary": "Rail authorities in the United Kingdom have issued alerts urging passengers to avoid travel on several popular routes in northern England and into Scotland due to expected severe disruption and extremely busy services.",
+  "category": "other",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+  "publishedAt": "2026-12-27T14:00:47.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "153541114cf6de8f",
+  "headline": "Iran says nuclear programme stronger, rejects international inspections",
+  "summary": "Iran's Atomic Energy Organization chief states the country's nuclear activities are stronger than before and confirms there are no plans to allow international inspectors, raising concerns over the nation's nuclear trajectory.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+   }
+  ],
+  "publishedAt": "2026-12-27T13:42:06.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "2975cf6bffc3e105",
+  "headline": "El Niño-linked heatwave in Bolivia kills 13 people",
+  "summary": "A heatwave tied to El Niño conditions in Bolivia has resulted in 13 deaths, with temperatures soaring to 40 °C, according to President Rodrigo Paz, who expressed deep sadness over the fatalities.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+  "publishedAt": "2026-12-27T13:34:38.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "b43550f7ece15ebf",
+  "headline": "Wall Street eyes year-end rally amid chip export worries and sector risks",
+  "summary": "Investors hope for a Santa Claus rally to lift markets before year-end, but concerns over chip export restrictions and vulnerability in oil and gold sectors temper optimism. Analysts stress the need to watch tech supply-chain issues and commodity volatility as the rally approaches.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-04397955",
+  "publishedAt": "2026-12-27T13:15:00.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "09b957b0f933796b",
+  "headline": "Labor's NDIS budget freeze threatens promised disability worker pay rises",
+  "summary": "The Australian Labor government faces criticism after freezing NDIS budgets, putting at risk the large pay rises pledged to disability workers, and prompting calls for clarification on how the promises will be funded.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/policy/economy/labor-s-ndis-freeze-puts-promised-disability-pay-rises-at-risk-20261228-p61ovo"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3311%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/ad645da367efabca85f8cb885a26b974e3126726b6e20d182915b912c7f6b735",
+  "publishedAt": "2026-12-27T13:01:00.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "74ba8245d71fa01b",
+  "headline": "Beyond The Valley festival shortens first two days over extreme heat",
+  "summary": "Organisers of the Victorian music festival Beyond The Valley have cancelled the first two days of the event due to forecasts of extreme heat, strong winds and heightened fire danger.",
+  "category": "entertainment",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488"
+   }
+  ],
+  "publishedAt": "2026-12-27T12:21:39.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "0b2de66f37f56737",
+  "headline": "Two women killed by Houthi missile debris in Riyadh",
+  "summary": "Two women died in Riyadh after debris from a Houthi missile intercepted over the city, marking the first fatalities in the Saudi capital linked to the Iran-backed rebel group’s attacks since October. Officials said the incident was a direct result of the ongoing conflict.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+  "publishedAt": "2026-12-27T12:01:12.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "2cc5790b6c6179fc",
+  "headline": "Father dies in kayak accident weeks after newborn’s birth",
+  "summary": "A 24-year-old father from Bayswater North drowned while kayaking on Christmas, just six weeks after the birth of his daughter. He was celebrating the holiday with his partner and newborn when the incident occurred, prompting a search and rescue effort.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/father-loses-life-in-kayak-tragedy-just-six-weeks-after-birth-of-daughter-20261227-p61oxa.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.8248%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_156/t_crop_custom/q_86%2Cf_auto/a5c5a56c0315b9f55f09a4fa6b8e6496a0068841",
+  "publishedAt": "2026-12-27T11:17:27.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "76989076b9b04888",
+  "headline": "Selective school enrolments surge as program retained",
+  "summary": "A school that kept its selective program reports a sharp rise in senior enrolments, with year-11 numbers climbing sharply. The story highlights growing demand for selective education and invites readers to check local enrolment trends.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/how-this-school-held-on-to-its-selective-program-and-senior-enrolments-are-soaring-20261227-p61jx3.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5866%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_333%2C$y_32/t_crop_custom/q_86%2Cf_auto/e79dfe672751b66dbee080361bedd093cd4ccd81",
+  "publishedAt": "2026-12-27T08:56:00.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
+  "id": "9042f9737c885f20",
+  "headline": "Sydney-Hobart yacht race faces brutal, unpredictable conditions",
+  "summary": "The annual Sydney-Hobart yacht race has delivered harsh and unpredictable weather, with sailors battling strong winds and rough seas as the fleet pushes towards Hobart, underscoring the event’s reputation for challenging conditions.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/unpredictable-conditions-in-brutal-sydney-hobart-20261227-p61oxp.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/4540b4739a1a46aec261054fa8c82fa6aed812fe",
+  "publishedAt": "2026-12-27T08:53:50.000Z",
+  "createdAt": "2026-12-27T15:43:47.992Z"
+ },
+ {
   "id": "583357b68dd6e698",
   "headline": "Former Wimbledon player accused of assault with racquet",
   "summary": "Peter Dellavedova, 65, is alleged to have struck a 63-year-old man using a walking aid with a tennis racquet. The incident occurred after a dispute, and Dellavedova, a former Open coach, denies the allegation. Police are investigating the claim.",
@@ -305,10 +527,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/ai-cameras-catch-2000-perth-drivers-in-two-weeks-20261227-p61oxs.html"
    }
   ],
   "publishedAt": "2026-12-27T06:13:45.000Z",
-  "createdAt": "2026-12-27T08:44:24.548Z"
+  "createdAt": "2026-12-27T08:44:24.548Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/c954eae45986629955303eda81d0b5350cb9808e"
  },
  {
   "id": "d321c2c14823794b",
@@ -534,15 +761,20 @@
   "summary": "Emergency services responded to a Logan home early morning on Boxing Day after fire alarms sounded; an elderly woman was found dead at the scene.",
   "category": "other",
   "region": "australia",
-  "importance": 3,
+  "importance": 4,
   "sources": [
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/mum-dead-son-fighting-for-life-after-house-fire-south-of-brisbane-20261227-p61oxq.html"
    }
   ],
   "publishedAt": "2026-12-27T02:31:34.000Z",
-  "createdAt": "2026-12-27T08:44:24.548Z"
+  "createdAt": "2026-12-27T08:44:24.548Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/9d2fe1c0292113667d20239812a52feac80edb99"
  },
  {
   "id": "cd048f70ab56d608",
@@ -781,43 +1013,6 @@
   "createdAt": "2026-12-27T02:00:23.859Z"
  },
  {
-  "id": "4a4302ee7ceb5103",
-  "headline": "Israel strikes Lebanon as Tel Aviv protests turn violent",
-  "summary": "Israel’s air force hit targets in Lebanon, including Hezbollah’s chief of staff, while hundreds of pro-Netanyahu demonstrators clashed with police in Tel Aviv, breaking barricades and prompting the use of stun grenades. Prime Minister Eisenkot called the unrest a direct threat to societal stability.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/middle-east/eisenkot-stands-ground-as-israel-protests-turns-violent-again-20261227-p61ow4"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/israel-right-wing-pro-netanyahu-protest-against-eisenkot/svf9lhtee"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-  "publishedAt": "2026-12-26T23:03:56.000Z",
-  "createdAt": "2026-12-27T02:00:23.859Z"
- },
- {
   "id": "2388603a268e4146",
   "headline": "Russian airstrike injures three civilians in Zaporizhzhia after Christmas truce ends",
   "summary": "Three civilians, including a 12-year-old child, were wounded in a Russian airstrike on the Zaporizhzhia region of Ukraine following the expiration of the Christmas cease-fire.",
@@ -918,27 +1113,6 @@
   "createdAt": "2026-12-26T22:47:18.194Z"
  },
  {
-  "id": "564d64b75ece3c50",
-  "headline": "Trump aide describes Cuba as isolated and shaky",
-  "summary": "Mike Waltz, a senior adviser to former President Donald Trump, said in a video posted to X that Cuba is facing isolation and instability as international pressure on the island increases.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/central-america/trump-aide-says-cuba-is-shaky-isolated-as-pressure-grows-20261227-p61ovl"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/c6b3be6f44c7bdfd8d9b0adf2af7bad0d58677d1",
-  "publishedAt": "2026-12-26T21:58:32.000Z",
-  "createdAt": "2026-12-26T22:47:18.194Z"
- },
- {
   "id": "38511e353a3f3cf0",
   "headline": "Mary Fowler and Nathan Cleary announce engagement",
   "summary": "Australian football star Nathan Cleary proposed to Matildas striker Mary Fowler over the Christmas break. The couple shared the news on social media, confirming their engagement to fans across the country.",
@@ -964,21 +1138,41 @@
   "createdAt": "2026-12-26T22:47:18.194Z"
  },
  {
-  "id": "b228e9ef01862307",
-  "headline": "Israel says top Hezbollah commander targeted in air strike",
-  "summary": "Israel announced that it carried out an air strike on the most senior military commander of Hezbollah, marking the most significant attack on the group since Gadi Eisenkot became prime minister earlier this month.",
+  "id": "4a4302ee7ceb5103",
+  "headline": "Israel strikes Lebanon as Tel Aviv protests turn violent",
+  "summary": "Israel’s air force hit targets in Lebanon, including Hezbollah’s chief of staff, while hundreds of pro-Netanyahu demonstrators clashed with police in Tel Aviv, breaking barricades and prompting the use of stun grenades. Prime Minister Eisenkot called the unrest a direct threat to societal stability.",
   "category": "world",
   "region": "global",
-  "importance": 6,
+  "importance": 7,
   "sources": [
    {
     "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/middle-east/eisenkot-stands-ground-as-israel-protests-turns-violent-again-20261227-p61ow4"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/middle-east/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement-20261227-p61ovr.html"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/israel-right-wing-pro-netanyahu-protest-against-eisenkot/svf9lhtee"
    }
   ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
   "publishedAt": "2026-12-26T21:38:10.000Z",
-  "createdAt": "2026-12-26T22:47:18.194Z"
+  "createdAt": "2026-12-27T02:00:23.859Z"
  },
  {
   "id": "336f3911a4ea3d17",
@@ -1056,10 +1250,15 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/politics/federal/credit-card-details-leaked-in-electrolux-hack-bunnings-buyers-warned-20261227-p61oxu.html"
    }
   ],
   "publishedAt": "2026-12-26T21:02:18.000Z",
-  "createdAt": "2026-12-27T02:00:23.859Z"
+  "createdAt": "2026-12-27T02:00:23.859Z",
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.4588144726712855%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/cf078e4fb290c1568f35aa64891a2001cb6874f9"
  },
  {
   "id": "556b40141a9e27a9",
@@ -1210,19 +1409,27 @@
   "createdAt": "2026-12-26T22:47:18.194Z"
  },
  {
-  "id": "abe86d83ea287037",
-  "headline": "Experts warn Trump’s rhetoric could trigger US attack on Cuba",
-  "summary": "Former US President Donald Trump has refused to rule out military action against Cuba, prompting warnings from analysts and politicians that such a move would be a strategic gamble with unpredictable consequences.",
-  "category": "politics",
+  "id": "564d64b75ece3c50",
+  "headline": "Trump aide describes Cuba as isolated and shaky",
+  "summary": "Mike Waltz, a senior adviser to former President Donald Trump, said in a video posted to X that Cuba is facing isolation and instability as international pressure on the island increases.",
+  "category": "world",
   "region": "global",
-  "importance": 5,
+  "importance": 6,
   "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/central-america/trump-aide-says-cuba-is-shaky-isolated-as-pressure-grows-20261227-p61ovl"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+   },
    {
     "name": "SBS News",
     "url": "https://www.sbs.com.au/news/article/us-cuba-tensions-guantanamo-bay-drills-trump-maduro-anniversary/9qema810f"
    }
   ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/7a928b0/2147483647/strip/false/crop/3013x1384+0+39/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fe6%2Fae%2Fbc3fa07f431ca56aeca77f633763%2Fafp-20261223-e3bh7kx-v1-highres-cubauscrisissanctionsdailylife.jpg",
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/c6b3be6f44c7bdfd8d9b0adf2af7bad0d58677d1",
   "publishedAt": "2026-12-26T19:42:10.000Z",
   "createdAt": "2026-12-26T22:47:18.194Z"
  },
@@ -19283,498 +19490,5 @@
   ],
   "publishedAt": "2026-12-20T15:56:00.000Z",
   "createdAt": "2026-12-20T19:07:50.367Z"
- },
- {
-  "id": "6e0f4b90481e958a",
-  "headline": "Micron ranks among US top earners in S&P 500",
-  "summary": "Micron has become one of America’s biggest moneymakers, with operating profit expected to be second only to Nvidia in the S&P 500 next year.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-37186273",
-  "publishedAt": "2026-12-20T15:01:00.000Z",
-  "createdAt": "2026-12-20T19:07:50.367Z"
- },
- {
-  "id": "8cc1005fc8eca83a",
-  "headline": "Crimean Bridge rail traffic halted after fresh strikes",
-  "summary": "Ukrainian officials say recent strikes on the bridge linking Russia to Crimea have damaged the structure, forcing a suspension of rail services while inspections are carried out. The disruption adds to ongoing tensions over the strategic link.",
-  "category": "world",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/ukraine-strikes-halt-all-transport-across-crimean-bridge-kyiv-says-20261221-p61nuw.html"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-  "publishedAt": "2026-12-20T14:42:11.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "5c6501832324d436",
-  "headline": "US student loan autopay discount deadline set for Dec 31",
-  "summary": "Federal student loan borrowers must enrol in autopay by 31 December to qualify for a temporary one-percentage-point reduction in their interest rate, according to the latest guidance from the US Treasury.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T14:30:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "6e6a323f8d4df26f",
-  "headline": "Ellyse Perry becomes Australia’s top ODI run-scorer",
-  "summary": "Ellyse Perry hit an unbeaten century in Australia’s ODI win over Sri Lanka, overtaking the previous record holder to become the nation’s highest run-scorer in the format.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130"
-   }
-  ],
-  "publishedAt": "2026-12-20T14:03:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "25f981146749bf33",
-  "headline": "Half of US workers lack three-month emergency savings",
-  "summary": "A new analysis finds that nearly 50 percent of American employees would be unable to cover three months of expenses if they lost their job, highlighting a gap between financial advice and household preparedness.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T14:00:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "45f9c7cd300432bb",
-  "headline": "Investors hope for a Christmas-time market rally",
-  "summary": "Market commentators note that many investors are looking for a December surge that could offset earlier losses, hoping the season will deliver a rare year-end rally reminiscent of past holiday market lifts.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-07525768",
-  "publishedAt": "2026-12-20T14:00:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "35c15043dd327283",
-  "headline": "Houthis strike Saudi Jeddah LPG plant with drone",
-  "summary": "The Iran-backed Houthi movement claimed responsibility for a drone attack on the Khazeen liquefied petroleum gas facility in Jeddah, Saudi Arabia, according to statements from the Saudi-led coalition.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T13:26:34.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "c13a833986142287",
-  "headline": "Maldives releases historic documents supporting Chagos claim",
-  "summary": "The Maldivian government published archival papers dating back to the 16th century that it says demonstrate a longstanding claim to the disputed Chagos Islands in the Indian Ocean.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-  "publishedAt": "2026-12-20T13:11:23.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "f74f31696604be4d",
-  "headline": "Four habits help couples enjoy happier holidays",
-  "summary": "Relationship psychologist Mark Travers says couples who protect downtime, limit holiday stressors, maintain routines and focus on shared activities are more likely to report satisfaction during the festive season.",
-  "category": "lifestyle",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T13:04:02.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "3edc7292edb2c46c",
-  "headline": "Cybersecurity risks could curb productivity and fuel inflation",
-  "summary": "Experts warn that rising cyber threats may depress business efficiency and add to inflationary pressures as firms invest in defence measures, potentially slowing the adoption of artificial intelligence technologies.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/policy/economy/cybersecurity-threats-to-hit-productivity-inflation-20261221-p61nrv"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4693%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_21%2C$y_0/t_crop_custom/q_86%2Cf_auto/d359f4fdfeffa59f8852cc4437c95d20bd3c6567f091ab60ce7c43255a190f70",
-  "publishedAt": "2026-12-20T13:01:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "11792eb79e07d1d2",
-  "headline": "Running-shoe boom outpaces stock performance",
-  "summary": "Footwear sales tied to the running trend have surged, yet shares of several companies benefiting from the growth have lagged behind broader market gains, leaving investors questioning valuation prospects.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T13:00:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "7ebbcebffa582133",
-  "headline": "Experts warn AI toys could hinder child development",
-  "summary": "Childhood development specialists caution that AI-enabled toys risk reducing human interaction and may pose privacy and safety concerns, urging parents to consider the broader impact of such devices during the holiday season.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T13:00:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "32f23da1ce4a5361",
-  "headline": "Stocks exit correction but bulls remain cautious",
-  "summary": "Market analysts note that while equities have risen out of correction territory, the move may signal underlying weakness, prompting contrarian investors to maintain a bearish outlook despite the recent rally.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-76242235",
-  "publishedAt": "2026-12-20T13:00:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "21ee7f426be2dcba",
-  "headline": "Hezbollah supporters stage massive anti-government protests in Beirut",
-  "summary": "Tens of thousands of Hezbollah backers gathered in central Beirut, marking the largest anti-government demonstration in almost two decades. The rallies intensify the standoff between the armed group and Lebanon’s political leadership.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/hezbollah-protest-in-beirut-against-lebanon-government/v9lmwywex"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-  "publishedAt": "2026-12-20T12:52:08.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "820d9e7119f5d8b1",
-  "headline": "Dividend stocks outpace S&P 500 returns this year",
-  "summary": "Dividend-paying shares have delivered stronger performance than the broader S&P 500 index in 2026, offering investors solid income and a buffer against market volatility. Analysts suggest focusing on high-yield equities as part of a long-term portfolio strategy.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T12:45:45.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "56e4937594a5fe09",
-  "headline": "Berkshire Hathaway raises Delta Air Lines stake above 10%",
-  "summary": "Berkshire Hathaway disclosed that it added more than five million shares to its Delta Air Lines holding, pushing its ownership stake past the 10% threshold. The move follows the investment firm’s earlier purchases made after the third-quarter reporting date.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
-   }
-  ],
-  "publishedAt": "2026-12-20T12:30:21.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "9786b68959c2fbd4",
-  "headline": "US Senate rejects $1 trillion defence spending bill",
-  "summary": "An estimated US$1 trillion defence authorisation, covering a wide range of military hardware procurement, failed to secure passage in the Senate despite a last-minute push from Republican lawmakers. The defeat leaves the defence budget for the upcoming fiscal year uncertain.",
-  "category": "politics",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076"
-   }
-  ],
-  "publishedAt": "2026-12-20T12:24:17.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "ca72d1cb8e79905f",
-  "headline": "Economic analysis of Manchester United’s decline",
-  "summary": "A Financial Times piece examines how Manchester United’s on-field struggles have translated into financial losses, highlighting a broken production function that has eroded revenue streams and increased operating costs for the football giant.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F814473e3-5331-4b48-9382-039178699460.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-20T12:00:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "03ddef9419093861",
-  "headline": "Jordan carries out largest mass execution in a decade",
-  "summary": "Jordan executed three men for a deadly church shooting, alongside six others, marking the country’s biggest mass execution in nearly ten years. The executions follow convictions for the attack that claimed multiple lives.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-  "publishedAt": "2026-12-20T11:32:25.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "b139aebfde3ba016",
-  "headline": "OpenAI faces tighter loan terms as losses grow",
-  "summary": "Lenders are proposing stricter conditions for OpenAI after the ChatGPT maker’s losses and spending surged, raising concerns about the company’s financial sustainability and prompting tighter financing arrangements.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1ad99f87-85f7-49f4-95bc-a2ce38fdfc53.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-20T11:00:01.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "e4a0784a0978593a",
-  "headline": "Hundreds arrested as France cracks down on cost-of-living protests",
-  "summary": "French police detained hundreds of demonstrators and deployed tear gas to disperse crowds protesting high living costs. The crackdown comes amid growing public frustration over inflation and stagnant wages.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040"
-   }
-  ],
-  "publishedAt": "2026-12-20T10:43:35.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "0f3f52b326c75dd8",
-  "headline": "Mother mourns toddler killed in Perth bus accident",
-  "summary": "A mother paid tribute to her toddler who died after being struck by a bus south of Perth, describing the incident as a tragic, freak accident.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/mum-pays-tribute-to-toddler-killed-in-tragic-freak-accident-20261220-p61ntw.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/53e8873740675071cfd05a9fb21afc117e577e03",
-  "publishedAt": "2026-12-20T10:17:56.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "9efeeb328a6a7135",
-  "headline": "Iran bans sale of GTA 6 over violence and nudity",
-  "summary": "Iran’s gaming regulator prohibited the sale of Grand Theft Auto VI, citing the game’s violent content, nudity and unconventional relationships as unsuitable for children.",
-  "category": "tech",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-  "publishedAt": "2026-12-20T09:37:08.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "6e27260e24dbf403",
-  "headline": "Australia awaits scan results for Carey and Starc",
-  "summary": "Cricket Australia will monitor medical scans of wicket-keeper Alex Carey and fast bowler Mitchell Starc, who have been sent for further testing ahead of upcoming international fixtures.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/aussies-sweating-on-scans-for-star-duo-20261220-p61ntr.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/b99e1ad36ba8fbba428bd9efce15164cf4d7e5ea",
-  "publishedAt": "2026-12-20T09:13:38.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "fda9044e1759bb02",
-  "headline": "Fund managers urge boards to heed M&A advice",
-  "summary": "Australian fund managers criticised directors at Healius, Bapcor and Perpetual for rejecting merger proposals, noting that share prices fell sharply after the deals were spurned. Investors are calling for boards to listen to shareholder recommendations.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/chanticleer/fund-managers-are-rightly-fed-up-with-boards-not-heeding-advice-on-m-and-a-20261220-p61nao"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.7921%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_151/t_crop_custom/q_86%2Cf_jpg/8b55f9f9280a4c27f9ef48863ef3fb4d085417d5",
-  "publishedAt": "2026-12-20T09:00:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "240c92eea0f42069",
-  "headline": "NextDC faces boardroom clash with Goodman and Digital Realty",
-  "summary": "Australia’s largest listed data-centre operator, NextDC, is preparing for a boardroom battle after rival owners Goodman and Digital Realty, who have taken a significant stake, demand representation on the board.",
-  "category": "business",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/technology/nextdc-prepares-for-boardroom-stoush-with-goodman-digital-realty-20261220-p61nta"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.19019396551724138%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/460b61becb3d4fa94a07ba633344573c29b0d363",
-  "publishedAt": "2026-12-20T09:00:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "03ea8f61c76c424e",
-  "headline": "Police identify Dezi Freeman’s alleged accomplice in Victoria",
-  "summary": "Investigators say Efren Hospital Mandipensa, who claimed to be a tribe’s last prince, is one of eight people charged alongside Dezi Freeman for the murder of a police officer. The case has drawn attention to the bizarre back-story of the accused.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/the-fake-prince-the-fugitive-and-the-missing-money-unravelling-the-tales-of-dezi-freeman-s-accused-accomplice-20261220-p61kgf.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.561073624231519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_285%2C$y_346/t_crop_custom/q_86%2Cf_auto/2beff9078c56d3a3db445cd04d1e4a1204f8a041",
-  "publishedAt": "2026-12-20T09:00:00.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
- },
- {
-  "id": "b53b1d8cfa13227e",
-  "headline": "Injuries sap Australia’s Test side as New Zealand gains ground",
-  "summary": "Australia’s cricket team struggled with a spate of injuries during the Adelaide Test, while New Zealand’s side, described as deserving of its position, continued to press forward. The series has become a battle of attrition, leaving the home side short of its top bowlers.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-20/australia-new-zealand-second-test-day-four-analysis/107521882"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/the-hurt-locker-australia-s-test-team-is-breaking-up-in-real-time-it-s-painful-to-watch-20261220-p61nt6.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.4681324018629407%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_1535%2C$y_2672/t_crop_custom/q_86%2Cf_auto/8e6355f4b62a4f3831942e0b3ce77b83648daf51",
-  "publishedAt": "2026-12-20T08:49:02.000Z",
-  "createdAt": "2026-12-20T14:51:21.519Z"
  }
 ]
