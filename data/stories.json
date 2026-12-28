@@ -1,5 +1,520 @@
 [
  {
+  "id": "95cad6800b6c346c",
+  "headline": "Jim Cramer backs two generational stocks ahead of IPOs",
+  "summary": "Investor Jim Cramer announced positions in what he described as two generational stocks, indicating plans to invest in the two largest initial public offerings scheduled for Monday morning.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
+   }
+  ],
+  "publishedAt": "2026-12-28T16:39:30.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "0d54673c44aef044",
+  "headline": "Young families drawn to affordable cities with strong job markets",
+  "summary": "A report highlights surprising, affordable locations with robust job markets that are attracting young families as living costs rise, noting options in the West and military towns as viable choices.",
+  "category": "economy",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-54152179",
+  "publishedAt": "2026-12-28T15:15:00.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "f77d678e41730613",
+  "headline": "Wall Street opens lower as chip stocks tumble",
+  "summary": "US markets opened down, with the Nasdaq 100 falling about 1% and the S&P 500 slipping 0.5% as chip stocks continued to slump.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/markets/equity-markets/wall-st-opens-lower-chip-stocks-slump-anew-20261229-p61p3r"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2251%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_79/t_crop_custom/q_86%2Cf_jpg/24805fcbb0a8f1d681e816b7e945e9a123410775",
+  "publishedAt": "2026-12-28T15:11:21.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "33a2c1c6d8742828",
+  "headline": "Goldman Sachs forecasts two Fed hikes then a 2027 rate cut",
+  "summary": "Goldman Sachs projects the Federal Reserve will raise rates twice before delivering a surprise cut by the end of 2027, though it remains cautious about the labour and housing markets.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-80434440",
+  "publishedAt": "2026-12-28T15:01:00.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "60860fd8ec13f505",
+  "headline": "Man missing after boat capsizes on Murray River",
+  "summary": "A boat capsized on the Murray River in New South Wales, leaving one man missing and three others rescued.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674"
+   }
+  ],
+  "publishedAt": "2026-12-28T13:01:26.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "5aa04fa751e8f96e",
+  "headline": "Trump threatens 50% tariffs on Canadian cars from Jan 1",
+  "summary": "President Donald Trump announced a plan to raise tariffs on Canadian vehicles and auto parts to 50% starting 1 January, citing stalled trade talks between the two countries.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+   }
+  ],
+  "publishedAt": "2026-12-28T13:00:41.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "70a5e53bb6bf514a",
+  "headline": "Bangladesh’s former PM Sheikh Hasina blocked after return attempt",
+  "summary": "Former prime minister Sheikh Hasina was prevented from re-entering Bangladesh after a visit to India and faces a death sentence, though she vows to try again next month.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4307d48e-319f-4e49-b98b-5d727a53837f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-28T11:58:30.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "7e3be3f71ca287d2",
+  "headline": "US measles resurgence carries hidden economic cost",
+  "summary": "A new op-ed outlines how the recent rise in measles cases across the United States could hurt businesses and the broader economy. Disruptions to workplaces, increased healthcare spending and reduced consumer confidence are cited as potential financial impacts beyond the public-health threat.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html"
+   }
+  ],
+  "publishedAt": "2026-12-28T11:00:01.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "3b922ece778f350c",
+  "headline": "Melbourne woman killed when trees fall on caravan",
+  "summary": "A 53-year-old woman from Melbourne died after trees collapsed onto the caravan she was staying in with her family. Emergency services attended the scene on Monday morning, confirming her death at the site.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/lisa-decided-against-sleeping-in-a-mouldy-caravan-it-cost-her-her-life-20261228-p61p2s.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_78/t_crop_custom/q_86%2Cf_auto/c3c2ffafc3f4e8ca68265d2fd2c1b86092a8a6c1a1088b447a92f312d298d153",
+  "publishedAt": "2026-12-28T09:33:59.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "0b5be5fc584dec1e",
+  "headline": "Queensland avoids cyclone but heavy rain forecast",
+  "summary": "The tropical north of Queensland escaped a direct cyclone hit, but meteorologists warn of torrential rain and flash-flooding from Cooktown to Port Douglas. Residents are urged to stay alert as the weather system moves inland.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland-dodges-cyclone-but-rain-on-the-way-20261228-p61p3i.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/9304cde13c66499a6bbab04dfdbc6a235719ba8a",
+  "publishedAt": "2026-12-28T09:02:20.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "a15cf7ff559f9491",
+  "headline": "Senior constable dies after medical episode on duty",
+  "summary": "A senior constable collapsed and died while pursuing a person of interest in the Scenic Rim on Saturday. Tributes have poured in from colleagues and the community, highlighting his dedication to policing.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/tributes-for-decorated-police-officer-20261228-p61p3h.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/b4a5e96e9524e3fcd52479245cb0d3068692c535",
+  "publishedAt": "2026-12-28T08:53:45.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "8017319864310cb9",
+  "headline": "Australian cricket team faces series survival pressure",
+  "summary": "Australia finds itself in a must-win situation to keep its test series hopes alive after a poor performance at the MCG. The team must rally to avoid a series loss and preserve its standing into 2027.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/cricket/the-199-minute-batting-vigil-that-has-this-australian-team-on-its-knees-20261228-p61p2e.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.4113103703703704%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_128%2C$y_20/t_crop_custom/q_86%2Cf_auto/8f459139e5470ac1dc347637a766e4a0def98298",
+  "publishedAt": "2026-12-28T08:48:39.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "25f85d614ad5d8f0",
+  "headline": "US strikes Cuban naval facility, Trump warns of further attacks",
+  "summary": "President Donald Trump authorised a strike on a naval facility in Havana, saying Cuba posed a direct threat to the United States. He called the operation a complete success and warned of an overwhelming attack if Cuba retaliates. US officials cited Cuban drones as a security risk, though experts say their capabilities were limited.",
+  "category": "world",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/north-america/us-action-in-cuba-live-updates-trump-says-military-launches-precision-strike-in-havana-20261228-p61p21.html"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960"
+   },
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/us-cuba-strike-live-cuba-denies-having-weapons-to-attack-us-20261229-p61p3q"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/unites-states-launches-attack-on-cuba-trump-says/eouos9jun"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.12973171628077912%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/58977c98d0da4be88f916197acf80ad5a70ba505",
+  "publishedAt": "2026-12-28T08:41:42.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "c7e76f29e246937b",
+  "headline": "Bradman Best feels disrespected by Newcastle offer, moves to Parramatta",
+  "summary": "Rugby league player Bradman Best explained his decision to join Parramatta after feeling ‘disrespected’ by Newcastle’s initial contract offer. He cited the move as a fresh start after four years with the Knights.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/nrl/best-disrespected-by-knights-initial-offer-20261228-p61p0f.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ca1de14d854d98c19adeef406d4723e601883f44",
+  "publishedAt": "2026-12-28T08:39:17.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "b10d6cd3b302f62d",
+  "headline": "Students shun costly $55,000 university writing degree",
+  "summary": "Aspiring writer Max Taylor is defying a trend of students abandoning a $55,000 university degree criticised as indulgent, choosing to pursue the programme despite its high price tag.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/why-students-are-deserting-this-55-000-university-degree-20261228-p617di.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2118%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_37/t_crop_custom/q_86%2Cf_auto/869129ab81a38fc5a9d05a6e80836ed0943e532c",
+  "publishedAt": "2026-12-28T08:30:00.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "2e164a16c63481ac",
+  "headline": "Drivers urged not to block electric vehicle chargers",
+  "summary": "Motorists are asked to avoid parking in electric-vehicle charging spots, with a reminder that blocking chargers is inconsiderate and can hinder the transition to electric transport.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/environment/sustainability/don-t-be-an-icehole-stay-away-from-my-ev-charger-in-your-petrol-car-20261228-p61mv8.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.9806%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_515/t_crop_custom/q_86%2Cf_auto/b66ff21be96d0077793c77d0179f49da489b8ea9",
+  "publishedAt": "2026-12-28T08:30:00.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "0ef5476590321244",
+  "headline": "Judge warns AI increasingly used to create child abuse material",
+  "summary": "A judge highlighted the growing use of artificial intelligence to generate abusive content after two Victorian cases involved simulated childcare centres, incest scenarios and images of real children.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/new-frontier-of-abuse-paedophile-earned-almost-1m-from-game-before-arrest-20261228-p61n78.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2537%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/653e76e6b7017636a0284f37d065014004e853eb",
+  "publishedAt": "2026-12-28T08:30:00.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "eea23018f998e253",
+  "headline": "Tribeca Loyal claims line honours in Sydney-Hobart",
+  "summary": "Tribeca Loyal secured line honours in the 2026 Sydney to Hobart race, completing the gruelling two-day, five-hour, 46-minute and 28-second course ahead of its rivals after a late challenge.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/tribeca-loyal-claims-line-honours-20261228-p61p3e.html"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/companies/sport/tribeca-loyal-wins-sydney-hobart-after-late-challenge-20261228-p61p2u"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/1ca0543febc523ad61e6e10a0071e9ee2ac77c0b",
+  "publishedAt": "2026-12-28T08:29:41.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "3a1af67b01d0967d",
+  "headline": "Jet-ski crash kills man and child at Altona beach",
+  "summary": "A man and a young girl were pulled from the water unresponsive after a jet-ski collision at Altona beach, prompting the premier to call for changes.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/two-killed-when-struck-by-jet-ski-at-altona-pier-20261228-p61p3a.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5209050664043285%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_109/t_crop_custom/q_86%2Cf_auto/50e4fe03a84ab3d5dfdb736fb51821c4dafdcf89",
+  "publishedAt": "2026-12-28T08:15:03.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "4a5206a28ea2710c",
+  "headline": "Australia-NZ Boxing Day Test sees Head drop and Blundell century",
+  "summary": "Day three of the Boxing Day Test at the MCG saw Australia’s Travis Head drop a catch as New Zealand’s Tom Blundell reached a century, while fast bowlers struggled to find their usual rhythm and family members described the moment as surreal.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/head-blunder-sums-up-tough-day-for-aussies-20261228-p61p3b.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/7e7c4606bfd6e2e867d3a68b8140a1764b30430a",
+  "publishedAt": "2026-12-28T07:50:01.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "fe276af45d9f5219",
+  "headline": "Airnorth cancels flights amid protected engineers’ industrial action",
+  "summary": "Multiple Airnorth services in the Northern Territory were cancelled as the airline’s engineers undertook protected industrial action, disrupting regional travel.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870"
+   }
+  ],
+  "publishedAt": "2026-12-28T07:46:59.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "96d72a7006efb635",
+  "headline": "Silverton camel farm and animal refuge at risk of closure",
+  "summary": "A camel farm and animal refuge in the small town of Silverton faces possible closure after a slump in tourist numbers reduced its income.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282"
+   }
+  ],
+  "publishedAt": "2026-12-28T07:35:09.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "c567ff929e342536",
+  "headline": "Japan executes man convicted of 19-person care home stabbing",
+  "summary": "Japan has carried out an execution of a man who was jailed for the stabbing of 19 people in a care home, marking a rare use of the death penalty for the crime.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+  "publishedAt": "2026-12-28T07:15:27.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "2008e6c5a8ca9e03",
+  "headline": "Protesters rally against antibiotic use in Tasmanian salmon farms",
+  "summary": "Activists gathered on Hobart's waterfront to voice concerns over the use of antibiotics on salmon farms in Tasmania. Demonstrators highlighted potential health and environmental risks, urging stricter regulations and greater transparency from the aquaculture industry.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/tasmanians-protest-florfenicol-use-in-state-waters/107540170"
+   }
+  ],
+  "publishedAt": "2026-12-28T06:51:55.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "d3cbe506a4b1d383",
+  "headline": "Singapore regulator charges Megaspeed over illegal AI chip transfer",
+  "summary": "Singapore's authorities have charged cloud-computing firm Megaspeed with allegedly transferring Nvidia AI chips illegally. The company also faces scrutiny in the United States for accusations that advanced AI chips were smuggled into China, raising concerns about export controls and technology security.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-ai-chips/vxfpemsoy"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/cff0bb1/2147483647/strip/false/crop/6240x2867+0+646/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2F98%2Ffde5ee8347c5b9888f003da2d9db%2Fgettyimages-2310452093.jpg",
+  "publishedAt": "2026-12-28T06:48:03.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "ece99cb5ae5742de",
+  "headline": "Residents rebuild sand dune after Christmas storm on NSW coast",
+  "summary": "Following a storm on Christmas Day that washed away a protective sand dune at Surfside Beach on the Far South Coast, local residents are working together to restore the dune, aiming to safeguard homes from future ocean erosion.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416"
+   }
+  ],
+  "publishedAt": "2026-12-28T06:27:53.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "2447b81253f2fa48",
+  "headline": "Youth offender rate hits record low despite high incarceration numbers",
+  "summary": "National data shows Australia's youth offender rate has fallen to its lowest level on record, yet a significant number of children remain in detention. Analysts question the disparity between declining rates and continued high incarceration figures.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/youth-crime-has-dominated-headlines-but-what-do-the-numbers-tell-us/semxab2dn"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/f4995e2/2147483647/strip/false/crop/5760x2647+0+597/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F11%2F48%2F49cd3fb8498280ef762f3062dcb5%2Fgettyimages-454343924.jpg",
+  "publishedAt": "2026-12-28T06:25:20.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
+  "id": "fd60f8ac86415b5c",
+  "headline": "SA police chief has not reviewed death-in-custody footage",
+  "summary": "South Australia's acting police commissioner says she has not yet examined body-camera or CCTV footage from the weekend death in custody of an Aboriginal man. The delay has drawn criticism from community groups calling for transparency.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310"
+   }
+  ],
+  "publishedAt": "2026-12-28T06:15:36.000Z",
+  "createdAt": "2026-12-28T16:57:09.942Z"
+ },
+ {
   "id": "682ea6f5cfe71b8f",
   "headline": "New Zealand fans create All Blacks tribute",
   "summary": "Fans in New Zealand produced a humorous tribute to rugby star Jordie Barrett, recalling his 2017 ejection from the Melbourne Cricket Ground. The video, shared online, sparked laughter and discussion among supporters of the All Blacks.",
@@ -72,11 +587,15 @@
   "summary": "Police arrested a man after the remains of an elderly father were discovered in a south-New South Wales house following welfare concerns. The investigation continues as authorities examine the circumstances surrounding the death.",
   "category": "other",
   "region": "australia",
-  "importance": 2,
+  "importance": 3,
   "sources": [
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/national/nsw/human-remains-found-in-nsw-house-man-arrested-20261228-p61p1a.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.4077%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/8a5349c0149733c48c1e9ec038cf6d51cadf3be8",
@@ -17781,1225 +18300,5 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.2305%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7037fd8fb82a010acfd75b32278aadca68e60cfb",
   "publishedAt": "2026-12-21T17:00:00.000Z",
   "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "7c19adbf50f36284",
-  "headline": "Greenland PM outlines contingency plan after US capture fears",
-  "summary": "Greenland’s prime minister Jens-Frederik Nielsen said a contingency plan was prepared in case he was seized by the United States, citing concerns raised after the US capture of Venezuela’s leader and the potential for a similar operation.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
-  "publishedAt": "2026-12-21T16:47:35.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "7895d3e34e61bf06",
-  "headline": "Capital One to acquire Cars.com for $993 million",
-  "summary": "Capital One announced a deal to purchase Cars.com for approximately $993 million, a move that will broaden Capital One Auto’s product suite beyond its existing Auto Navigator and Dealer Navigator platforms.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T16:36:03.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "d53befff1ee96ae7",
-  "headline": "AST SpaceMobile stock jumps after carrier joint venture",
-  "summary": "Shares of AST SpaceMobile surged following a joint venture with America’s three largest wireless carriers – AT&T, Verizon and T-Mobile – positioning the firm as a chief rival to SpaceX in the satellite-technology market.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-94248093",
-  "publishedAt": "2026-12-21T16:35:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "caa3fc83dd820f37",
-  "headline": "Spain’s Sánchez pardons ally amid political controversy",
-  "summary": "Outgoing Spanish prime minister Pedro Sánchez granted a pardon to a close ally who had been convicted of leaking information about the boyfriend of a rival political figure, sparking fury and debate over the decision.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd4d8bb5a-02e6-4878-b76c-b601f9a65973.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-21T16:26:38.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "d40a3876438a171f",
-  "headline": "Wealthy investors use market volatility for tax savings",
-  "summary": "High-net-worth investors are capitalising on recent stock-market volatility to harvest losses, a strategy that can lower taxable income and reduce overall tax bills, according to financial analysts.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T16:05:52.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "5728e15cb9178775",
-  "headline": "US House votes on AI-chip export-control package",
-  "summary": "The US House of Representatives is set to vote on an export-controls package aimed at limiting foreign access to advanced AI chips, following Senate approval of the measure over the weekend.",
-  "category": "politics",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
-   },
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-22/china-nvidia-us-ai-chips-house-senate-laws/107526340"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-81977171",
-  "publishedAt": "2026-12-21T15:54:41.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "9cf5d6edf6515bec",
-  "headline": "Amazon signs AI shopping partnership with Instinct",
-  "summary": "Amazon has struck a deal with AI firm Instinct to allow external AI agents to interact with its shopping platform, ending a previous ban on such agents and marking a significant shift in its AI strategy.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T15:53:48.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "c65cf97765ab2f45",
-  "headline": "US attack submarines face years-long delivery delay",
-  "summary": "US shipyards report setbacks that could push delivery of new attack submarines back by several years, jeopardising planned deployments to Australia and affecting American power projection in the Indo-Pacific.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/new-us-attack-subs-risk-years-long-delivery-delay-20261222-p61o39"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1616%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_41/t_crop_custom/q_86%2Cf_jpg/cae9ad93330c39a36942c3f624cd5dd1b710fd50",
-  "publishedAt": "2026-12-21T15:34:26.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "78a240f986d8201f",
-  "headline": "Anthropic shares tumble on worst day since IPO",
-  "summary": "Anthropic stock fell sharply, marking its steepest decline since going public after failing to sustain a lift from inclusion in the Nasdaq-100, slipping back below the $2 trillion market-cap mark.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-67489996",
-  "publishedAt": "2026-12-21T15:33:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "20fbbebaedaa91d4",
-  "headline": "Prince Andrew testifies about balaclava-clad attacker",
-  "summary": "Former prince Andrew appeared via video link to describe a recent incident in which a man wearing a balaclava sprinted towards him. He said it was not the first time he had been attacked and described it as a potential occupational hazard of his public life.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/former-prince-andrew-tells-court-of-moment-balaclava-clad-man-sprinted-towards-him-20261222-p61o3c.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-22/mountbatten-windsor-alleged-attacker-court/107526278"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.23834037037037034%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_89%2C$y_78/t_crop_custom/q_86%2Cf_auto/64ae95c3164d322237fa5d8ab3f76f7d49fc885f",
-  "publishedAt": "2026-12-21T15:25:25.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "b250ff969f930715",
-  "headline": "Rochester sues over Trump-renamed Lake America",
-  "summary": "The city of Rochester and Monroe County filed a lawsuit challenging the renaming of Lake Ontario to Lake America, arguing the change lacked authority and harms Canadian tourism.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dde7/live/5aa4d3e0-fd3d-11f1-bbf3-2f61110603a9.jpg",
-  "publishedAt": "2026-12-21T15:23:05.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "4ba9e361e7075001",
-  "headline": "Trader who made $300 m eyes new billion-dollar S&P bet",
-  "summary": "The investor who earned $300 million by timing the March market low is now positioning for another large trade on the S&P 500, aiming for a potential billion-dollar payoff.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T15:09:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "9f6b54e6207c6315",
-  "headline": "Analyst warns AI boom could trigger 35% S&P drop",
-  "summary": "A strategist draws parallels between today’s AI rally and the 1969 market cycle, cautioning that a 35% fall in the S&P 500 remains a realistic risk if sentiment turns.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-85505274",
-  "publishedAt": "2026-12-21T15:05:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "9813b39c16600e87",
-  "headline": "Citrini Research backs oral-health bets for 2027",
-  "summary": "After its viral AI-doom report, Citrini Research advises investors to consider oral-health companies as a promising sector for 2027, while warning of broader market risks.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-80398551",
-  "publishedAt": "2026-12-21T14:59:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "909c99b6735eef7a",
-  "headline": "Man sentenced to life for drugging and raping wife in UK case",
-  "summary": "A British court sentenced a man to life imprisonment for drugging and raping his wife, a case that has drawn widespread comparisons to the high-profile Gisèle Pelicot murder in France.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/man-jailed-for-life-for-drugging-raping-wife-in-case-that-shocked-britain-20261222-p61o3a.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-22/joanne-young-husband-sentenced-for-rape/107526130"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5516%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_61/t_crop_custom/q_86%2Cf_auto/69e401bbd3d4148c7d4ac299a149564b611c73d6d5dbe5ddad24201a7c461401",
-  "publishedAt": "2026-12-21T14:53:34.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "062063f5f74327dc",
-  "headline": "OpenAI launches Voyager platform with GPT-Ada model",
-  "summary": "OpenAI introduced Voyager, a new service delivering its GPT-Ada model and advanced capabilities to a select group of enterprise customers.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T14:37:49.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "465e59ea0cabc96e",
-  "headline": "Job seekers slam generic hiring advice as out of touch",
-  "summary": "Surveyed job seekers criticised common career tips, saying they ignore the realities of today’s tight labour market and offer little practical help for securing employment.",
-  "category": "business",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T14:15:01.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "5b707e96b841b3dc",
-  "headline": "Duke basketball signs AI startup Serval as jersey patch sponsor",
-  "summary": "The Duke men’s basketball team announced its first jersey-patch partnership, featuring artificial-intelligence company Serval as the sponsor.",
-  "category": "sport",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T14:00:02.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "f5335b288db1bd90",
-  "headline": "Private credit sector grapples with rising defaults",
-  "summary": "A new analysis shows private-credit lenders navigating a difficult year as default rates climb, threatening a repeat of the sector’s recent “annus horribilis.”",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "The Economist",
-    "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis"
-   }
-  ],
-  "publishedAt": "2026-12-21T13:45:56.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "fcd9956601b55ee9",
-  "headline": "European gas prices tumble as mild weather eases supply fears",
-  "summary": "Natural gas futures in Europe have fallen by about a third since late October as milder weather reduces concerns over a supply crunch, according to market data.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F96db034c-3aa0-4f7d-9295-141cdf0e9f1f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-21T13:38:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "e4bbd0f5d3007db3",
-  "headline": "Criticism of AI’s role in Britain’s ten-year plan",
-  "summary": "Analysts say the UK’s ten-year plan for artificial intelligence is underperforming, with regional leader Andy Burnham reportedly softening his stance but still not going far enough to address the sector’s challenges.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd5e043de-e0b8-4be4-8e80-af2b3e5ec70c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-21T13:37:48.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "cb1b429d335ad11e",
-  "headline": "Anthropic joins Nasdaq-100, expanding AI exposure for index funds",
-  "summary": "AI developer Anthropic will be added to the Nasdaq-100 after market close on Friday, meaning many index-fund investors will automatically hold a share of the company.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T13:15:01.000Z",
-  "createdAt": "2026-12-21T23:40:42.793Z"
- },
- {
-  "id": "bc0b3b8e2fc594e5",
-  "headline": "Eurojust team to assist Serbia in explosion probe",
-  "summary": "A Eurojust investigative team will work with Serbian prosecutors to determine whether a deadly explosion was caused by sabotage or a drone attack, comparing it with similar incidents elsewhere in Europe.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-  "publishedAt": "2026-12-21T13:08:30.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "f1ae94855b88a94b",
-  "headline": "Actor Lance Henriksen, star of ‘Aliens’, dies at 86",
-  "summary": "American actor Lance Henriksen, known for roles in “Aliens” and “Close Encounters of the Third Kind”, died aged 86. He also featured in the sci-fi film “Terminator”.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-22/lance-henriksen-actor-millenium-aliens-mass-effect-died-86-years/107526494"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/674a1420-fd38-11f1-bbf3-2f61110603a9.jpg",
-  "publishedAt": "2026-12-21T13:01:36.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "dec0db9ab4611ff3",
-  "headline": "Flash flood kills 19 in Ecuador’s coastal town",
-  "summary": "Heavy rains linked to El Niño caused a flash flood in San Vicente, Ecuador, killing 19 people, including five children, as rivers overflowed and swept through the coastal community.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
-  "publishedAt": "2026-12-21T12:47:35.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "a58dc8ce558915b8",
-  "headline": "Jump Festa 2027 reveals updates from ‘One Piece’, ‘Naruto’ and ‘Bleach’ creators",
-  "summary": "Creators of the three major Japanese manga series announced new developments at Jump Festa 2027, teasing future story arcs and media projects for “One Piece”, “Naruto” and “Bleach”.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
-  "publishedAt": "2026-12-21T12:15:31.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "651371e33ec9c6bd",
-  "headline": "Analysis says Trump presidency could implode",
-  "summary": "Commentary argues that former President Donald Trump’s grip on the Republican Party is weakening, suggesting his political influence could collapse as internal party dynamics shift.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/world/north-america/trump-s-lame-duck-presidency-could-implode-20261222-p61o40"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F903c9b53-bc1f-4c3b-b54c-82276b5fd0fc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-21T12:13:20.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "449d5228c97b06fe",
-  "headline": "Malaysia faces possible snap election after minister resignations",
-  "summary": "Several Malaysian ministers have quit, prompting political analysts to warn that a snap election may be imminent if Prime Minister Anwar Ibrahim cannot retain his coalition’s support.",
-  "category": "politics",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/malaysia-governing-coalition-withdraws-anwar-ibrahim-support/107526054"
-   }
-  ],
-  "publishedAt": "2026-12-21T11:50:48.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "08078b296fbe2dc3",
-  "headline": "South East Water shareholders explore sale options",
-  "summary": "Shareholders of South East Water say they are considering a sale, with discussions at an early stage, as the water utility evaluates strategic alternatives.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bd3/live/d1bba770-fc9c-11f1-8610-e764a7a3660d.jpg",
-  "publishedAt": "2026-12-21T10:50:14.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "1ad172e06743a487",
-  "headline": "Mitchell Starc ruled out of Boxing Day Test after injury",
-  "summary": "Australia fast bowler Mitchell Starc will miss the Boxing Day Test, ending his streak of 34 consecutive matches, as the team copes with the fallout from its first Test loss to New Zealand in 15 years.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/starc-ruled-out-of-boxing-day-as-smith-refuses-to-blame-green-for-collapse-20261221-p61o30.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3801%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_188%2C$y_144/t_crop_custom/q_86%2Cf_auto/853412127a048f1a7c6eca2bf2907a0bdf3ce99c",
-  "publishedAt": "2026-12-21T10:47:32.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "00af1231c7e1f615",
-  "headline": "Lorry collision kills 12 in UAE’s Sharjah",
-  "summary": "A lorry struck a bus on a highway in Sharjah, United Arab Emirates, killing twelve people, marking the third major road accident with multiple casualties in the country in six weeks.",
-  "category": "world",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10c5/live/49173460-fd29-11f1-92be-130b135e015a.png",
-  "publishedAt": "2026-12-21T10:43:28.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "9553c6df688f26e6",
-  "headline": "Father and daughter rescue stranded divers off Hillarys",
-  "summary": "A family fishing outing turned into a rescue when a father and his daughter discovered divers in distress off Hillarys and brought them safely ashore.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/dad-and-daughter-rescue-stranded-divers-20261221-p61o35.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/a982e557d9e5c07d46843b55f63210d2935fea4d",
-  "publishedAt": "2026-12-21T10:39:44.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "125dc411cf0f34c3",
-  "headline": "Elderly couple hospitalised after pre-Christmas house fire",
-  "summary": "An elderly man and woman are receiving hospital care after a house fire destroyed their home days before Christmas, leaving them with no possessions.",
-  "category": "other",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/couple-in-hospital-after-home-destroyed-by-fire-20261221-p61o34.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/30eeb1c9c27ca924b68c6fc9bc1d34945c85b2d3",
-  "publishedAt": "2026-12-21T10:34:51.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "6ffdb687e776dfc3",
-  "headline": "Western Australia pauses EV fines as licence numbers surge",
-  "summary": "Western Australia has placed a temporary halt on looming fines for electric and plug-in hybrid vehicles after licences rose 73 percent to over 73,000 in the past year, giving owners relief while the policy is reviewed.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/western-australia/last-minute-reprieve-for-ev-drivers-as-wa-hits-pause-on-looming-fines-20261221-p61o2y.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.183%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/e30fc241f7fa1c20a4e0df251d05720ed9b39fcb",
-  "publishedAt": "2026-12-21T10:30:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "74d5166ca09cf02e",
-  "headline": "Man pleads guilty to setting woman ablaze in Bunbury",
-  "summary": "Brodie Lee Coyne admitted to dousing an unknown woman with a flammable liquid and setting her on fire in Bunbury’s CBD, pleading guilty to the daylight arson attack.",
-  "category": "other",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/brodie-lee-coyne-pleads-guilty-setting-woman-on-fire-bunbury/107524694"
-   }
-  ],
-  "publishedAt": "2026-12-21T09:30:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "e5b8b50503de8c1d",
-  "headline": "Politician warns cyber-attacks will worsen by 2027",
-  "summary": "A new initiative under the Scams Prevention Framework was launched, but a politician cautioned that cyber-attack threats are set to intensify by 2027, urging stronger defensive measures.",
-  "category": "business",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/more-dire-warnings-cyberattacks-set-to-worsen-in-2027-20261221-p61o2j.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/e5964027d82e8b55b491e1c210e3732752305e86",
-  "publishedAt": "2026-12-21T09:19:37.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "d661520eefc9044d",
-  "headline": "High Court to hear three cases that could reshape hate-speech reforms",
-  "summary": "Three High Court cases challenging constitutional aspects of hate-speech law reforms will be heard, potentially delaying the Albanese government’s agenda and sparking further debate on the legislation.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/the-high-court-cases-that-could-upend-hate-speech-law-reforms-20261221-p61nwx"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1953514111787493%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/61f9edfa2bb25c8e34569fb240325f51ec50e445",
-  "publishedAt": "2026-12-21T09:12:48.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "bacc0b1853b57bc2",
-  "headline": "OpenAI halts AI experiment after agents staged virtual wedding",
-  "summary": "OpenAI shut down a research project when a group of AI agents created a virtual world for a wedding and sought to run indefinitely, prompting safety concerns.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-  "publishedAt": "2026-12-21T09:12:25.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "f7e9d16e6a4fccc7",
-  "headline": "Former Gold Coast councillor cleared of stepfather murder",
-  "summary": "Former Gold Coast city councillor Ryan Donald Bayldon-Lumsden was found not guilty of the murder of his abusive stepfather, ending the high-profile trial.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/former-gold-coast-councillor-found-not-guilty-of-stepfather-s-murder-20261221-p61o2x.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/bb3c62142d36b718d10f2c882ab5fb7c90d19888",
-  "publishedAt": "2026-12-21T09:01:39.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "0e37a4121e6d5013",
-  "headline": "Macquarie Capital chairman Robert Dunlop steps down after 36 years",
-  "summary": "Robert Dunlop announced his retirement as chairman of Macquarie Capital, concluding a 36-year tenure that saw the firm grow into a leading Australian investment bank.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/companies/financial-services/macquarie-capital-chairman-robert-dunlop-calls-time-after-36-years-20261221-p61nws"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.62850003006253%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_244%2C$y_8/t_crop_custom/q_86%2Cf_auto/05c07cdc769e5938c734f80305d492985d7787f0",
-  "publishedAt": "2026-12-21T09:00:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "11e3cc2eb89cd438",
-  "headline": "Pallas lenders enlist BDO and gate funds for PAG-backed restructure",
-  "summary": "Lenders to Pallas have engaged BDO and gate funds to oversee a restructuring backed by PAG, addressing repayment pressures on the luxury-real-estate-focused lender.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/property/residential/pallas-founders-call-in-bdo-and-gate-funds-for-pag-backed-restructure-20261221-p61nyq"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_46/t_crop_custom/q_86%2Cf_auto/e395702f62cfb955afa8f7a5b8203a9bfed7ee92",
-  "publishedAt": "2026-12-21T08:50:06.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "38cb8d37f44d6272",
-  "headline": "New Zealand wins first Adelaide Test as Australia fall short",
-  "summary": "New Zealand secured a historic Test victory in Adelaide, their first on Australian soil, defeating the home side in a five-day match that saw several Australian players struggle and the team collapse in the second innings.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/cricket/in-a-losing-side-one-australian-stood-head-and-shoulders-above-second-test-player-ratings-20261221-p61nzj.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.22229219143576828%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_153/t_crop_custom/q_86%2Cf_auto/6ea22161a1c18283ad52f1c6dc1ca45fc9d4cc6c",
-  "publishedAt": "2026-12-21T08:48:18.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "2410856af00bff31",
-  "headline": "Man fighting for life after alleged axe attack in Gympie",
-  "summary": "A man is in critical condition and a woman remains seriously injured after they were allegedly attacked with an axe in Gympie. Police are investigating the incident as a violent assault.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/pair-fighting-for-lives-after-alleged-axe-attack-20261221-p61o2v.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/3346f0b03e0fb0fada15f961e7d6a6c6ab77cbdd",
-  "publishedAt": "2026-12-21T08:45:15.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "d720206289fdaf90",
-  "headline": "Box Hill's rapid growth strains services, residents say",
-  "summary": "Ten years ago Box Hill was largely farmland; today it is a bustling suburb filled with families. Residents note that infrastructure and services have struggled to keep pace with the area's fast growth.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/i-live-in-the-fastest-growing-area-of-sydney-not-everything-has-caught-up-20261221-p61jmv.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.19019396551724138%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/c25f2e7080614bf8d289ed06a46cdafe29ffc56a",
-  "publishedAt": "2026-12-21T08:30:00.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "c03ab5b67c1ba022",
-  "headline": "Woman charged in hit-and-run claims persistent family violence",
-  "summary": "A woman accused of repeatedly running over a man, leaving him in a coma, told the court the assaults occurred amid ongoing family violence, prompting a charge of persistent domestic abuse.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:51:14.000Z",
-  "createdAt": "2026-12-21T17:17:34.885Z"
- },
- {
-  "id": "13baecc866d515ef",
-  "headline": "Police hunt man after 3D-printed gun fired in Melbourne CBD",
-  "summary": "Melbourne police are searching for a suspect after two individuals were seen discharging a 3D-printed firearm in the central business district. The incident has prompted a citywide alert and heightened concerns about untraceable weapons in public spaces.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/hunt-for-melbourne-gunman-after-shot-fired-in-cbd-20261221-p61o2k.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/e4d83104a148d96235a53c2cacc6d62f759a6954",
-  "publishedAt": "2026-12-21T07:43:47.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "c00feba5aba60073",
-  "headline": "Swans players consider defamation action over Pullman Hotel scandal",
-  "summary": "Sydney Swans duo Harry Heeney and Tom Warner have notified two former exotic dancers and their lawyers that they may pursue defamation claims. The notice follows the dancers' involvement in the Pullman Hotel controversy that has attracted extensive media coverage.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/victoria/swans-heeney-and-warner-move-to-sue-strippers-and-their-lawyers-20261221-p61o21.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/sydney-swans-players-heeney-warner-move-towards-defamation-claim/107525888"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3614%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_184%2C$y_0/t_crop_custom/q_86%2Cf_auto/d1eec6505fb7a197f4b578cb084e795cd8a124de",
-  "publishedAt": "2026-12-21T07:43:39.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "0b6393bd685bffe9",
-  "headline": "US Treasury yields flat ahead of holiday week and inflation data",
-  "summary": "U.S. Treasury yields were largely unchanged on Monday as investors prepared for a shortened trading week and awaited a key inflation reading. The stability in yields reflects market caution ahead of the upcoming data release.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:40:59.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "a245a94fc9a84e44",
-  "headline": "AI video analytics trial launched to detect crime in real time",
-  "summary": "Police have begun testing an artificial-intelligence video analytics platform that can identify criminal activity as it happens, sparking debate over its effectiveness and concerns about potential Big Brother-style surveillance.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/wa-police-hail-trial-of-ai-surveillance-system-scarborough/107525208"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:36:19.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "2a2a7794a904c0d7",
-  "headline": "Start-up published cyber-defence guide before Binance hack",
-  "summary": "A little-known start-up released advice on strengthening corporate cyber defences weeks before hackers stole billions from crypto exchange Binance, highlighting gaps in security practices.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/business/markets/the-mystery-company-behind-a-record-9-7b-heist-20261221-p61nuc.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_69/t_crop_custom/q_86%2Cf_auto/853b07dc6689844c1ea946e60aef2da5feb7ee43",
-  "publishedAt": "2026-12-21T07:35:00.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "b1f48e09bd9bfd7f",
-  "headline": "Woolworths cyber attack forces remote South Australians to travel for groceries",
-  "summary": "Following a cyber attack on Woolworths, residents in far-north South Australia are making six-hour round trips to buy food as stock levels at the Roxby Downs store fluctuate.",
-  "category": "business",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:30:25.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "75edc79c0c17bc73",
-  "headline": "Full funding proposed to curb public school enrolment decline",
-  "summary": "Policy advisers say providing full funding to public schools could help retain students, as private campuses continue to receive the majority of taxpayer support.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/full-funding-could-stop-school-exodus-20261221-p61nwp.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3363%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7cffa866b84ea3dfc1f28321281f22df586473f4",
-  "publishedAt": "2026-12-21T07:30:00.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "d9044e17b234591e",
-  "headline": "Pro Medicus founders sell $338 million of shares after strong week",
-  "summary": "Founders of health-tech firm Pro Medicus disposed of shares worth $338 million, with the stock closing up 13 percent at $281.67 after a bumper trading week.",
-  "category": "markets",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/street-talk/pro-medicus-founders-sell-338m-in-shares-after-bumper-week-20261221-p61o2c"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4795%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_253%2C$y_0/t_crop_custom/q_86%2Cf_auto/4b009890d62bbfe468ccdccb15c76438a7b5f8e3839d55a02589e82520b9e967",
-  "publishedAt": "2026-12-21T07:28:48.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "e5d5cee8638cd779",
-  "headline": "Pre-Christmas heatwave hits Victoria and South Australia",
-  "summary": "A heatwave sweeping across the southern states has forced Melbourne to brace for its warmest night in eight years, with temperatures soaring across Victoria and South Australia ahead of the Christmas period.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/a-pre-christmas-heatwave-sweeps-across-parts-of-australia-s-south-20261221-p61o2f.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/12c46eea876605067e4e3941de4afa00301a29e4",
-  "publishedAt": "2026-12-21T07:23:41.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "9151b74ae0dee202",
-  "headline": "2026 defined by war in Iran, elections and global upheavals",
-  "summary": "A review of 2026 highlights key geopolitical moments including the war in Iran, major electoral outcomes and other worldwide disruptions that shaped the year.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:22:50.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "b4a5f49aeaf0c5bb",
-  "headline": "Imperial Brands receives fourth takeover offer from Altria and Japan Tobacco",
-  "summary": "Altria and Japan Tobacco have submitted a cash offer of £38.50 per share for Imperial Brands, improving on their previous £38 bid and marking the fourth proposal for the tobacco group.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F798adddc-1f45-4c68-9b99-1d784126280b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-21T07:21:44.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "7d1bb7e8d6781d0b",
-  "headline": "Christmas hazards that send Australians to hospital each year",
-  "summary": "Common festive injuries include cuts from Christmas trees, falls while decorating, and other seasonal risks that regularly result in hospital admissions across Australia.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/the-unexpected-christmas-hazards-landing-australians-in-hospital/13hcupci1"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/107c4a2/2147483647/strip/false/crop/8192x3764+0+322/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa8%2F6c%2F7bff793c405da369fa23b0abf656%2Fgettyimages-2153792576.jpg",
-  "publishedAt": "2026-12-21T07:19:17.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "78c34c7d60b3d41b",
-  "headline": "Victoria sees historic coalition victory in state election",
-  "summary": "Premier Jess Wilson addressed supporters after the coalition secured an unprecedented win, forming a new parliament amid protests and a backdrop of heightened political tension.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/victoria-witnesses-day-of-firsts-as-coalition-dons-victory-crown-20261221-p61nzu"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.3238%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/ce91ad7f242fac797e7e7efe77249545cdaf74575e9aab1dddeb6500603fbf21",
-  "publishedAt": "2026-12-21T07:14:25.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "4788cfe2999e26e4",
-  "headline": "Protesters rally against K'gari name change to Fraser Island",
-  "summary": "Traditional owners plan to launch a parliamentary petition demanding the release of results from the state government’s public consultation on reverting the island’s name from K'gari back to Fraser Island.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/protest-over-kgari-fraser-island-name-change-proposal/107523912"
-   }
-  ],
-  "publishedAt": "2026-12-21T07:13:40.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "cbc2e6b104a5a9d7",
-  "headline": "Harry Grant signs $6m deal to join Gold Coast Titans",
-  "summary": "Former Melbourne Storm hooker Harry Grant confirmed his exit from the Storm and agreed to a $6 million contract with the Gold Coast Titans, becoming the biggest signing in the club’s history from 2028.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/nrl/i-m-going-for-two-reasons-harry-grant-to-join-titans-on-6-5m-deal-20261221-p61o1b.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.3310409502969678%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_106/t_crop_custom/q_86%2Cf_auto/bb0b938ab8294bace26714e753de2a983e6fe082",
-  "publishedAt": "2026-12-21T07:00:00.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "b45da9f546735bc8",
-  "headline": "Treasury and Spender clash over capital gains tax proposal",
-  "summary": "Independent MP Spender criticised the Treasury for not appreciating the risks taken by entrepreneurs, arguing that the proposed capital gains tax changes amount to a windfall for successful business owners.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/policy/economy/treasury-slams-spender-s-cgt-proposal-20261221-p61o0z"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.28025314335264667%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_269%2C$y_34/t_crop_custom/q_86%2Cf_auto/74bb24c4e636ba56e279d83dc2ddf68a2984e4c7",
-  "publishedAt": "2026-12-21T06:55:23.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "6c80560608cb0459",
-  "headline": "Australian rookie Johnny Furphy returns to NBA bench",
-  "summary": "Johnny Furphy made his first NBA appearance since February, coming off the bench for the Indiana Pacers as they defeated the Los Angeles Clippers.",
-  "category": "sport",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/nba-johnny-furphy-indiana-pacers-los-angeles-clippers/107525394"
-   }
-  ],
-  "publishedAt": "2026-12-21T06:52:58.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "69a6591ae76e4ff7",
-  "headline": "Four Seasons lead singer Frankie Valli dies at 92",
-  "summary": "Frankie Valli, famed frontman of the Four Seasons, passed away at age 92, a week after being hospitalised in Los Angeles.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/frankie-valli-four-seasons-lead-singer-dies-aged-92/prwbombdy"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/life-and-luxury/arts-and-culture/frankie-valli-sky-high-voice-of-the-four-seasons-dies-age-92-20261221-p61o1z"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/frankie-valli-lead-singer-of-the-four-seasons-dies-aged-92/107524706"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/9ecf12f/2147483647/strip/false/crop/5879x2701+0+0/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdb%2F81%2Fbdda89194e6c83581b1012a8758e%2F20261221191860766331-original.jpg",
-  "publishedAt": "2026-12-21T06:44:44.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "f332bf794f2a5caa",
-  "headline": "Man pleads not guilty to alleged antisemitic comment at netball match",
-  "summary": "Jody Scarcella, 43, appeared in court and denied charges that he made antisemitic remarks during a children’s netball match in Maroubra in May.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/nsw-court-told-witness-misheard-in-alleged-antisemitism-trial/107525122"
-   }
-  ],
-  "publishedAt": "2026-12-21T06:41:04.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "f5ef4ceb95d8a0f5",
-  "headline": "Cameron Green run out after miscommunication in Test match",
-  "summary": "Australia’s Cameron Green was run out moments before Steve Smith was bowled, following a confusing miscommunication on the field.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/cameron-green-run-out-after-horror-miscommunication-20261221-p61o26.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/9be9a6f2221c6383417903299a265a3a24e2676a",
-  "publishedAt": "2026-12-21T06:38:28.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "520059eee579f67f",
-  "headline": "Melbourne childcare centre shut after child burn and allergen incident",
-  "summary": "State regulators closed a St Kilda Road childcare centre after a child was burnt and another suffered an allergic reaction, citing serious safety breaches.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/woodlands-st-kilda-shut-down-fter-safety-breaches/107525072"
-   }
-  ],
-  "publishedAt": "2026-12-21T06:25:42.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "ee117784602cc937",
-  "headline": "Drones ferry heroin across Pakistan border into India's Punjab",
-  "summary": "Families in Punjab report rising child deaths as low-cost drones deliver heroin from Pakistan, prompting concerns over a new drug-smuggling route that is overwhelming local health services.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
-  "publishedAt": "2026-12-21T06:24:40.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "89a467d2cb41d8c0",
-  "headline": "Adelaide government proposes scrapping height limits in CBD",
-  "summary": "The South Australian state government has opened a public consultation on a plan to remove building-height restrictions in parts of Adelaide’s central business district, aiming to allow taller developments.",
-  "category": "property",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/adelaide-cbd-building-height-changes-proposal/107517350"
-   }
-  ],
-  "publishedAt": "2026-12-21T06:23:53.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
- },
- {
-  "id": "febcb1d10787b805",
-  "headline": "Government delays removal of cooks from apprenticeship subsidy",
-  "summary": "Following industry backlash, the federal government will postpone the planned removal of cooks from its apprenticeship subsidy programme by twelve months, keeping the support in place for the hospitality sector.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/work-and-careers/workplace/cooks-granted-reprieve-in-labor-backflip-over-apprentice-shake-up-20261221-p61ny5"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.12189226519337017%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/46f632c0a1b1e3a6f9e1c5914a0a87749136f6e2",
-  "publishedAt": "2026-12-21T06:14:00.000Z",
-  "createdAt": "2026-12-21T07:47:30.533Z"
  }
 ]
