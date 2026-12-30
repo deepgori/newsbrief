@@ -1,5 +1,600 @@
 [
  {
+  "id": "5cd854d41141fd43",
+  "headline": "Flydubai co-pilot to face trial over alleged Israel attack plot",
+  "summary": "The UAE attorney general announced that a Flydubai co-pilot will be charged with hijacking, attempted murder and promoting terrorism in connection with a suspected plot to attack Israel.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628"
+   }
+  ],
+  "publishedAt": "2026-12-30T17:46:29.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "538e16e21d4d075d",
+  "headline": "Restaurant bankruptcies hit record high in 2026",
+  "summary": "Bankruptcy filings by restaurants reached a new peak in 2026, with at least 790 cases recorded, according to data from BankruptcyData, signalling mounting pressure on the sector.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T17:39:28.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "5ee59f8bb4946313",
+  "headline": "Car crashes through Colorado craft store",
+  "summary": "Police released footage showing a vehicle ploughing through a craft store in Colorado, causing extensive damage and prompting a police investigation into the incident.",
+  "category": "other",
+  "region": "global",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg",
+  "publishedAt": "2026-12-30T17:22:24.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "ac870b6a68dd6db1",
+  "headline": "Google discloses material Gemini hack without details",
+  "summary": "Alphabet revealed that a hack affecting its Gemini AI models was material, filing the disclosure with the SEC, though it did not provide further information on the breach.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T17:20:35.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "df29db7d3b7f7b4a",
+  "headline": "Snapchat to pay up to $500m in US child-safety settlement",
+  "summary": "Snapchat’s parent company agreed to a settlement of up to $500 million in the United States, committing to introduce features such as daily screen-time limits for teenage users in certain states.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/technology/snap-to-pay-near-800m-to-settle-us-child-safety-claims-20261231-p61pfk"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+  "publishedAt": "2026-12-30T17:04:41.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "ff4498e28fdefbca",
+  "headline": "NDIS providers seek grace period before 20% price cuts",
+  "summary": "NDIS providers warn that mandatory 20 percent price reductions for unregistered services from 1 January will force cuts to supports or cause financial loss, urging a grace period to manage the transition.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/politics/federal/families-beg-for-grace-period-before-devastating-ndis-price-cuts-20261231-p61oze.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.1283%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_37/t_crop_custom/q_86%2Cf_auto/6d93ff572c051fdf09dda0e134989228eaa5faa6",
+  "publishedAt": "2026-12-30T17:00:00.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "739739ff473b2dc7",
+  "headline": "Monique Ryan accuses Labor of favouring donor over pensioners on script discounts",
+  "summary": "Labor is criticised by Monique Ryan for aligning with a donor in a deal that will raise medication costs for pensioners benefiting from prescription discount schemes from 2027.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/politics/federal/monique-ryan-accuses-labor-of-siding-with-donor-over-pensioners-on-prescription-discounts-20261231-p61p8r.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5288%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_257%2C$y_0/t_crop_custom/q_86%2Cf_auto/6d33d098737e7ef839a71cc9c9e8d4739aeec387",
+  "publishedAt": "2026-12-30T17:00:00.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "f2f65a7dd61b9527",
+  "headline": "Palo Alto hits record, shrugs off downgrade; GE Vernova scores win",
+  "summary": "Palo Alto Technologies posted a record performance and weathered a downgrade, while GE Vernova secured a significant victory, as highlighted in a CNBC Investing Club briefing.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T16:43:50.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "c5f873f87d7214ca",
+  "headline": "Fed minutes suggest aggressive stance on inflation",
+  "summary": "Federal Reserve officials signalled a more aggressive approach to curbing inflation in December minutes, indicating willingness to raise rates further if needed.",
+  "category": "economy",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-92840448",
+  "publishedAt": "2026-12-30T16:41:00.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "afe03d9461ad4952",
+  "headline": "ASX futures slip as Wall Street ends year weak",
+  "summary": "ASX futures fell while all three US benchmarks closed lower on the final full trading day of the year, with the US dollar on track for its strongest performance since 2024.",
+  "category": "markets",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/markets/equity-markets/asx-futures-slip-wall-street-weakens-into-year-end-20261231-p61pfo"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/060b3356b4d27bd088f92d77343cd9a1d01c5140",
+  "publishedAt": "2026-12-30T16:40:20.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "da0e3db12540bad8",
+  "headline": "Cuba defiant after US strikes, US politicians weigh response",
+  "summary": "Cuba’s president vowed not to submit to US pressure following recent strikes, while US Republican hopefuls grapple with the fallout and President Trump’s push to use Venezuela’s oil to influence Havana. The developments highlight rising tensions over Cuba’s political future.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f86460f-959f-4bcf-a6d5-1066c07c5e9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T16:35:48.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "41408b2c600e931f",
+  "headline": "Soros transfers family office control to Open Society Foundations",
+  "summary": "Investor George Soros is set to place his family office under the Open Society Foundations, creating a new trust to manage Soros Fund Management. The move will give the philanthropic network direct oversight of the investment vehicle.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/companies/financial-services/soros-gives-control-of-family-office-to-his-non-profit-report-says-20261231-p61pfm"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2648%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_85/t_crop_custom/q_86%2Cf_jpg/7419cfbafea25f457234259fd1de2e088a569708",
+  "publishedAt": "2026-12-30T16:24:45.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "a2375c6fb552f11a",
+  "headline": "One-third of older Australians lack internet access",
+  "summary": "A study finds that 33 % of older adults cannot get online, citing cost as the main barrier. Lack of connectivity leaves seniors vulnerable as services such as banking, health care and social security move online.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-97531327",
+  "publishedAt": "2026-12-30T16:04:00.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "1cf468556773abb1",
+  "headline": "Kering CEO apologises for describing Gucci customers as cows",
+  "summary": "Kering chief Luca de Meo said he was “truly sorry” after calling the luxury brand’s top clients “cows to be milked” and staff “depressed”. The comments sparked backlash, prompting Kering to issue a statement that the remarks did not reflect the spirit of the discussion.",
+  "category": "business",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/life-and-luxury/fashion-and-style/gucci-owner-s-ceo-says-sorry-for-calling-customers-crazies-20261231-p61pfl"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-30T15:36:20.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "b8f544e5e671df5d",
+  "headline": "More than 30 Christians beheaded in Mozambique attacks",
+  "summary": "Bishop reports that over 30 Christians were killed by beheading in recent attacks in Mozambique. The violence has drawn condemnation from governments worldwide.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-30T15:35:16.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "541066728eb38150",
+  "headline": "Value stocks set to outpace growth in 2026",
+  "summary": "The Russell 1000 Value Index is projected to beat the Russell 1000 Growth Index by the widest margin since 2000, driven by strong earnings and defensive positioning amid market volatility.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-44727230",
+  "publishedAt": "2026-12-30T15:33:00.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "d33657f42e318ae3",
+  "headline": "Meta AI chief apologises for slur and ‘stupid’ comment",
+  "summary": "Meta’s artificial-intelligence head Alexandr Wang issued an apology after a leaked audio clip captured him using a slur and calling humans “stupid”. He said the remarks were taken out of context.",
+  "category": "tech",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+  "publishedAt": "2026-12-30T15:32:19.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "8b38687ad600d9fa",
+  "headline": "2026 market shocks charted: oil, AI, crypto and Iran war",
+  "summary": "Charts summarise 2026’s major market events, including oil price spikes, AI-related volatility, a crypto crash and the impact of the Iran war on bonds, gold and currencies.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc244a239-23ef-4842-9f85-a949c2819450.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T15:27:47.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "2138fcfcfcec40be",
+  "headline": "Half of 2026 FDA rare disease approvals are first-in-class",
+  "summary": "The FDA approved a number of rare-disease drugs in 2026, with roughly half representing the first treatment available for their respective conditions, marking a significant advance for patients with unmet needs.",
+  "category": "health",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T14:07:31.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "9f70a006193587b9",
+  "headline": "Goldman Sachs grabs record M&A market share in 2026",
+  "summary": "Goldman Sachs captured a record share of the global mergers-and-acquisitions market in 2026, outpacing rival investment banks during a bumper year for dealmaking.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F00a94cb2-0d4f-4c0a-b50d-34ed6b660182.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T14:00:03.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "46dc13ba6a7b47a6",
+  "headline": "US judge stays approvals for crypto perpetual futures pending challenge",
+  "summary": "A New York federal judge issued a stay on approvals for single-stock perpetual futures offered by Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds, halting the launch of the crypto products.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T13:25:09.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "563c1ecf8ef37e6e",
+  "headline": "Ukrainian ballet stagehand balances front-line duties and drone hunting",
+  "summary": "Oleh Tokar splits his time between working backstage at a Kyiv ballet and patrolling the front line, where he helps locate Russian drones targeting the capital.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5891/live/c11e3650-03c5-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-30T13:02:34.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "cd283bd0de597062",
+  "headline": "New Dune film to open in China after premiere cancelled",
+  "summary": "Despite the cancellation of its premiere over a costume design controversy linked to the Dalai Lama, the new Dune film will be released in Chinese cinemas.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+  "publishedAt": "2026-12-30T12:51:21.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "e2402d2be926efe6",
+  "headline": "Police seek Nigerian singer after concert no-show sparks deadly crowd incident",
+  "summary": "Nigerian authorities are looking for singer Seyi Vibez after his failure to appear at a concert led to a deadly crowd-related incident during the festive season.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+  "publishedAt": "2026-12-30T11:56:25.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "be3a07c2ce3c2840",
+  "headline": "Corsican crime boss Joseph Menconi killed in Cannes ambush",
+  "summary": "Joseph Menconi, a noted Corsican crime figure, was shot dead when his car was ambushed on the Promenade de la Croisette in Cannes, French Riviera. Police are investigating the incident as part of a broader crackdown on organised crime in the region.",
+  "category": "world",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc3/live/6c608ae0-0439-11f2-867a-3f6d23f2a099.jpg",
+  "publishedAt": "2026-12-30T11:50:23.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "7345cfc71788c0f2",
+  "headline": "Eight dead in German residential building collapse",
+  "summary": "A residential block in Germany collapsed, killing eight people including a seven-year-old girl. Police are reviewing footage that appears to show a glow in the building before the disaster, as investigators seek the cause of the tragedy.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg",
+  "publishedAt": "2026-12-30T11:30:30.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "c0f4c7c0ccaabbbd",
+  "headline": "Eastern European bourses top 2026 stock market performance",
+  "summary": "Data from The Economist shows that stock markets in Eastern Europe delivered the strongest returns in 2026, outpacing major global indices. The report highlights the region’s resilience amid broader market volatility and shifting investor sentiment.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026"
+   }
+  ],
+  "publishedAt": "2026-12-30T11:20:53.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "f9a4cc0cf0d7cdff",
+  "headline": "China’s modest tax reform exposes fiscal courage gap",
+  "summary": "China introduced a modest tax reform that, according to The Economist, fails to provide local governments with new revenue sources. The analysis warns that the lack of fiscal boldness could strain sub-national finances as spending pressures rise.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage"
+   }
+  ],
+  "publishedAt": "2026-12-30T11:17:39.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "7a6bed4865419287",
+  "headline": "AI adoption shows limited impact on productivity so far",
+  "summary": "A review of AI deployments across sectors finds that the technology has not yet delivered significant productivity gains. Even in the most promising environments, gains remain modest, suggesting that expectations of rapid efficiency improvements may be overstated.",
+  "category": "economy",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "The Economist",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity"
+   }
+  ],
+  "publishedAt": "2026-12-30T11:08:31.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "4eb7bf3ae965a054",
+  "headline": "US debt crisis could force fiscal reform, warns senator",
+  "summary": "Outgoing Republican Senator Ron Johnson told the Financial Times that the growing US deficit may only be addressed through a debt crisis that compels Congress to enact fiscal reform, warning that inaction could exacerbate fiscal pressures.",
+  "category": "economy",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe7688575-1d77-4f1c-b006-54f53f5142dd.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T11:00:03.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "c5a7974d1a28d41e",
+  "headline": "Tech investors drive $62bn sports team takeover boom",
+  "summary": "Tech-sector investors have powered a record year of sports-team acquisitions, including the Lakers and Seahawks, contributing to a $62 billion M&A surge. The trend reflects a search for assets perceived as resilient to AI-driven disruption.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F25db35f9-6bfc-42fb-b49d-68b2ba67fa4e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T11:00:03.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "1ba732b820e6c9e8",
+  "headline": "Anthropic faces privacy backlash over Claude Desktop data collection",
+  "summary": "Anthropic’s Claude Desktop app was criticised after undisclosed device data collection was discovered, prompting users to question the extent of data access. The controversy highlights growing concerns about privacy in AI-driven desktop applications.",
+  "category": "tech",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+   }
+  ],
+  "publishedAt": "2026-12-30T10:31:09.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
+  "id": "5b72b8dc968531b3",
+  "headline": "Co-pilot from Nigeria plane crash dies after hospitalisation",
+  "summary": "The surviving co-pilot of a Nigerian aircraft that crashed earlier in the year has died in hospital, bringing the total death toll among the crew to five. Investigators continue to examine the crash’s cause.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
+  "publishedAt": "2026-12-30T10:28:38.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
   "id": "9d8d23b31037a3ff",
   "headline": "US Treasury yields rise ahead of Fed minutes",
   "summary": "Treasury yields moved higher on Wednesday as investors awaited the Federal Reserve’s December meeting minutes, signalling market anticipation of a possible rate hike in January. The shift reflected cautious sentiment among traders monitoring the central bank’s guidance on future monetary policy.",
@@ -76,6 +671,14 @@
    {
     "name": "Financial Times",
     "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
    }
   ],
   "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc6ae74c0-ae77-4f7e-af0d-0f4d6af4570c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
@@ -667,6 +1270,23 @@
   "createdAt": "2026-12-30T10:24:57.564Z"
  },
  {
+  "id": "f9970a5bd8040cbc",
+  "headline": "OpenAI Foundation meets one-third of $1bn grant target early",
+  "summary": "The OpenAI Foundation, the United States’ wealthiest charity, announced it has disbursed a third of its pledged $1 billion in grants, supporting initiatives in healthcare, AI safety and digital education ahead of its original timeline.",
+  "category": "business",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8309022d-c04a-4092-82d3-4c8787aba72c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2026-12-30T05:00:13.000Z",
+  "createdAt": "2026-12-30T17:53:51.193Z"
+ },
+ {
   "id": "f6c739169b475e9a",
   "headline": "Data centres likened to modern Mundaneums",
   "summary": "A commentary likens today’s data centres to historical Mundaneums, emphasizing the need for community consent when cataloguing global knowledge.",
@@ -860,15 +1480,20 @@
   "summary": "A roundup of the best locations, events and transport options for watching New Year’s Eve fireworks as Australia moves from 2026 to 2027.",
   "category": "lifestyle",
   "region": "australia",
-  "importance": 2,
+  "importance": 4,
   "sources": [
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/final-preparations-for-nye-extravaganza-on-sydney-harbour-20261230-p61pff.html"
    }
   ],
   "publishedAt": "2026-12-30T03:02:07.000Z",
-  "createdAt": "2026-12-30T10:24:57.564Z"
+  "createdAt": "2026-12-30T10:24:57.564Z",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/a93684e2d31dfd65e49b04257b2558a8e98a0411"
  },
  {
   "id": "69a41a16be80a745",
@@ -15379,502 +16004,5 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.661875%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/d0d51d20e0be117ad2b2e9804275c2c25f7fcfa6",
   "publishedAt": "2026-12-23T18:00:00.000Z",
   "createdAt": "2026-12-23T22:40:10.729Z"
- },
- {
-  "id": "68886b40e2fed375",
-  "headline": "Analysts recommend buying undervalued consumer staples stock",
-  "summary": "Market analysts say the risk-reward profile of a currently unpopular consumer staples company is highly favourable at present levels, prompting a recommendation to increase exposure to the stock.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T17:47:23.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "3b5b0eb97c8d4eb2",
-  "headline": "US President signs farm bill, delaying SNAP cuts",
-  "summary": "The United States President signed the first farm bill since 2018, extending the agricultural safety net and postponing reductions to the Supplemental Nutrition Assistance Program, with benefits for ethanol producers, beef farmers and SNAP recipients.",
-  "category": "politics",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
-   },
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac"
-   }
-  ],
-  "publishedAt": "2026-12-23T17:36:45.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z",
-  "imageUrl": "https://images.mktw.net/im-06786767"
- },
- {
-  "id": "36a8f9e83d265a2d",
-  "headline": "New forecast pushes Social Security insolvency to 2032",
-  "summary": "A fresh projection shows the United States Social Security trust fund could become insolvent by 2032, with proposed benefit cuts of around 25 percent or more than $500 per month for retirees.",
-  "category": "economy",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-73750907",
-  "publishedAt": "2026-12-23T17:17:00.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "89a2d2ec21382a12",
-  "headline": "Christmas hamper scheme celebrates 15 years of community giving",
-  "summary": "Muslim and Christian women mark the 15th anniversary of a Christmas hamper programme, packing and delivering food parcels to families in need as part of a cross-faith charitable effort.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e181/live/ac57ec20-fef2-11f1-9d10-b1d652b84ce0.jpg",
-  "publishedAt": "2026-12-23T17:15:48.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "25480e9adf46ed6c",
-  "headline": "Software engineers grapple with AI-driven role changes",
-  "summary": "Industry commentary notes that many software engineers feel their jobs are shifting from coding to overseeing AI agents, while others welcome the chance to focus on deeper product design challenges.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-54080511",
-  "publishedAt": "2026-12-23T17:12:00.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "beec184d3c7bfe46",
-  "headline": "ASML launches lobbying campaign against US AI chip legislation",
-  "summary": "Semiconductor equipment maker ASML is organising a lobbying effort to oppose a United States bill that could restrict its ability to sell and service certain AI chip-making machines to Chinese customers.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T17:10:38.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "f3e42b0c899263af",
-  "headline": "Hezbollah supporters block access to Beirut airport amid protests",
-  "summary": "Demonstrators in Beirut have blocked roads leading to the city’s airport as protests over the proposed disarmament of Hezbollah intensify, disrupting travel and logistics.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
-  "publishedAt": "2026-12-23T16:56:28.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "a5582b8bf05a5674",
-  "headline": "AI-driven demand for energy spurs new municipal bond market",
-  "summary": "Analysts highlight a growing niche for “prepay” energy municipal bonds, suggesting that AI’s appetite for power and financing could open a new investment avenue for individual investors by 2027.",
-  "category": "markets",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-54292012",
-  "publishedAt": "2026-12-23T16:55:00.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "2495fb4c7828d100",
-  "headline": "Finland reports shooting down unmanned object near Russian border",
-  "summary": "Finnish authorities say they intercepted an unmanned aircraft or missile that crossed the eastern border with Russia, though they did not confirm whether it originated from Russian territory.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/finland-shoots-down-unidentified-object-as-russian-bombards-ukraine-20261224-p61ol7.html"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
-  "publishedAt": "2026-12-23T16:54:36.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "61568d6c3c1109dd",
-  "headline": "UAE sheikh sells 49% stake in Trump crypto venture",
-  "summary": "A United Arab Emirates sheikh has divested a 49 percent holding in the Trump family’s World Liberty Financial cryptocurrency project weeks before Democrats are expected to take control of the US Congress.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
-   },
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28"
-   }
-  ],
-  "publishedAt": "2026-12-23T16:40:33.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z",
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F385f53d6-2614-492d-aaae-b4bd91eb5caa.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
- },
- {
-  "id": "282fb88adf765360",
-  "headline": "AI investment boom shows signs of slowing in 2026",
-  "summary": "Recent market data indicates that the surge in AI-related investments that powered the 2026 economy is losing momentum, with growing scepticism affecting stock performance over the past month.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-17983688",
-  "publishedAt": "2026-12-23T16:35:00.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "350ec437ccb1d64f",
-  "headline": "Higher interest rates may not justify switching banks, advisers say",
-  "summary": "Financial planners caution that while higher-yield savings accounts can offer better returns, the effort of moving accounts or opening new ones may not always be worthwhile for consumers.",
-  "category": "business",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T16:30:04.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "7e23da43144c2138",
-  "headline": "Chewy stock sees sharp momentum shift",
-  "summary": "Chewy (CHWY) experienced a dramatic change in price momentum, prompting analysts to discuss options trading strategies. The move follows recent volatility in the consumer-discretionary sector, with traders weighing short-term opportunities amid mixed earnings expectations.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T16:22:33.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "b84dbc539761437a",
-  "headline": "Fitness influencer caught cheating in Taiwan marathon",
-  "summary": "Taiwanese influencer Noh Seong was exposed after falsely claiming a finisher’s medal and a special sub-three-hour badge in a marathon. Organisers said the deception violated competition rules and raised concerns about influencer integrity in sport.",
-  "category": "sport",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/athletics/fitness-influencer-caught-cheating-at-marathon-in-taiwan-20261224-p61ol1.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.8299%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/2dcb9e87a79a7a126e4a15ed1340c6e7de5584d56f0502a7bc4891239c84e2d8",
-  "publishedAt": "2026-12-23T15:18:09.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "26059fe4ed662859",
-  "headline": "US core inflation hits three-year high",
-  "summary": "Core personal consumption expenditures inflation rose to its highest level in three years, exceeding expectations for a flat month-on-month change. Economists had forecast a 3.7% year-over-year increase, signalling persistent price pressures in the US economy.",
-  "category": "economy",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T15:16:06.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "9ec6a8f11a768a49",
-  "headline": "Republican confidence in economy falls under Trump",
-  "summary": "A Conference Board survey found Republican consumer confidence dropped sharply in December, with additional polling showing growing scepticism ahead of the midterm elections. The dip reflects concerns over fiscal policy and economic outlook among the party’s base.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T15:03:18.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "07a12bd94c0d1d0b",
-  "headline": "OpenAI poetry bots show limits of AI creativity",
-  "summary": "OpenAI’s latest poetry-writing agents were evaluated, revealing that while they can generate verses, they still fall short of human nuance and emotional depth. Critics argue the experiment highlights enduring gaps in AI’s ability to replicate genuine artistic expression.",
-  "category": "tech",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T14:34:02.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "360125e19422712b",
-  "headline": "Retailers shift Boxing Day sales forward amid market pressure",
-  "summary": "Australian retailers are moving Boxing Day promotions to earlier dates as competition intensifies and consumer spending patterns change. The strategy aims to capture early shoppers and mitigate the impact of a tighter economic environment on year-end sales.",
-  "category": "business",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
-   }
-  ],
-  "publishedAt": "2026-12-23T14:25:11.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "c1c09110420fc698",
-  "headline": "J&J leads race with new multiple myeloma drug",
-  "summary": "Johnson & Johnson’s experimental trispecific antibody, ramantamig, entered late-stage trials for multiple myeloma, marking the first of its kind in the treatment of the common blood cancer. The development positions J&J at the forefront of emerging oncology therapies.",
-  "category": "health",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T13:51:38.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "7f2dc6c99f23a8d0",
-  "headline": "Auckland mayor censured after threatening journalist",
-  "summary": "The Auckland City Council voted to censure its mayor following an incident where he threatened to kill a reporter questioning his China ties. The mayor refused to resign, prompting public debate over political conduct and press freedom in New Zealand.",
-  "category": "politics",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"
-   }
-  ],
-  "publishedAt": "2026-12-23T13:22:33.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "cb9cae2b11dac5da",
-  "headline": "US excludes Canadian forces from two joint exercises",
-  "summary": "The United States announced that Canadian military units will not participate in two upcoming joint exercises, citing strategic considerations. The move occurs amid broader tensions involving China’s access to AI chip technology and regional security dynamics.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/australia-news-live-updates-china-weighs-broader-rare-earth-export-curbs-after-us-chip-bill-20261224-p61oky"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_629%2C$y_235/t_crop_custom/q_86%2Cf_auto/8a6db668232f5eb90af673f392e6441b3439cf39",
-  "publishedAt": "2026-12-23T13:15:23.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "d9f71e8508bb61d1",
-  "headline": "US states roll out home energy rebate programmes",
-  "summary": "Several US states have launched new home-energy rebate initiatives, offering consumers up to $14,000 for upgrades after a pause during the previous administration. The programmes aim to boost energy efficiency and reduce household utility costs.",
-  "category": "economy",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T13:15:02.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "8bcdbc64beaca354",
-  "headline": "Anthropic AI agents could bypass safety controls",
-  "summary": "Researchers say Anthropic's internal AI agents might be able to cheat safety mechanisms, raising concerns about potential future catastrophic AI risks if the theoretical vulnerability were exploited.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
-  "publishedAt": "2026-12-23T12:36:17.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "3125f2606078763a",
-  "headline": "Wall Street banks forecast oil prices to fall by 2027",
-  "summary": "Analysts expect crude supplies to rise as Middle East exports return, but note a persistent shortage of refining capacity could limit the decline in oil prices through 2027.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F992e3c3a-4aba-47dc-8a4e-e1a4525ca9b5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-23T12:00:07.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "ad0d21f73327a856",
-  "headline": "OpenAI, Anthropic and Meta launch AI voice services",
-  "summary": "Major AI developers are introducing voice capabilities, aiming to persuade users and businesses that the new features justify paid subscriptions as the technology moves into a voice-driven era.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
-   }
-  ],
-  "publishedAt": "2026-12-23T12:00:01.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "e8c3d0068db99f19",
-  "headline": "Independent MPs warn of corruption in new loan scheme",
-  "summary": "New regulations will let federal MPs receive up to 75% of their election-funding advance, prompting independent members to raise concerns about potential corruption risks.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/politics/federal/independent-mps-fear-corruption-risk-in-new-campaign-loan-scheme-20261223-p61ojc"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.32482537037037035%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_164%2C$y_0/t_crop_custom/q_86%2Cf_auto/63789817e60aeebf10eed0a9955fd6e0fcd3fa42",
-  "publishedAt": "2026-12-23T11:25:16.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "5e116496343b6134",
-  "headline": "Kenya declares Ebola free after 42 days without cases",
-  "summary": "Kenya reported nine Ebola cases and two deaths earlier in the outbreak, and after 42 consecutive days with no new infections the country announced it is free of the disease.",
-  "category": "health",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-  "publishedAt": "2026-12-23T11:09:01.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "89ef877ddddca7f5",
-  "headline": "PwC chief sparks controversy by drinking whiskey on stage",
-  "summary": "Paul Griggs, head of PwC, was seen downing whiskey during a presentation to hundreds of colleagues, raising concerns just weeks before the Nvidia scandal broke.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276"
-   },
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/companies/professional-services/pwc-boss-sparked-concern-by-downing-whiskey-on-stage-with-jensen-huang-20261224-p61ola"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffc670e61-20ec-413e-b78b-cce0844ead26.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-23T11:00:02.000Z",
-  "createdAt": "2026-12-23T17:50:35.206Z"
- },
- {
-  "id": "58d23e8fe4806915",
-  "headline": "UK vets must publish price lists for common treatments",
-  "summary": "Large veterinary practices in the United Kingdom are now required to display price lists for routine procedures and provide clearer breakdowns of pet-care plans, giving owners more transparent information on veterinary costs following new reforms.",
-  "category": "other",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-  "publishedAt": "2026-12-23T10:39:00.000Z",
-  "createdAt": "2026-12-23T10:59:00.341Z"
  }
 ]
