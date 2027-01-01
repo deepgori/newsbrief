@@ -1,5 +1,488 @@
 [
  {
+  "id": "5d9f8bbe7755cc0d",
+  "headline": "Two tropical systems near Queensland may become cyclones",
+  "summary": "Forecasters say Cape York in Far North Queensland is flanked by two tropical systems that could develop into cyclones by Monday, prompting weekend storm warnings for the region.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636"
+   }
+  ],
+  "publishedAt": "2027-01-01T21:33:22.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "e9b0631b0de1cc58",
+  "headline": "Canberra Symphony launches Future Pathways music program",
+  "summary": "The Canberra Symphony Orchestra’s Future Pathways Program offers students mentorship from professional musicians to develop technical and performance skills, linking generations through music.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944"
+   }
+  ],
+  "publishedAt": "2027-01-01T21:24:11.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "f36275a0d191b79f",
+  "headline": "Rose Bowl postponed after heavy rain in California",
+  "summary": "The historic college football Rose Bowl has been delayed for the first time in its history due to torrential rain, forcing organisers to reschedule the game.",
+  "category": "sport",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014"
+   }
+  ],
+  "publishedAt": "2027-01-01T21:23:30.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "821c3c11e6da5e8a",
+  "headline": "Brawl erupts in Missouri-Baylor college football game",
+  "summary": "An all-in brawl broke out between Missouri and Baylor players during their matchup, resulting in four athletes being ejected from the contest.",
+  "category": "sport",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/ugly-scenes-in-college-football-game-20270102-p61ppq.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/3feeac619ae8c53dcac6dd4130b18a9488d961c1",
+  "publishedAt": "2027-01-01T21:17:33.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "ce37cb3328ae8225",
+  "headline": "Army defeats Navy in Sydney Hobart Oggin Cup race",
+  "summary": "In the Oggin Cup, a subsidiary race within the Sydney Hobart event, the Australian Army team beat the Navy to claim victory.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094"
+   }
+  ],
+  "publishedAt": "2027-01-01T21:15:33.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "941ffc1a80a5bed0",
+  "headline": "Leeds scores early double to climb Premier League table",
+  "summary": "Leeds United continued their surge with two quick goals against Everton, further boosting their position in the Premier League standings.",
+  "category": "sport",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/soccer/leeds-surge-continues-with-two-early-goals-20270102-p61ppo.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/88ceda760ce57971b62fe607757615970a187a92",
+  "publishedAt": "2027-01-01T21:01:06.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "c223625e6e7639bc",
+  "headline": "Birregurra’s sole police officer balances law and community",
+  "summary": "Joshua Goonan serves as the only police officer in the small Victorian town of Birregurra, juggling enforcement duties with community relationships.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890"
+   }
+  ],
+  "publishedAt": "2027-01-01T21:00:27.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "388854605ac68782",
+  "headline": "Brisbane Heat’s Tim Robinson makes spectacular one-handed catch",
+  "summary": "In a BBL match against the Hobart Hurricanes, Brisbane Heat star Tim Robinson pulled off a freakish one-handed catch to help his team secure victory.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/heat-star-takes-freakish-one-handed-catch-20270102-p61ppl.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/73c7bc1ebb50841caf265569d56e59ca0541c128",
+  "publishedAt": "2027-01-01T20:57:34.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "dcd3f002b671a2b3",
+  "headline": "UK pulls embassy staff from Iran amid heightened tensions",
+  "summary": "The United Kingdom has withdrawn its embassy personnel from Iran, while US President Donald Trump says no imminent strike is planned, as diplomatic strains rise between the nations.",
+  "category": "politics",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+  "publishedAt": "2027-01-01T20:52:08.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "b49d73332baef6bb",
+  "headline": "Man assaulted and car stolen in Merrylands, Sydney",
+  "summary": "A group fled the scene after assaulting a man and stealing his vehicle in the western Sydney suburb of Merrylands.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/man-assaulted-car-stolen-in-sydney-s-west-20270102-p61ppk.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/cbc29b430cb62e2f09d81590056e65b4e8abee36",
+  "publishedAt": "2027-01-01T20:49:48.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "20043b35f82aded3",
+  "headline": "Georgian folk music finds home in Melbourne pub",
+  "summary": "Every Tuesday, a working-class Melbourne pub hosts a Georgian folk night, offering locals a chance to escape daily chaos through European rhythms and harmonies. The weekly event has built a small community of music lovers around the venue.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052"
+   }
+  ],
+  "publishedAt": "2027-01-01T18:30:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "cb6151f957006edc",
+  "headline": "Milo becomes a household name across South-East Asia",
+  "summary": "The Australian chocolate-malt drink Milo has grown into a staple in many South-East Asian markets, turning a national favourite into a regional icon and boosting the brand's overseas profile.",
+  "category": "business",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"
+   }
+  ],
+  "publishedAt": "2027-01-01T18:30:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "e0ae7efcbaa0acae",
+  "headline": "2027 theatre season promises big shows and new works",
+  "summary": "Australian theatres gear up for a bumper 2027, mixing beloved classics with exciting new productions, offering audiences a rich lineup of performances across the country.",
+  "category": "entertainment",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/theatre/there-s-a-bear-in-there-and-a-horse-as-well-let-the-year-s-best-shows-begin-20270102-p61og3.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/adc7983632f413d11a83d77be54a188222e8812e59a551654cc0de7b9eb8167d",
+  "publishedAt": "2027-01-01T18:30:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "7e1d880a670d36cf",
+  "headline": "Zaachariaha Fielding juggles art, music and touring",
+  "summary": "Pitjantjatjara/Yankunytjatjara artist Zaachariaha Fielding talks about balancing his latest art exhibition, a national tour and a new album, describing his creative life as a constant multitask.",
+  "category": "entertainment",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/music/it-s-like-a-kinder-surprise-zaachariaha-fielding-on-his-life-in-art-and-music-20270102-p61okz.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.21379893746641787%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/3f444f21da5d998b8d0430f8ac69a8339cc364fd",
+  "publishedAt": "2027-01-01T18:30:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "3e52a0ba91f1b9a0",
+  "headline": "2027 music calendar highlights top tours and album releases",
+  "summary": "The coming year promises a packed schedule for music fans, with major tours from global acts like BTS and new album releases from artists such as Zach Bryan set to dominate the Australian scene.",
+  "category": "entertainment",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/culture/music/music-in-2027-the-tours-and-albums-we-re-most-looking-forward-to-20270102-p61oza.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.45797653255135506%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_37/t_crop_custom/q_86%2Cf_auto/5da87fbae01556b884eaccbc6f7a7665542e9945",
+  "publishedAt": "2027-01-01T18:30:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "a23d66ed90d068f7",
+  "headline": "Victorian coastal house values fall up to $1 million from peak",
+  "summary": "Property data shows house prices in several popular Victorian beach towns have dropped by 30 percent or more, with some values falling as much as $1 million from their recent peaks.",
+  "category": "property",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/property/news/the-victorian-coastal-towns-where-house-values-dropped-1m-from-their-peak-20270102-p61h3x.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.30257142857142855%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/dc7fd87932a0e0a16c40ee434702d552139c990a",
+  "publishedAt": "2027-01-01T18:15:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "96cb31365670f61f",
+  "headline": "Six stocks look cheap after tax-loss selling",
+  "summary": "Analysts highlight six companies whose shares have been pressured by tax-loss selling, presenting potential buying opportunities for investors seeking quality stocks at discounted prices.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-09217129",
+  "publishedAt": "2027-01-01T18:04:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "84b6b817146b4538",
+  "headline": "OpenAI problem solved after three-day challenge",
+  "summary": "A writer recounts spending 3,000 hours tackling a problem that OpenAI claimed to have solved in three, underscoring the rapid advances in AI's mathematical capabilities.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/workplace/this-is-humbling-i-spent-3000-hours-trying-to-solve-a-problem-openai-says-it-solved-in-three-20270102-p61ixp.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/beca68077da89d1ed01ab7889ef8f76e955cb13828de5c094888f5792bf1d861",
+  "publishedAt": "2027-01-01T18:03:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "6157fd49ae3e3b79",
+  "headline": "Super death tax limits recontribution for high-wealth couples",
+  "summary": "Non-concessional contribution caps mean couples with $5 million in superannuation cannot easily use a recontribution strategy to avoid the 17 percent tax paid by adult children, raising concerns about the effectiveness of the so-called “death tax”.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/wealth/personal-finance/are-we-too-wealthy-to-dodge-super-s-death-tax-20270102-p61m97"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.6622%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/aafd80ff952f900456dd57417490eb0f491fed25",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "8eee7f52ed180c54",
+  "headline": "Secret council deal threatens public access at Culburra Beach",
+  "summary": "A century-old legal assumption that streets in the NSW beach town of Culburra were public is being challenged after a confidential council agreement could convert beloved beach access ways into private lots, sparking a land-use dispute.",
+  "category": "property",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/property/residential/century-old-legal-blunder-sparks-land-war-in-idyllic-nsw-beach-town-20270102-p61p2r"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.17861359419800976%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_110/t_crop_custom/q_86%2Cf_auto/a9678b4e162546ca673818576384949d9f38ea38",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "143120dc7b97923c",
+  "headline": "Australians increasingly source furniture from China",
+  "summary": "More Australians are travelling to China to purchase cheap, customisable home furnishings, prompting questions about cost savings versus potential drawbacks of sourcing furniture from overseas.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080"
+   }
+  ],
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "2c523afa74332aa8",
+  "headline": "China’s $2.3 trillion “sheconomy” targets women’s spending",
+  "summary": "Businesses across China are tapping a lucrative market focused on women’s consumption, contributing to a $2.3 trillion sector that capitalises on female-focused products and experiences.",
+  "category": "business",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/the-economy/the-2-3-trillion-sheconomy-powering-china-20270102-p61i9v.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.24408346451652993%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_297%2C$y_131/t_crop_custom/q_86%2Cf_auto/bd3514e0659c63521cf1ad3f375a06275e1880ee",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "dcdaf11b80ed40ec",
+  "headline": "Australian miners shift focus to new commodity bet",
+  "summary": "Following a year of speculation, Australian mining companies are placing their next major investment on a commodity that has emerged as a potential growth driver beyond traditional iron-ore markets.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/companies/beyond-the-iron-age-australia-s-miners-place-their-next-big-bet-20270102-p61nhp.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.4413%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/32f7eab6d1c3584e15a844e972089dd721ab2c29",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "b44de7fab330c79b",
+  "headline": "Rinehart and Trump argue war, not AI, as 2027 investment theme",
+  "summary": "Commentary links billionaire Gina Rinehart’s mining interests and former US President Donald Trump’s stance to a view that defence-related assets, rather than artificial-intelligence ventures, will deliver stronger returns this year.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/business/companies/gina-rinehart-and-trump-show-why-we-should-bet-on-war-not-ai-in-2027-20270102-p61p6i.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3332%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_231%2C$y_81/t_crop_custom/q_86%2Cf_auto/2ed961943af005ae33e578c9605deb571a0cab2f",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "150df66f7eeaa1bc",
+  "headline": "Record mental-health presentations leave complex needs unmet",
+  "summary": "Australia sees a surge in presentations for anxiety and depression, yet services for people with complex mental-illness remain insufficient, highlighting a gap in the health system.",
+  "category": "health",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846"
+   }
+  ],
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "741334229920a574",
+  "headline": "Melbourne restaurants and cafés close as wallets tighten",
+  "summary": "A wave of closures hits Melbourne’s CBD dining scene, with many establishments shutting down amid reduced consumer spending and higher operating costs.",
+  "category": "business",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/too-many-tables-tighter-wallets-restaurants-and-cafes-close-across-melbourne-20270102-p616ar.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.18414188836724046%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_84/t_crop_custom/q_86%2Cf_auto/c22026524c0fbb4ee5a9525abafcc3233135e9fd",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "f1206fd06efd82cf",
+  "headline": "Melbourne families feel worse off despite wage growth since 1996",
+  "summary": "Although average wages have nearly tripled since 1996, most Victorians say their standard of living has declined, reflecting concerns over cost of living and economic pressures.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/victoria/then-versus-now-how-life-has-changed-for-melbourne-families-over-three-decades-20270102-p61ki5.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.7012%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_894%2C$y_161/t_crop_custom/q_86%2Cf_auto/2f1fd9eb0cc050cdbcaaa324f43f667af89793ae",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
+  "id": "53da82626d8c0299",
+  "headline": "US strikes Cuban shipyard, prepares possible second attack",
+  "summary": "US forces destroyed a Cuban military shipyard in Havana, and intelligence reports indicate planning for a potential second strike as tensions over the island’s defensive drone programme rise.",
+  "category": "world",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko"
+   },
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/politics/federal/cuba-depending-on-china-for-drone-systems-us-intelligence-says-20270102-p61pp9"
+   },
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+  "publishedAt": "2027-01-01T16:02:08.000Z",
+  "createdAt": "2027-01-01T22:06:58.080Z"
+ },
+ {
   "id": "a28560be585b62fc",
   "headline": "Taiwan urges peace after Xi calls for reunification",
   "summary": "Taiwan's president appealed for maintaining the status quo following Chinese President Xi Jinping's New Year address urging peaceful reunification and urging Taiwanese people to join the cause.",
@@ -47,6 +530,10 @@
    {
     "name": "ABC News",
     "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/gaza-reports-deadliest-day-of-israeli-strikes-since-eisenkot-took-office/fp8h349mp"
    }
   ],
   "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
@@ -388,7 +875,7 @@
   "summary": "Australian tennis star Alex de Minaur will start his 2027 season at the Brisbane International, facing Argentina’s Thiago Agustín Tirante in the opening round. The match marks the first of his revamped Australian Open campaign.",
   "category": "sport",
   "region": "australia",
-  "importance": 3,
+  "importance": 5,
   "sources": [
    {
     "name": "ABC News",
@@ -518,23 +1005,6 @@
   ],
   "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/cea218234b64a9035cbfa3ca05199f3da277bce2",
   "publishedAt": "2027-01-01T07:21:53.000Z",
-  "createdAt": "2027-01-01T07:28:51.285Z"
- },
- {
-  "id": "020714d1736d2f13",
-  "headline": "United Cup: Putintseva beats Vekic to keep team alive",
-  "summary": "Yulia Putintseva secured a straight-set win over Donna Vekić in the United Cup, keeping her team in contention after a strong performance against Croatia.",
-  "category": "sport",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/tennis/united-cup-highlights-donna-vekic-cro-v-yulia-putintseva-kaz-20270101-p61pof.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/939780fa8a37e6d389de71e1ca99b7078ffab4e1",
-  "publishedAt": "2027-01-01T07:01:11.000Z",
   "createdAt": "2027-01-01T07:28:51.285Z"
  },
  {
@@ -690,19 +1160,19 @@
   "createdAt": "2027-01-01T07:28:51.285Z"
  },
  {
-  "id": "c150afa839dce913",
-  "headline": "United Cup: Prižmić beats Shevchenko to keep team alive",
-  "summary": "In United Cup action, Croatia’s Dino Prižmić defeated Kazakhstan’s Alexander Shevchenko, securing a vital point for his side and keeping their team in contention for the tournament’s next stage.",
+  "id": "020714d1736d2f13",
+  "headline": "United Cup: Putintseva beats Vekic to keep team alive",
+  "summary": "Yulia Putintseva secured a straight-set win over Donna Vekić in the United Cup, keeping her team in contention after a strong performance against Croatia.",
   "category": "sport",
-  "region": "australia",
+  "region": "global",
   "importance": 4,
   "sources": [
    {
     "name": "SMH",
-    "url": "https://www.smh.com.au/sport/tennis/united-cup-highlights-dino-prizmic-cro-v-alexander-shevchenko-kaz-20270101-p61po3.html"
+    "url": "https://www.smh.com.au/sport/tennis/united-cup-highlights-donna-vekic-cro-v-yulia-putintseva-kaz-20270101-p61pof.html"
    }
   ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/d4e78b6e0aa5a3f39b87613afc13f3fa91ed7767",
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/939780fa8a37e6d389de71e1ca99b7078ffab4e1",
   "publishedAt": "2027-01-01T05:26:24.000Z",
   "createdAt": "2027-01-01T07:28:51.285Z"
  },
@@ -15728,535 +16198,5 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.132375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/2adfc26d1c1184b16635b14ef51024f7e9a11a50",
   "publishedAt": "2026-12-25T22:30:00.000Z",
   "createdAt": "2026-12-26T01:48:28.976Z"
- },
- {
-  "id": "1e718ae8c94e1935",
-  "headline": "NAB chief Andrew Irvine faces pressure amid softening economy",
-  "summary": "National Australia Bank CEO Andrew Irvine is under scrutiny as staff morale falls, investors demand higher profits and the Australian economy shows signs of weakening. Analysts question whether Irvine can steer the bank through the challenges without a clear successor in place.",
-  "category": "business",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/companies/financial-services/no-successor-no-easy-fix-as-nab-s-andrew-irvine-bats-to-survive-20261226-p61nvh"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5129734794164325%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_295%2C$y_296/t_crop_custom/q_86%2Cf_auto/e64dcbc3d19de1d57b6f5f3ddb4a05adb00d17ce",
-  "publishedAt": "2026-12-25T22:00:00.000Z",
-  "createdAt": "2026-12-26T01:48:28.976Z"
- },
- {
-  "id": "333e49564d6c4907",
-  "headline": "Lucy, Noah and Theodore top ACT baby name list for 2026",
-  "summary": "The most popular baby names in the Australian Capital Territory for 2026 are Lucy for girls, and Noah and Theodore for boys.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756"
-   }
-  ],
-  "publishedAt": "2026-12-25T21:15:25.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "7d445f39eaab7d3e",
-  "headline": "Brisbane’s Story Bridge to close for three weeks from 27 December",
-  "summary": "In an unprecedented move, the iconic Story Bridge will be shut for three weeks, with motorists urged to use alternate routes and public transport as extensive works commence.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736"
-   }
-  ],
-  "publishedAt": "2026-12-25T21:05:11.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "c22adaa55e31d940",
-  "headline": "Bruce Willis' wife urges US dementia registry",
-  "summary": "Emma Heming Willis called for the creation of a national dementia registry in the United States, saying it would boost research into the condition that has affected her husband’s ability to speak his famous line.",
-  "category": "health",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-  "publishedAt": "2026-12-25T21:01:04.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "a6c11fb760cb0fc4",
-  "headline": "Advertising sticker slip disrupts NBL game on Boxing Day",
-  "summary": "Sydney Kings coach Brian Goorjian said the on-court advertising sticker error was unprecedented in his long NBL career, causing confusion during the Boxing Day match.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584"
-   }
-  ],
-  "publishedAt": "2026-12-25T21:00:55.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "e604339457699c62",
-  "headline": "Peter Malinauskas’ 2026 win marks end of invincibility myth",
-  "summary": "Labor premier Peter Malinauskas secured a parliamentary majority in 2026, a result that may endure for over a decade but also gave opposition parties renewed optimism.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128"
-   }
-  ],
-  "publishedAt": "2026-12-25T21:00:24.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "cde7d7e203faf564",
-  "headline": "Australians set record Boxing Day sales despite cost-of-living pressure",
-  "summary": "Millions are expected to chase Boxing Day bargains, driving a record-breaking spend across the country even as households tighten budgets amid ongoing cost-of-living pressures.",
-  "category": "economy",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/australians-budgets-boxing-day-sales-retailers-popular/sktpfhasf"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/australians-to-spend-record-amount-in-boxing-day-sales-20261226-p61osx.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/06329ff/2147483647/strip/false/crop/4925x2263+0+510/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F9b%2Fd5%2Fdc338c9b401788b402b8c259c6b9%2F20241226159431440207-original.jpg",
-  "publishedAt": "2026-12-25T20:56:25.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "41afe99c3fd26102",
-  "headline": "NSW clean-up ramps up after destructive Boxing Day winds and rain",
-  "summary": "Emergency crews and volunteers are clearing debris and repairing damage after flash flooding, high winds and heavy rain battered parts of New South Wales on Boxing Day, prompting a major statewide clean-up effort.",
-  "category": "other",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/clean-up-underway-after-wild-nsw-christmas-weather-20261226-p61osw.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/5b60204555b988707f608e8169e7a21aae08b057",
-  "publishedAt": "2026-12-25T20:56:25.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "e7eb1f823a02d826",
-  "headline": "Alice Springs cricket club fosters multicultural community",
-  "summary": "A club founded by Indian migrants in Alice Springs is helping players from diverse backgrounds find friendship and belonging through cricket.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/the-unlikely-story-behind-alice-springs-most-multicultural-cricket-club/ggiqr9ug0"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/2246611/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6d%2F75%2F7d43dfad4a92b4b25581f40f6fe9%2Fgfx-221226-multicultural-cricket-club-header.png",
-  "publishedAt": "2026-12-25T20:35:20.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "0b466b8183f014aa",
-  "headline": "Changing winds threaten Sydney to Hobart race favourites",
-  "summary": "Favoured yachts face a potential uphill battle as shifting winds could disrupt the upcoming Sydney to Hobart race, raising concerns among crews and organisers.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/sydney-to-hobart-race-problem-wild-weather-boxing-day/q3irfplou"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/sport/sailing/bell-v-beck-the-rivalry-driving-this-year-s-sydney-to-hobart-favourites-20261226-p61ok9.html"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/c7fee9c/2147483647/strip/false/crop/3000x1378+0+311/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F50%2F88%2F20997ecf4d04b3acd5f59bc4bafe%2F20261225114814648666-original.jpg",
-  "publishedAt": "2026-12-25T20:27:27.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "597db79b8c7ecf6f",
-  "headline": "Drag queen and circus performer shines on global stage",
-  "summary": "Web developer by day and drag queen by night, Oliver Smith-Wellsitz showcases his circus skills and Australian roots at an international performance in Berlin.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"
-   }
-  ],
-  "publishedAt": "2026-12-25T20:01:50.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "806f9d7116051943",
-  "headline": "South African sprint champion Clarence Munyai dies at 28",
-  "summary": "Clarence Munyai, South Africa’s national 200-metre record holder and Enhanced Games competitor, has died at the age of 28, according to his family.",
-  "category": "sport",
-  "region": "global",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544"
-   }
-  ],
-  "publishedAt": "2026-12-25T19:59:46.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "6cd96410ee321d71",
-  "headline": "One in three Australians lack confidence for flood emergencies",
-  "summary": "Red Cross research finds many Australians are unsure how to respond when severe flooding strikes, prompting calls for better public education.",
-  "category": "other",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/linda-lost-everything-in-the-2022-floods-now-shes-helping-others-prepare/8z9ebugvw"
-   }
-  ],
-  "imageUrl": "https://assets.sbs.com.au/dims4/default/a444b4d/2147483647/strip/false/crop/5616x2580+0+582/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbc%2F05%2F4f1bf19d4e28ab962d976e81a89f%2Frs5551-260901-arc-festive-jennerscorner-148-1-hpr.jpg",
-  "publishedAt": "2026-12-25T19:32:25.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "4602055eaf5409ee",
-  "headline": "South African influencer Sbahle Mpisane found dead in Johannesburg",
-  "summary": "Police say the 33-year-old fitness influencer and reality-TV personality was stabbed in Johannesburg.",
-  "category": "world",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-  "publishedAt": "2026-12-25T19:26:38.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "b5063e2a23d272a5",
-  "headline": "Sydney-made device tested overseas to clear landmines",
-  "summary": "A new Australian device designed to detect and neutralise landmines is being trialled in a foreign field, aiming to speed up clearance in over 60 affected countries.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"
-   }
-  ],
-  "publishedAt": "2026-12-25T19:00:37.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "314f572c346a57db",
-  "headline": "Fortescue taps F1 expertise to cut diesel use",
-  "summary": "Former Formula 1 specialist Twiggy Forrest joins Fortescue to apply high-performance engineering to reduce the miner’s billion-litre diesel consumption.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/environment/climate-change/we-ve-taken-all-that-dna-how-twiggy-forrest-is-using-f1-know-how-to-try-to-save-the-planet-20261226-p61lom.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.2541%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_108/t_crop_custom/q_86%2Cf_auto/f393218be1ef2a3835abe79495b5e15c46ea1932",
-  "publishedAt": "2026-12-25T19:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "b66abdb94c5a4bcb",
-  "headline": "Australia’s first NBA coach reflects on historic appointment",
-  "summary": "Adam Caporn, the first Australian-born head coach in the NBA, describes his new role as both an honour and a disappointment.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350"
-   }
-  ],
-  "publishedAt": "2026-12-25T18:59:21.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "da3d427e2198a604",
-  "headline": "Jesse Eisenberg discusses irony behind ‘The Debut’ film",
-  "summary": "The actor talks about community theatre, Oscar ambitions and the role of Julianne Moore in his new movie about an overlooked woman.",
-  "category": "entertainment",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176"
-   }
-  ],
-  "publishedAt": "2026-12-25T18:52:11.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "62524773c2dd3ec9",
-  "headline": "Housing crisis drives Australians to seek overseas property",
-  "summary": "Facing unaffordable local markets, some Australians are exploring property purchases abroad as a more viable home-ownership option.",
-  "category": "property",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
-   }
-  ],
-  "publishedAt": "2026-12-25T18:50:31.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "d1a1432306bd40d0",
-  "headline": "Half-century weed-pulling restores rare littoral rainforest",
-  "summary": "Retired lawyer Kieran Tapsell has spent 54 years clearing invasive weeds, helping the critically endangered rainforest on Stanwell Park’s headland recover.",
-  "category": "science",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742"
-   }
-  ],
-  "publishedAt": "2026-12-25T18:45:04.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "825bf4db05f23582",
-  "headline": "Can Albanese reverse Labor’s poll slump?",
-  "summary": "Analysis examines historical precedents and current polling to assess whether Prime Minister Anthony Albanese can regain voter support.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/federal/can-albanese-recover-from-this-slump-history-and-the-polls-have-an-answer-20261226-p61ncg.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/3246710069a39b063f5545c18495ec2f4d7b0cd29eaa4460f64f5c0daff67cb1",
-  "publishedAt": "2026-12-25T18:33:16.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "355177736fd5b3eb",
-  "headline": "Best and worst movies of 2026 reviewed",
-  "summary": "A critic lists the top 50 films of the year, highlighting standout horror, comedy and family releases alongside six notable disappointments.",
-  "category": "entertainment",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280"
-   }
-  ],
-  "publishedAt": "2026-12-25T18:30:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "f72acc9022653d74",
-  "headline": "Fund managers flag uranium, yen and bitcoin for 2027",
-  "summary": "Fund managers and strategists say uranium, the Japanese yen and a resurgence in bitcoin are among the hottest trades to watch in 2027, highlighting a mix of commodity, currency and crypto bets as investors look ahead to the new year.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "AFR",
-    "url": "https://www.afr.com/markets/equity-markets/the-comeback-kids-investors-hottest-trades-for-2027-20261226-p61mzh"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.8034018518518519%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_266%2C$y_200/t_crop_custom/q_86%2Cf_jpg/b139648bc1553932cc6691949efca086c25b4343",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "bc366d0cb2b59e57",
-  "headline": "New ad rules force betting firms to drop sports influencers",
-  "summary": "Australian betting platforms must end partnerships with sports influencers under fresh advertising regulations, prompting a shift in marketing strategy and raising the prospect of AI-generated influencers filling the gap.",
-  "category": "business",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/business/consumer-affairs/betting-platforms-forced-to-part-with-sportsfluencers-as-new-advertising-laws-roll-out-20261226-p61nbi.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.1767%2C$multiply_0.3720%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_54/t_crop_custom/q_86%2Cf_auto/31b2644514ab39ae78fe4dbcb0df2d3c8e4add82160a9188c7c676cefc415c9e",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "fb190c8103b9698b",
-  "headline": "Credit agencies warn of post-hack targeting risk",
-  "summary": "Credit reporting bodies caution Australians that even if banking or card details were not compromised in a hack, victims could still be targeted in the coming months, urging vigilance against identity-theft attempts.",
-  "category": "business",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/business/consumer-affairs/not-in-the-clear-the-biggest-mistake-australians-could-make-after-being-hacked-20261226-p61o5n.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.828%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_80/t_crop_custom/q_86%2Cf_auto/d5f096465d8b8ae8d6806e980c87158f72df44064f6c5782abdbe73fab615064",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "ccff0a5f8f1ed0ee",
-  "headline": "Helen Haines named most popular MP as Albanese slips",
-  "summary": "Independent MP Helen Haines was voted Australia’s most popular federal politician for 2026, while Prime Minister Anthony Albanese fell to a tie for last place in the popularity poll.",
-  "category": "politics",
-  "region": "australia",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/federal/independent-helen-haines-crowned-australia-s-most-popular-mp-as-albanese-crashes-to-equal-last-20261226-p61mjh.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5171%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_41/t_crop_custom/q_86%2Cf_auto/233cd110b012239204fff7894d91dd72e26f627b34bcbbeb2c22fba78cc36745",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "83f2ad49f7f9d200",
-  "headline": "Sydney accountant owes investors $182 million after collapse",
-  "summary": "Liquidators warn that investors who placed their savings with Sydney accountant Christopher Edwards are unlikely to recover funds, as the failed scheme left a $182 million shortfall.",
-  "category": "business",
-  "region": "australia",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/politics/nsw/wound-up-without-delay-the-sydney-accountant-who-owes-investors-182-million-20261226-p61muo.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4482539682539682%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_357%2C$y_9/t_crop_custom/q_86%2Cf_auto/9faef8bc90234321f4fcf82681eedc91378b15c8",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "85f53c0c617a8a09",
-  "headline": "Sydney’s top 10 property sales showcase resilience in downturn",
-  "summary": "Despite a broader property slowdown, Sydney’s ten highest-value sales of 2026 demonstrated that premium properties can still command strong prices, with several standout transactions highlighted.",
-  "category": "property",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/property/news/a-tough-year-for-prestige-vendors-sydney-s-top-10-sales-of-2026-20261226-p61nwl.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_1.1019771071800208%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_99/t_crop_custom/q_86%2Cf_auto/15d00ec40c8debfbb93952a533fe682e3d49cc9f",
-  "publishedAt": "2026-12-25T18:00:00.000Z",
-  "createdAt": "2026-12-25T21:40:16.699Z"
- },
- {
-  "id": "d95314069446b225",
-  "headline": "New Harry Potter TV series launches with mixed reactions",
-  "summary": "The first two episodes of the long-awaited Harry Potter television adaptation have aired, prompting a split response from fans and critics. While some praise the fresh take on the beloved franchise, others question casting choices and narrative direction. The series aims to expand the wizarding world for a new audience.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg",
-  "publishedAt": "2026-12-25T17:42:42.000Z",
-  "createdAt": "2026-12-26T07:52:03.050Z"
- },
- {
-  "id": "b851dbdc2a0419e7",
-  "headline": "Finnish president says downed object likely Russian cruise missile",
-  "summary": "Finland's president Alexander Stubb said a recent incident involving a downed object over Finnish airspace was probably a Russian cruise missile. He described the event as very serious and exceptional, but added there was no evidence it was a deliberate act against Finland at this stage.",
-  "category": "world",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/reckless-and-dangerous-shot-down-object-highly-likely-to-be-russian-missile-finland-says/fqohvrtc5"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79",
-  "publishedAt": "2026-12-25T16:27:45.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
  }
 ]
