@@ -1,5 +1,492 @@
 [
  {
+  "id": "a28560be585b62fc",
+  "headline": "Taiwan urges peace after Xi calls for reunification",
+  "summary": "Taiwan's president appealed for maintaining the status quo following Chinese President Xi Jinping's New Year address urging peaceful reunification and urging Taiwanese people to join the cause.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+   }
+  ],
+  "publishedAt": "2027-01-01T15:48:22.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "9c95dadaba5cd7fa",
+  "headline": "US House speaker Jeffries seeks pause on advanced AI models",
+  "summary": "Incoming US House speaker Hakeem Jeffries told the Financial Times that the safety of Americans and humanity should be prioritised, calling for a pause on the development of advanced artificial intelligence models.",
+  "category": "politics",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbb491a4c-47c2-458e-ae03-2f1bffc63f29.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2027-01-01T15:45:08.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "c1cbacb351d92bbf",
+  "headline": "Israeli attacks kill 14 Palestinians in Gaza",
+  "summary": "Medical sources say 14 Palestinians were killed in recent Israeli strikes in Gaza, part of near-daily attacks since Prime Minister Gadi Eisenkot took office promising to end Hamas rule.",
+  "category": "world",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+  "publishedAt": "2027-01-01T15:39:51.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "dc8b014073df82aa",
+  "headline": "Kym stages comeback to keep Swiss mixed doubles alive",
+  "summary": "Jerome Kym rallied in a crucial mixed-double match for Switzerland, overcoming an injury-hit opponent to push the tie forward in a tightly contested encounter.",
+  "category": "sport",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/tennis/kym-shocks-polish-rivals-to-push-for-crucial-match-20270102-p61pp8.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/f35925261f8882834fe972ec73529f5a0cce93f8",
+  "publishedAt": "2027-01-01T14:49:25.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "a162df66838476f5",
+  "headline": "Mortgage rates stay above 7%, dampening housing market outlook",
+  "summary": "Mortgage rates remain stuck above 7%, capping a challenging year for home buyers and suggesting 2027 may not bring the expected reset for the housing market.",
+  "category": "markets",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-00756195",
+  "publishedAt": "2027-01-01T14:48:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "447cd924beb124c2",
+  "headline": "Russians share hopes and fears for 2027 as war continues",
+  "summary": "BBC correspondent Steve Rosenberg interviewed Moscow residents about their expectations for the coming year, revealing a mix of optimism and anxiety amid the ongoing conflict.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2027-01-01T14:39:55.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "7a146fb38a88e815",
+  "headline": "Trump, Cuba and the risk of global conflict",
+  "summary": "An analysis argues that dividing the world into spheres of influence and ignoring international law could backfire on the United States and its western allies, heightening the risk of wider conflict.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa845c618-fabb-403a-a666-d6530d72556d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2027-01-01T14:19:19.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "3abc956dafbae1b2",
+  "headline": "Australian family traces Korean War POW mystery to 2027",
+  "summary": "A Christmas telegram and an unexpected letter led an Australian family to uncover a decades-long story about pilot Don Ellis, shot down in the Korean War and still listed among 43 missing Australians.",
+  "category": "world",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/asia/how-a-christmas-telegram-and-an-unexpected-letter-triggered-decades-of-pain-and-hope-for-an-australian-family-20270102-p61n1j.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/de96fd86e53769cac66dc145129192a6ef9032ec443326743fbecd612c8fb67f",
+  "publishedAt": "2027-01-01T13:01:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "1db2d6d20143855b",
+  "headline": "Caribbean holiday offers rewarding journey for travellers",
+  "summary": "Travel writers highlight the Caribbean’s diverse archipelagos and coastlines, noting that while it may be compared to the South Pacific, the region provides a uniquely magnificent experience worth the travel effort.",
+  "category": "lifestyle",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/traveller/travel-news/it-s-a-long-way-but-a-caribbean-holiday-is-worth-the-journey-20270102-p61iil.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3586183542160515%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/134c724f96109a1c4e1bfced552326a6395c428b",
+  "publishedAt": "2027-01-01T13:00:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "63a2da7d40fac0c4",
+  "headline": "One year after Swiss ski resort fire, survivors gather",
+  "summary": "Residents of Crans-Montana marked the anniversary of the deadly New Year fire that killed 41 people, with survivors and bereaved families meeting to remember and rebuild lives after the tragedy.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2027-01-01T12:16:53.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "560a7a4a7cd14e84",
+  "headline": "US states enact AI safety breach reporting laws",
+  "summary": "New legislation in New York and Illinois requires AI companies to rapidly report safety breaches, as Congress moves to tighten regulation of the industry across the United States.",
+  "category": "tech",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F30f81e8d-97de-431e-98ae-0628d564fa9c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2027-01-01T11:17:08.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "1e7eba1e45eedcae",
+  "headline": "New York RAISE Act imposes AI safety reporting on major labs",
+  "summary": "The RAISE Act, an AI safety law passed in 2025, took effect on Jan 1. Six leading AI companies, including OpenAI, Anthropic, Google, and Meta, must now follow stricter incident-reporting requirements under the new legislation.",
+  "category": "tech",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+   }
+  ],
+  "publishedAt": "2027-01-01T11:00:01.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "02969a048078841e",
+  "headline": "Tree falls on Gold Coast, injuring several people",
+  "summary": "A tree collapsed at Springbrook on the Gold Coast, striking multiple individuals. Emergency services attended the scene.",
+  "category": "other",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/multiple-people-hit-by-tree-20270101-p61poo.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/6b80725a7f0ada96bd2655630d2208c6a83bca1b",
+  "publishedAt": "2027-01-01T10:51:40.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "5aa54228fd227c52",
+  "headline": "Perth welcomes first baby of 2027 minutes after midnight",
+  "summary": "A Perth family celebrated the new year with the birth of baby Calyn, who arrived 19 minutes after midnight on 1 January 2027.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/perth-s-first-baby-of-2027-born-less-than-20-minutes-into-the-new-year-20270101-p61pp4.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/e3d4149736d60b3927f565169c12c18eb349c268",
+  "publishedAt": "2027-01-01T10:50:07.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "0c62bf826cfdfe00",
+  "headline": "WA police launch manhunt after woman killed in attack",
+  "summary": "Western Australian police are seeking a suspect after a woman was killed and another injured in an alleged attack, urging the public to assist with information.",
+  "category": "other",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/major-manhunt-after-woman-killed-another-injured-in-wa-20270101-p61pp3.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/c4c38f58761a735640ae78a5a8d800aaac7cca7d",
+  "publishedAt": "2027-01-01T10:33:17.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "18c1e57f6c112aeb",
+  "headline": "Cairns Taipans coach Adam Forde stands down after on-court outburst",
+  "summary": "Coach Adam Forde was ejected and subsequently stood down by the Cairns Taipans after a heated confrontation with referees during a loss to the New Zealand Breakers.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/basketball/nbl-coach-stood-down-after-unacceptable-meltdown-20270101-p61pp0.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/6138030ced19a586c66c9223ecc651837b85764c",
+  "publishedAt": "2027-01-01T09:52:37.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "fbc21d51379b327a",
+  "headline": "Sydney Sixers edge Melbourne Renegades in Big Bash thriller",
+  "summary": "The Sixers secured a dramatic victory over the Renegades with a final-ball wicket, clinching a win in the Big Bash League match.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/sixers-win-big-bash-thriller-with-final-ball-wicket-20270101-p61pow.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/27369fb54ed27954c6a27b62f19f913333ba1103",
+  "publishedAt": "2027-01-01T09:04:27.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "1b83b4b419aef788",
+  "headline": "PM Albanese hails Pat Cummins’ 68-minute press conference",
+  "summary": "Prime Minister Anthony Albanese praised Pat Cummins for his handling of the ball-tampering scandal, calling the 68-minute press conference “extraordinary” and his leadership “terrific”.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476"
+   },
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/cricket/pm-praises-cummins-leadership-on-the-field-and-behind-microphone-20270101-p61pnu.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.42577029629629626%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_482%2C$y_399/t_crop_custom/q_86%2Cf_auto/883ee0ee92da0c5e97aef55de1d3d0a877e28d85",
+  "publishedAt": "2027-01-01T08:50:55.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "c9177d15f7db2af2",
+  "headline": "Queensland kicks off 2027 with spectacular fireworks display",
+  "summary": "Queensland welcomed the new year with a dazzling fireworks show, marking the start of 2027 before official celebrations began.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/queensland-enters-2027-with-a-bang-20270101-p61pou.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/05f4bb1b6382b80d9a70146b9d132b4635f19cca",
+  "publishedAt": "2027-01-01T08:31:13.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "be0d6b3342acedfb",
+  "headline": "SA health probes incident at Mount Barker Hospital",
+  "summary": "South Australian health officials have provided police with items for forensic testing after an incident at Mount Barker Hospital left nine staff members unwell.",
+  "category": "health",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440"
+   }
+  ],
+  "publishedAt": "2027-01-01T08:30:58.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "550e7d107fe9a34e",
+  "headline": "Wildcat kittens born in Somerset as part of rewilding effort",
+  "summary": "For the first time in over a century, wildcat kittens have been born in the English countryside, supporting a rewilding campaign aimed at restoring the species.",
+  "category": "science",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.2490592662276576%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_45/t_crop_custom/q_86%2Cf_auto/345455212f21d929cf4e321005370b83481bdf72",
+  "publishedAt": "2027-01-01T08:30:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "7743f803d9da3932",
+  "headline": "Gold Coast New Year’s Eve brawl captured on video",
+  "summary": "A violent altercation erupted on New Year’s Eve on the Gold Coast when a father holding his child confronted the driver of a Lamborghini. Police were called to the scene as the incident unfolded in front of onlookers.",
+  "category": "other",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/new-year-s-eve-brawl-20270101-p61pot.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/c586990303a65efc1d707bee6b7d46a94fc4aeda",
+  "publishedAt": "2027-01-01T08:21:52.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "dcd6180e0f8500ba",
+  "headline": "Alex de Minaur opens Brisbane International against Argentina",
+  "summary": "Australian tennis star Alex de Minaur will start his 2027 season at the Brisbane International, facing Argentina’s Thiago Agustín Tirante in the opening round. The match marks the first of his revamped Australian Open campaign.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
+   }
+  ],
+  "publishedAt": "2027-01-01T08:20:50.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "be8fef12205246b0",
+  "headline": "Major tax changes set to boost household incomes in 2027",
+  "summary": "New tax reforms scheduled for 2027 will adjust rates and thresholds, aiming to increase take-home pay for Australian households. The changes are designed to provide a financial lift across a range of income brackets.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/what-major-changes-to-tax-mean-for-you-20270101-p61pos.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/3c2c188c0686ac80c974c5d4c35a1729347d332f",
+  "publishedAt": "2027-01-01T08:12:41.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "72a047fc438ca6a6",
+  "headline": "South Australians welcome 2027 with large New Year crowds",
+  "summary": "Thousands gathered across South Australia to ring in 2027, with police commending the peaceful celebrations. The festivities featured fireworks and community events throughout the state.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/south-australians-usher-in-a-new-year-20270101-p61por.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/c1fe4652c9f2cd46308955678072e01129fd9c55",
+  "publishedAt": "2027-01-01T08:11:10.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "33d5fe5c53ebc054",
+  "headline": "Experts doubt quick end to Iran-U.S. standoff in 2027",
+  "summary": "Analysts say a June cease-fire deal collapsed, leaving the United States and Iran at odds over sanctions and a naval blockade. Divergent views suggest a prolonged confrontation rather than a swift resolution in 2027.",
+  "category": "world",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/we-are-more-ready-than-any-time-before-iran-dares-trump-as-threat-of-new-strikes-looms/g4x9cgx1q"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/8181956/2147483647/strip/false/crop/4562x2096+0+443/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F13%2F14%2F5c952be54c7b8ec5c73b8a3a3b8e%2F20270101183414347597-original.jpg",
+  "publishedAt": "2027-01-01T08:05:30.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "19dde5f35968660f",
+  "headline": "Police arrest footage to be examined in Aboriginal man’s death inquiry",
+  "summary": "Video of a police arrest that resulted in the death of an Aboriginal man in Adelaide’s Mile End will be included in two separate investigations, prompting scrutiny of law-enforcement practices.",
+  "category": "politics",
+  "region": "australia",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/police-arrest-ends-in-death-of-aboriginal-man-20270101-p61pon.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/1fd2a18310d29bde54b5d555bce252b4959b2d56",
+  "publishedAt": "2027-01-01T08:04:12.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "29a5324bff9f8c4f",
+  "headline": "One dead, three injured in Great Ocean Road crash",
+  "summary": "A collision between a car and a truck on the Great Ocean Road on New Year’s afternoon left one person dead and three seriously injured. Emergency services responded to the remote stretch of the tourist route.",
+  "category": "other",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398"
+   }
+  ],
+  "publishedAt": "2027-01-01T07:47:44.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
   "id": "96dd8b2d0ed712dc",
   "headline": "Doctors fight to save young mum’s leg after fireworks injury",
   "summary": "Medical teams are working to preserve the leg of a young mother who was struck by illegal New Year’s Eve fireworks in Taylors Hill.",
@@ -171,6 +658,10 @@
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/sport/afl/two-time-carlton-premiership-hero-dies-20270101-p61po0.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.5149508477633478%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_202%2C$y_25/t_crop_custom/q_86%2Cf_auto/0490bb2a74e81c1ab322e16e0ac0b53600d83aaf",
@@ -188,6 +679,10 @@
    {
     "name": "SMH",
     "url": "https://www.smh.com.au/world/middle-east/why-is-trump-threatening-iran-s-mysterious-pickaxe-mountain-site-20270101-p61pn5.html"
+   },
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.1765%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/7efc19561185aa6097f203b253b49ad761f98f3a",
@@ -260,11 +755,31 @@
    {
     "name": "AFR",
     "url": "https://www.afr.com/companies/retail/chemist-warehouse-customers-hit-by-cybersecurity-breach-20270101-p61pno"
+   },
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/chemist-warehouse-cyberattack/84gapj1d2"
    }
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.1827%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/c34b68b83a4e03b6aa8b7630f98adf5c57285df2",
   "publishedAt": "2027-01-01T05:10:10.000Z",
   "createdAt": "2027-01-01T07:28:51.285Z"
+ },
+ {
+  "id": "23f2c368b9c53263",
+  "headline": "Strong El Niño expected to lift shipping and food prices in 2027",
+  "summary": "The most powerful El Niño since 1950 is forecast to disrupt crop yields and freight routes, potentially driving up global shipping costs and food prices throughout 2027.",
+  "category": "economy",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+   }
+  ],
+  "publishedAt": "2027-01-01T05:01:01.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
  },
  {
   "id": "0c610965d67df274",
@@ -702,7 +1217,7 @@
   "summary": "Heavy snowfall triggered an avalanche that buried the village of GG Sheikh in Kashmir’s Gurez Valley, killing at least 60 people and hampering recovery efforts due to extreme weather.",
   "category": "world",
   "region": "global",
-  "importance": 6,
+  "importance": 7,
   "sources": [
    {
     "name": "SBS News",
@@ -711,6 +1226,10 @@
    {
     "name": "BBC",
     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254"
    }
   ],
   "imageUrl": "https://assets.sbs.com.au/dims4/default/b850d0e/2147483647/strip/false/crop/5400x2481+0+559/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F16%2F1a%2F999d76d44a4b943905709db830e0%2F20261231114011173642-original.jpg",
@@ -750,6 +1269,74 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.1292724609375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/f8c721f3ddc5947dece64cc360433bfea3eaa9a6",
   "publishedAt": "2027-01-01T01:16:00.000Z",
   "createdAt": "2027-01-01T07:28:51.285Z"
+ },
+ {
+  "id": "4027adcca60b50cc",
+  "headline": "Actor Kiefer Sutherland charged over alleged Uber driver assault",
+  "summary": "Hollywood actor Kiefer Sutherland faces charges in an alleged assault on an Uber driver, maintaining he acted in self-defence during the incident.",
+  "category": "entertainment",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+  "publishedAt": "2027-01-01T01:08:55.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "3a79252623500640",
+  "headline": "Geothermal project raised $20m to power data centres in Queensland",
+  "summary": "Northstar Energy is seeking $20 million to develop a commercial-scale geothermal plant in Queensland, aiming to supply round-the-clock clean electricity to hyperscale data centres and revive interest in Australia’s dormant geothermal sector.",
+  "category": "business",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/companies/energy/data-centre-boom-revives-hope-for-australia-s-dormant-geothermal-sector-20270101-p60uhs"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.9396%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_270/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/b420abe886590ce3a9f19ef61e2f520ea5d1533a",
+  "publishedAt": "2027-01-01T01:00:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "295044b000bf76ab",
+  "headline": "Chinese pearl divers’ legacy celebrated in Broome",
+  "summary": "In Broome, Douglas Fong displays a glass cabinet of shells and pearls collected by Chinese divers from Roebuck Bay, highlighting their historic contribution to the town’s development and cultural heritage.",
+  "category": "lifestyle",
+  "region": "australia",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "SBS News",
+    "url": "https://www.sbs.com.au/news/article/how-chinese-pearl-divers-helped-shape-one-of-australias-most-iconic-towns/gsxtoppjp"
+   }
+  ],
+  "imageUrl": "https://assets.sbs.com.au/dims4/default/3e8a89f/2147483647/strip/false/crop/1920x882+0+99/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2F1f%2Fea1f260e42079f31317a292f3bf2%2Fkevin.png",
+  "publishedAt": "2027-01-01T00:53:44.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "42a239205ef31dd3",
+  "headline": "South African security firms deploy drones to curb crime",
+  "summary": "Facing one of the world’s highest crime rates, South African security companies are using drones to monitor hotspots and assist police in reducing violent incidents.",
+  "category": "tech",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2027-01-01T00:38:44.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
  },
  {
   "id": "dd64a92be2afe703",
@@ -938,6 +1525,73 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.5295%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/q_86%2Cf_jpg/eefa5a14c7bedb8f69285f1e56b0d5f0db25dd68",
   "publishedAt": "2026-12-31T23:01:36.000Z",
   "createdAt": "2027-01-01T00:24:59.049Z"
+ },
+ {
+  "id": "21407e3a6ae098d6",
+  "headline": "Fireworks, drones and bell tolls mark global New Year 2027",
+  "summary": "Celebrations across Asia, the Middle East, Africa and Europe welcomed 2027 with fireworks displays, drone light shows and traditional bell ringing.",
+  "category": "world",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg",
+  "publishedAt": "2026-12-31T22:01:34.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "b7528afb51f3d133",
+  "headline": "Stricter migration rules could lift hospitality inflation",
+  "summary": "The Australian Financial Review warns that tighter migration limits will increase costs for feeding and housing large numbers of seasonal workers in the hospitality sector, pushing up overall inflation. The higher expenses are expected to be passed on to consumers as prices rise across the industry.",
+  "category": "economy",
+  "region": "australia",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/policy/economy/migration-cuts-stoke-inflation-warns-big-hospitality-20270101-p61per"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.8767%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_37/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/60890638bb8beb2d81d29faf9f52bbde8687745a563e09c4e844d80e0e1550c3",
+  "publishedAt": "2026-12-31T22:00:00.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "1335ef97fbba15c4",
+  "headline": "Trump bans Chinese cars, US manufacturers stand to gain",
+  "summary": "A new US policy blocks Chinese automakers such as BYD and Geely from entering the American market, effectively granting a competitive edge to domestic car makers. The move is seen as a significant shift in trade policy, potentially reshaping market dynamics for the world's second-largest automotive market.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "AFR",
+    "url": "https://www.afr.com/world/north-america/us-automakers-the-winner-as-trump-slaps-total-ban-on-chinese-cars-20270101-p61plz"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_0.3088%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_96/t_crop_custom/q_86%2Cf_auto/45dd8152154d1aee41a6ddba2cbd63c814659f4c",
+  "publishedAt": "2026-12-31T21:44:44.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "5bf9715d48766b17",
+  "headline": "Bendigo Spirit ends Fire's 12-game winning streak",
+  "summary": "In a thrilling WNBL match, the Bendigo Spirit overcame injuries to defeat the Townsville Fire, snapping the latter's 12-match run. The victory sends a strong warning to other league rivals as the Spirit looks to build momentum in the remainder of the season.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ABC Sport",
+    "url": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190"
+   }
+  ],
+  "publishedAt": "2026-12-31T21:34:51.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
  },
  {
   "id": "dbb51b268d330bf9",
@@ -1819,6 +2473,39 @@
   "imageUrl": "https://static.ffx.io/images/$zoom_0.24730000000000002%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_88%2C$y_65/t_crop_custom/q_86%2Cf_auto/b23be701c74168bd9dc2ab3262c56656bc9a346b",
   "publishedAt": "2026-12-31T18:00:00.000Z",
   "createdAt": "2026-12-31T19:05:12.683Z"
+ },
+ {
+  "id": "369a57edfcf4521e",
+  "headline": "Cubans demand change after US strikes, say life is unbearable",
+  "summary": "In Havana, residents told the BBC that recent US strikes have left them feeling hopeless, calling for political reform and better living conditions. The comments reflect growing frustration among Cubans over external pressures and internal hardships.",
+  "category": "world",
+  "region": "global",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "BBC",
+    "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo"
+   }
+  ],
+  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg",
+  "publishedAt": "2026-12-31T17:51:20.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
+ },
+ {
+  "id": "a31e69f5acb812d5",
+  "headline": "Houthis lay mines in Red Sea, coalition removes 26",
+  "summary": "Saudi-led coalition forces reported the discovery and removal of 26 naval mines deployed by the Houthis at a key oil chokepoint in the southern Red Sea. The mines pose a threat to commercial shipping and highlight escalating maritime security risks in the region.",
+  "category": "world",
+  "region": "global",
+  "importance": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+   }
+  ],
+  "publishedAt": "2026-12-31T17:45:33.000Z",
+  "createdAt": "2027-01-01T15:59:36.149Z"
  },
  {
   "id": "6417c780f7425615",
@@ -15570,207 +16257,6 @@
   ],
   "imageUrl": "https://static.ffx.io/images/$zoom_0.4075%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/b9bb0e31e209216d764caba17c297335a177ac79",
   "publishedAt": "2026-12-25T16:27:45.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "1982562268fbff76",
-  "headline": "King Charles warns new technology could eclipse humanity",
-  "summary": "In his annual Christmas message, King Charles cautioned that rapid technological advances risk eclipsing the \"light of humanity\". He urged societies to ensure that human values remain central as new technologies reshape daily life.",
-  "category": "politics",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/world/europe/queen-camilla-to-miss-christmas-church-service-due-to-illness-20261225-p61osk.html"
-   },
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
-   },
-   {
-    "name": "SBS News",
-    "url": "https://www.sbs.com.au/news/article/king-charles-kings-speech-christmas-message-2026/49ecn0eqd"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.5515625%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_88/t_crop_custom/q_86%2Cf_auto/9c73b212ea8e00f289bb08932dbb803762bd285f171b084972fd62faf26a14e7",
-  "publishedAt": "2026-12-25T15:00:00.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "b8c45bad1bd7bcc9",
-  "headline": "Wall Street banks expect gold to rebound in 2027",
-  "summary": "Major Wall Street banks project that gold prices will recover by 2027 after a sharp year-end sell-off. They cite easing US monetary policy, continued central-bank buying and ETF demand as key drivers of the anticipated upturn.",
-  "category": "markets",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2e18c058-e857-4ffc-a6ec-980e966fff70.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-25T14:00:08.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "d956833ebf5f031c",
-  "headline": "Outback WA town Ongerup evacuated as bushfire spreads",
-  "summary": "More than 100 residents of Ongerup, a small outback town in Western Australia, have been evacuated as a bushfire rips through surrounding farmland. Fire crews are battling the blaze, which threatens to encircle the community.",
-  "category": "other",
-  "region": "australia",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"
-   }
-  ],
-  "publishedAt": "2026-12-25T13:12:21.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "18ee8835d9ad6dbd",
-  "headline": "Russian attack kills two, endangering Ukraine truce",
-  "summary": "A Russian strike in Ukraine resulted in two deaths and raised concerns over the fragile cease-fire between the warring sides. Both Kyiv and Moscow have accused each other of violations, though Moscow claims the truce remains intact.",
-  "category": "world",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
-   },
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
-   }
-  ],
-  "publishedAt": "2026-12-25T13:06:13.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z",
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg"
- },
- {
-  "id": "10d41e4432ba6bef",
-  "headline": "AI fuels rise in cyberattacks, experts say",
-  "summary": "Cybersecurity specialists warn that artificial intelligence is accelerating the frequency and sophistication of cyberattacks. While hackers continue to use familiar intrusion methods, AI tools are enabling faster, more automated attacks, reshaping the threat landscape.",
-  "category": "tech",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-   },
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
-   }
-  ],
-  "publishedAt": "2026-12-25T12:00:01.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z",
-  "imageUrl": "https://images.mktw.net/im-88436405"
- },
- {
-  "id": "44d0027b3d0c6d3c",
-  "headline": "Amazon partners with Instinct to launch AI shopping assistants",
-  "summary": "Amazon is collaborating with AI agent Instinct to create shopping assistants that recommend products on its platform. The move comes as the retailer weighs potential impacts on its advertising revenue and explores additional ties with Meta and OpenAI.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F886e0e1a-430b-4d2c-9b94-ed79057fdd10.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-25T11:00:08.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "73fb6d0d3ea69966",
-  "headline": "Johnny Depp’s global property holdings featured in new documentary",
-  "summary": "A new documentary showcases actor Johnny Depp’s real-estate assets, spanning homes in Los Angeles, the Bahamas and a French estate, offering a glimpse into the star’s international property portfolio.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-09042543",
-  "publishedAt": "2026-12-25T10:05:00.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "3e7f96449a600610",
-  "headline": "Sydney universities revamp courses for AI-driven pharmacy prescribing",
-  "summary": "In response to AI’s growing influence and tighter enrolment caps, Sydney universities are redesigning their curricula for 2027, introducing new programmes that focus on AI management and pharmacy prescribing.",
-  "category": "tech",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nsw/pharmacy-prescribing-ai-management-the-new-courses-at-sydney-s-universities-in-2027-20261225-p61i1q.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$zoom_0.496114417989418%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_31%2C$y_774/t_crop_custom/q_86%2Cf_auto/11b523a610d845735483b6c8e7f5025f6f5dc7968552399a87fb71b436a9752f",
-  "publishedAt": "2026-12-25T08:30:00.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "eff968e87bb7f039",
-  "headline": "Australians celebrate Christmas amid diverse weather and traditions",
-  "summary": "Across the nation, Australians marked Christmas with a mix of beach outings, church services and coping with variable weather conditions, reflecting the country’s wide-ranging seasonal experiences.",
-  "category": "lifestyle",
-  "region": "australia",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"
-   }
-  ],
-  "publishedAt": "2026-12-25T08:21:40.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "1f373b55c663d552",
-  "headline": "MCG readies for Boxing Day cricket spectacle",
-  "summary": "The Melbourne Cricket Ground is finalising preparations for a major Boxing Day event, with organisers confirming venue readiness and ticket sales ahead of the holiday fixture.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/mcg-prepares-for-boxing-day-blockbuster-20261225-p61osh.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/ff1fd0741bd7c12279d2b3ce86c02e761095d5a6",
-  "publishedAt": "2026-12-25T08:01:16.000Z",
-  "createdAt": "2026-12-25T16:45:23.124Z"
- },
- {
-  "id": "92b73ae24cbcd8ed",
-  "headline": "Isle of Man bishop shares hopeful Christmas message",
-  "summary": "Bishop Tricia Hillas of the Isle of Man says the theme of Christmas shows is that hope can overcome fear, urging audiences to look forward to a brighter future.",
-  "category": "entertainment",
-  "region": "global",
-  "importance": 2,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eae/live/b0b07520-fd63-11f1-9a65-0bf1ce1069b4.jpg",
-  "publishedAt": "2026-12-25T07:52:16.000Z",
   "createdAt": "2026-12-25T16:45:23.124Z"
  }
 ]
