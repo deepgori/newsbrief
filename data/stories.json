@@ -1,5 +1,110 @@
 [
  {
+  "id": "67601fe6023c09fb",
+  "headline": "Berkshire Hathaway outperforms S&P 500 in 2026",
+  "summary": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares beat the S&P 500 index, including dividends, by 9.1 percentage points, marking the biggest margin in four years.",
+  "category": "markets",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html"
+   }
+  ],
+  "publishedAt": "2027-01-02T16:18:39.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
+  "id": "0e42e8c4c91ccbf1",
+  "headline": "Tesla posts record 2026 deliveries but loses EV lead to BYD",
+  "summary": "Tesla delivered 1.84 million fully electric cars in 2026, a record volume, but BYD overtook it as the top EV seller. The company posted 511,000 deliveries in the fourth quarter, while its stock fell after the first annual decline since 2022.",
+  "category": "business",
+  "region": "global",
+  "importance": 8,
+  "sources": [
+   {
+    "name": "Financial Times",
+    "url": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
+   }
+  ],
+  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2137e0b6-eccd-4fa5-87d8-26d55306072f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+  "publishedAt": "2027-01-02T14:44:45.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
+  "id": "ca3ceae06b87f464",
+  "headline": "AI-driven layoffs surge 160% in 2026, raising entry-level job fears",
+  "summary": "Data shows AI-related redundancies jumped 160% last year, as firms automate tasks. Anthropic warns up to half of entry-level white-collar roles could disappear by 2030, prompting concerns for job seekers about the future of low-skill employment.",
+  "category": "economy",
+  "region": "global",
+  "importance": 7,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e"
+   }
+  ],
+  "imageUrl": "https://images.mktw.net/im-31748287",
+  "publishedAt": "2027-01-02T13:00:00.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
+  "id": "f6813f7e3b6b20ec",
+  "headline": "Thunder thrash Scorchers to lead BBL table",
+  "summary": "In a dominant performance, the Thunder posted a massive victory over the Scorchers, their second heavy defeat of Perth in three days, propelling them to the top of the Big Bash League standings.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/cricket/thunder-torch-scorchers-to-go-top-of-bbl-table-20270102-p61psj.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/ea344b09bd3992ac550e5dcb0e53e92c74392115c34398bad1cb76ec77bcd018",
+  "publishedAt": "2027-01-02T12:20:02.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
+  "id": "25044ce03b8bb14c",
+  "headline": "Sabalenka hires new coach ahead of 2027 season",
+  "summary": "Belarusian tennis star Aryna Sabalenka announced a new coaching partnership as she prepares for the 2027 campaign, starting with the Brisbane International, after missing a Grand Slam title last year.",
+  "category": "sport",
+  "region": "global",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/sport/tennis/sabalenka-enlists-new-coach-for-renewed-2027-campaign-20270102-p61psa.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/28dbcabe4a8b568df666724b1515ac07a7844c76",
+  "publishedAt": "2027-01-02T09:46:23.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
+  "id": "e162c272b5b56192",
+  "headline": "Travis Head declines Australian Test captaincy",
+  "summary": "Australia’s Travis Head said he does not want the Test captaincy, stating there is “more to life” than the role and that he prefers to focus on other aspects of his career.",
+  "category": "sport",
+  "region": "australia",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "SMH",
+    "url": "https://www.smh.com.au/national/head-doesnt-want-test-captaincy-20270102-p61ps9.html"
+   }
+  ],
+  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/550ba3eb616bd0f7bd6466c5ab24f7345ff385cd",
+  "publishedAt": "2027-01-02T09:42:03.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
+ },
+ {
   "id": "a784c64f5cb00156",
   "headline": "Unusual careers among new US Congress members",
   "summary": "The incoming US Congress includes members with diverse backgrounds such as a firefighter, a musician and a sticker-business owner, highlighting unconventional paths to political office.",
@@ -237,6 +342,22 @@
   "imageUrl": "https://assets.sbs.com.au/dims4/default/6c3fe36/2147483647/strip/false/crop/3520x1617+0+181/resize/1234x567!/format/jpeg/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd6%2F14%2F1002762a49edb4e45d988d7043ca%2F20270102144897950084-original.jpg",
   "publishedAt": "2027-01-02T05:37:24.000Z",
   "createdAt": "2027-01-02T09:39:17.162Z"
+ },
+ {
+  "id": "96b8b0002137a53b",
+  "headline": "AI startups prioritise industry experience over pure engineering skills",
+  "summary": "Industry experts say AI startups are shifting hiring focus to candidates with sector experience rather than solely engineering expertise. Firms believe practical knowledge of specific fields helps accelerate product development and market adoption, prompting job seekers to highlight domain backgrounds when applying for AI roles.",
+  "category": "business",
+  "region": "global",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+   }
+  ],
+  "publishedAt": "2027-01-02T05:01:01.000Z",
+  "createdAt": "2027-01-02T16:36:41.571Z"
  },
  {
   "id": "c6785063b67fcbba",
@@ -485,7 +606,7 @@
   "summary": "The United States and Israel have begun a fresh round of airstrikes against Iran, targeting sites across the country. The attacks follow earlier missile interceptions over Tel Aviv and come amid heightened regional tension after Iran’s new supreme leader remained unseen. The strikes raise concerns of broader economic fallout.",
   "category": "world",
   "region": "global",
-  "importance": 8,
+  "importance": 9,
   "sources": [
    {
     "name": "MarketWatch",
@@ -16053,160 +16174,5 @@
   "publishedAt": "2026-12-26T17:15:53.000Z",
   "createdAt": "2026-12-26T19:08:35.135Z",
   "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/465d304326ef7744c1a05152b64f2fcdc5a95ed2"
- },
- {
-  "id": "1e7e84ca54234178",
-  "headline": "Unrest erupts in Bangladesh border town before Hasina’s return",
-  "summary": "Awami League activists erected barricades in a Bangladeshi border town as police increased security ahead of former Prime Minister Sheikh Hasina’s planned visit, sparking growing unrest and tension in the area.",
-  "category": "world",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-  "publishedAt": "2026-12-26T16:14:23.000Z",
-  "createdAt": "2026-12-26T19:08:35.135Z"
- },
- {
-  "id": "3cf64c656d2de51a",
-  "headline": "Global house prices on longest decline since 2008",
-  "summary": "Rising interest rates and tighter household budgets have pushed property markets worldwide into their longest period of falling real house prices since the global financial crisis of 2008.",
-  "category": "property",
-  "region": "global",
-  "importance": 7,
-  "sources": [
-   {
-    "name": "Financial Times",
-    "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759"
-   }
-  ],
-  "imageUrl": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc4ab6c58-6c2a-44c6-8ca1-05f0bbfa1cec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-  "publishedAt": "2026-12-26T14:00:09.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "fe477506dd02966c",
-  "headline": "Berkshire Hathaway voting power shifts to Buffett estate",
-  "summary": "The estate of Warren E. Buffett has become the official owner of Berkshire Hathaway shares that represent almost 30 percent of the company’s voting rights, keeping control of the conglomerate within the family for the time being.",
-  "category": "business",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
-   }
-  ],
-  "publishedAt": "2026-12-26T13:52:10.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "83aef6a5449b65b4",
-  "headline": "UK Boxing Day sales start with slightly lower footfall",
-  "summary": "Early data from MRI Software shows that foot traffic across UK retail locations on Boxing Day was 0.2 percent below the level recorded a year earlier, indicating a modestly slower start to the post-Christmas shopping period.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo"
-   }
-  ],
-  "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
-  "publishedAt": "2026-12-26T13:45:48.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "6bf06a588fb5c977",
-  "headline": "Nvidia and Micron drive S&P 500 earnings growth for another year",
-  "summary": "Analysts say that strong profit contributions from Nvidia and Micron are set to sustain the S&P 500’s earnings growth through the next twelve months before broader challenges emerge.",
-  "category": "markets",
-  "region": "global",
-  "importance": 6,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-54187033",
-  "publishedAt": "2026-12-26T13:01:00.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "880159510042a990",
-  "headline": "Professors propose poor-country designs to tackle US affordability crisis",
-  "summary": "Economists Vijay Govindarajan and Amos Winter argue that products created for the world’s poorest markets could offer unexpected solutions to America’s housing and cost-of-living challenges.",
-  "category": "business",
-  "region": "global",
-  "importance": 5,
-  "sources": [
-   {
-    "name": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb"
-   }
-  ],
-  "imageUrl": "https://images.mktw.net/im-43624261",
-  "publishedAt": "2026-12-26T12:35:00.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "e4284fc7a9a08972",
-  "headline": "Congo Ebola outbreak exceeds 7,000 deaths",
-  "summary": "The Democratic Republic of Congo’s deadliest Ebola outbreak has now claimed more than 7,000 lives since it was declared earlier this year, marking the worst epidemic in the country’s history.",
-  "category": "health",
-  "region": "global",
-  "importance": 8,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
-   }
-  ],
-  "publishedAt": "2026-12-26T12:09:19.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
- },
- {
-  "id": "c5a4b7060e29491d",
-  "headline": "BBL collision leaves Sixers fielder bloodied",
-  "summary": "During a Big Bash League match at the SCG, Jafer Chohan and Lachlan Shaw collided while chasing a ball, resulting in Chohan sustaining a bloodied injury.",
-  "category": "sport",
-  "region": "australia",
-  "importance": 3,
-  "sources": [
-   {
-    "name": "ABC News",
-    "url": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278"
-   },
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/nasty-collision-for-sydney-sixers-fielder-20261227-p61owc.html"
-   }
-  ],
-  "publishedAt": "2026-12-26T11:22:44.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z",
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/d0b6798db9221c65fa9b03c22c0fe009c4b1749b"
- },
- {
-  "id": "076902694d96424a",
-  "headline": "Perth homes damaged by embers from grass fire",
-  "summary": "Embers from a grass fire in Perth have caused damage to several residential properties, prompting local authorities to assess the extent of the impact.",
-  "category": "property",
-  "region": "australia",
-  "importance": 4,
-  "sources": [
-   {
-    "name": "SMH",
-    "url": "https://www.smh.com.au/national/homes-damaged-by-embers-from-a-grass-fire-in-perth-20261226-p61ouv.html"
-   }
-  ],
-  "imageUrl": "https://static.ffx.io/images/$width_800%2C$height_450/t_crop_fill/q_86%2Cf_jpg/7032fa3f7f687da6bc584b1ceba5c8fba6a96c5e",
-  "publishedAt": "2026-12-26T10:20:10.000Z",
-  "createdAt": "2026-12-26T14:45:10.148Z"
  }
 ]
